@@ -1,4 +1,5 @@
 .away_days_history.json
+.away_days_daily.json
 scores.csv
 __pycache__/
 *.py[cod]

@@ -1,74 +1,28 @@
 """The Tkinter window: drawing, input and the flow of a match."""
 import random
-import re
 import tkinter as tk
 from math import ceil, cos, pi, sin
 from time import monotonic
 from tkinter import font as tkfont
 
-from .rules import match, points, questions, remember
+from .flight import Flight
+from .rules import (daily_number, daily_result, match, points, questions, remember, save_daily, tier)
 from .sounds import MatchSound
+from .style import GOAL, INK, LINE, MISS, RAISED, SCARVES, SOFT, SURFACE, WHITE, blend, kits, readable
 
 W, H, M = 960, 640, 48
-INK, SURFACE, RAISED, LINE = '#0f1215', '#1b2025', '#2a3138', '#2c333a'
-WHITE, SOFT = '#ffffff', '#a3abb3'
-GOAL, MISS = '#27d17f', '#ff6470'
+SECONDS = 20
 FONTS = ('Avenir Next', 'Helvetica Neue', 'Segoe UI', 'Inter', 'Arial')
-# Main and trim colour for each club.
-kits = {}
-for colours, teams in [
-    ('e52743 ffffff','Arsenal|Man United|Liverpool|Charlton|Middlesbrough'),
-    ('2362ef ffffff','Chelsea|Everton|Leicester City|Birmingham City|Ipswich Town|Portsmouth|Wigan'),
-    ('ffffff 192544','Spurs|Fulham|Swansea City|Leeds United|Bolton|Derby County'),
-    ('841e40 84d7fb','West Ham|Aston Villa|Burnley'),
-    ('ffffff 151822','Newcastle'),
-    ('ef3148 ffffff','Brentford|Sheff Utd|Southampton|Stoke City|Sunderland'),
-    ('ef3148 151822','Bournemouth'),
-    ('2973ee ffffff','Blackburn Rovers|Brighton|QPR|Sheff Wed'),
-    ('193464 ffffff','West Brom|Wimbledon'),
-    ('ffd73d 171922','Wolves|Watford'),
-    ('90d5ff ffffff','Man City|Coventry City'),
-    ('ff7628 ffffff','Blackpool|Luton Town'),
-    ('ffde32 18875c','Norwich City'), ('204bc8 e52743','Crystal Palace'),
-    ('8b243e fcb042','Bradford City'), ('e52743 ffffff','Nottm Forest'),
-    ('0e63ad ffffff','Huddersfield Town|Reading|Oldham Athletic'), ('f5a12d 151822','Hull City')
-]:
-    for team in teams.split('|'):
-        kits[team] = ['#'+colour for colour in colours.split()]
-# Three clubs in red need telling apart when they meet.
-kits['Liverpool'] = ['#8f0d24','#ffda77']
-kits['Man United'] = ['#c4122f','#151822']
-kits['Arsenal'] = ['#ee3338','#ffffff']
-SCARVES = ['Man City','Newcastle','Arsenal','Everton','Wolves','Aston Villa','Spurs','Brighton','Watford',
-           'Crystal Palace','Liverpool','Norwich City','Chelsea','Leeds United','Blackpool','West Ham']
-TITLES = {'Clubs':'Final table'}
+MODES = [('daily','Daily'),('mixed','Mixed'),('pairs','Two clubs')]
+MARKS = {'Only the away end knows':'⭐','Worldie':'⚡','Solid finish':'⚽','Tap-in':'✅'}
 
 
-def readable(colour):
-    """Return white where it is clear enough on this colour, otherwise black."""
-    def light(c):
-        c=int(c,16)/255
-        return c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4
-    level=.2126*light(colour[1:3])+.7152*light(colour[3:5])+.0722*light(colour[5:])
-    return WHITE if 1.05/(level+.05)>=3.6 else INK
-
-
-def blend(a,b,amount):
-    return '#'+''.join(f'{round(int(a[i:i+2],16)*(1-amount)+int(b[i:i+2],16)*amount):02x}' for i in (1,3,5))
-
-
-def clubs_in(prompt):
-    """Return the clubs a question is about: two for a pairing, one, or none."""
-    found=re.search(r' (?:for|against) (.+)\?$',prompt)
-    clubs=found[1].split(' and ') if found else []
-    return clubs if clubs and all(c in kits for c in clubs) else []
-
-
-def share_text(score,results,pairs_only):
-    marks=''.join('✅' if gain else '❌' for _,_,gain in results)
-    wins=sum(gain>0 for _,_,gain in results)
-    mode='Played for both' if pairs_only else 'Mixed quiz'
-    return f'⚽ Away Days: {score} pts\n{marks} {wins}/{len(results)}\n{mode}. Can you beat me?'
+def share_text(score,results,mode,number=0):
+    marks=''.join(MARKS[tier(worth)] if gain else '❌' for _,_,gain,worth in results)
+    name=f'Away Days #{number}' if mode=='daily' else f'Away Days, {dict(MODES)[mode].lower()}'
+    best=max((worth for _,_,gain,worth in results if gain),default=0)
+    brag=f'Best: {tier(best)}\n' if best else ''
+    return f'{name}: {score} pts\n{marks}\n{brag}Can you beat me?'
 
 
 class Game:
@@ -83,7 +37,7 @@ class Game:
         self.sound=MatchSound()
         root.protocol('WM_DELETE_WINDOW',lambda: self.shutdown(root))
         self.best=0
-        self.pairs_only=False
+        self.mode='daily'
         self.timed=True
         self.buttons=[]
         self.handles={}
@@ -106,11 +60,15 @@ class Game:
         if self.page=='quiz':
             self.submit()
         elif self.page=='home':
-            self.start(True)
+            self.kick_off()
         elif monotonic()-self.answered>=.5:
-            # A double press must not skip the answer or the result.
-            if self.page=='answer':
+            # A double press must not skip the kick, the answer or the result.
+            if self.page=='flight':
+                self.answer()
+            elif self.page=='answer':
                 self.advance()
+            elif self.mode=='daily':
+                self.home()
             else:
                 self.start(self.timed)
         return 'break'
@@ -191,6 +149,10 @@ class Game:
         self.highlight(next((i for x,y,X,Y,i,_,_ in self.buttons if x<=e.x<=X and y<=e.y<=Y),None))
 
     def click(self,e):
+        if self.page=='flight':
+            if monotonic()-self.answered>=.5:
+                self.answer()
+            return
         for x,y,X,Y,_,_,action in self.buttons:
             if x<=e.x<=X and y<=e.y<=Y:
                 action()
@@ -265,66 +227,90 @@ class Game:
     def home(self):
         self.clear('home')
         self.scarf(520,H,True)
-        self.label(M-5,112,'Away',108)
-        self.label(M-5,212,'Days',108)
-        self.label(M,296,'Name a player who fits the clue.',19,width=450)
-        self.label(M,324,'Rarer answers score more. Three in a row adds 30.',16,SOFT,bold=False,width=450)
-        self.rect(M,362,420,52,SURFACE,26)
-        for i,title in enumerate(['Mixed quiz','Played for both']):
-            chosen=i==self.pairs_only
-            item=self.button(M+5+205*i,367,205,42,title,lambda i=i:self.mode(bool(i)),RAISED if chosen else SURFACE,16)
+        self.label(M-5,100,'Away',108)
+        self.label(M-5,200,'Days',108)
+        self.label(M,280,'One clue. Thousands of players.',19,width=450)
+        self.label(M,308,'The more obscure your answer, the further it flies.',16,SOFT,bold=False,width=440)
+        self.rect(M,342,420,52,SURFACE,26)
+        for i,(mode,title) in enumerate(MODES):
+            chosen=mode==self.mode
+            item=self.button(M+5+137*i,347,136,42,title,lambda mode=mode:self.choose_mode(mode),
+                             RAISED if chosen else SURFACE,16)
             if not chosen:
                 self.c.itemconfigure(item,fill=SOFT)
-        self.button(M,432,240,60,'Kick off',lambda:self.start(True),WHITE,20)
-        self.button(M+252,432,168,60,'Play untimed',lambda:self.start(False),RAISED,16)
-        self.label(M,518,'Kick off gives you 20 seconds a question.',14,SOFT,bold=False,width=420)
+        if self.mode=='daily':
+            played=daily_result()
+            self.button(M,412,420,60,"See today's result" if played else f'Play match {daily_number()}',
+                        self.kick_off,WHITE,20)
+            note=('Come back tomorrow for five new clues.' if played
+                  else 'The same five clues for everyone today. One go.')
+        else:
+            self.button(M,412,240,60,'Kick off',self.kick_off,WHITE,20)
+            self.button(M+252,412,168,60,'Play untimed',lambda:self.start(False),RAISED,16)
+            note=('Every clue names two clubs. Find someone who played for both.' if self.mode=='pairs'
+                  else 'Five clues from more than a thousand, 20 seconds each.')
+        self.label(M,498,note,15,SOFT,bold=False,width=420)
         if self.best:
             self.label(M+116,590,f'Session best {self.best} pts',15)
         self.sound_control(M,570)
 
-    def mode(self,pairs):
-        if pairs!=self.pairs_only:
-            self.pairs_only=pairs
+    def choose_mode(self,mode):
+        if mode!=self.mode:
+            self.mode=mode
             self.home()
+
+    def kick_off(self):
+        played=daily_result() if self.mode=='daily' else None
+        if played:
+            self.score,self.results=played
+            self.number=daily_number()
+            self.finish(False)
+        else:
+            self.start(True)
 
     def start(self,timed):
         self.timed = timed
         self.score = self.streak = 0
         self.results = []
+        self.number = daily_number()
         self.sound.play("start")
-        self.schedule = questions(self.pairs_only)
+        self.schedule = questions(self.mode)
         self.advance()
 
     def advance(self):
         if not self.schedule:
+            if self.mode=='daily':
+                save_daily(self.number,self.score,self.results)
             self.finish()
             return
-        remember(self.schedule[-1])
-        self.category,self.prompt,self.period,self.answers = self.schedule.pop()
+        self.question=self.schedule.pop()
+        self.answers=self.question.answers
+        if self.mode!='daily':
+            remember(self.question)
         self.clear('quiz')
         self.hero(300)
         if self.timed:
             self.c.create_rectangle(0,300,W,306,fill=RAISED,outline='')
             self.bar=self.c.create_rectangle(0,300,W,306,fill=WHITE,outline='')
-            self.clock=self.label(W-M,362,'20',44,anchor='e')
-        self.label(M,350,self.prompt,28,width=W-2*M-90)
-        self.label(M,384,self.period.replace('   •   ','  ·  '),16,SOFT,bold=False,width=W-2*M-90)
+            self.clock=self.label(W-M,362,str(SECONDS),44,anchor='e')
+        self.label(M,350,self.question.prompt,28,width=W-2*M-110)
+        self.label(M,384,self.scope(),16,SOFT,bold=False,width=W-2*M-110)
         self.rect(M,424,652,68,WHITE,34)
         self.rect(M+2,426,648,64,SURFACE,32)
         self.entry.delete(0,'end')
         self.c.create_window(M+30,458,window=self.entry,anchor='w',width=590,height=40)
         self.entry.focus_set()
         self.button(W-M-196,424,196,68,'Submit',self.submit,WHITE,20)
-        kind=('Club name' if self.category=='Clubs' else 'Manager name or surname'
-              if self.category=='Manager of the Season' else 'Player name or surname')
-        hint={'Scored for both':'Only Premier League goals count, including on loan.',
-              'Played for both':'Only Premier League games count, including on loan.'}
-        self.label(M,520,f'{kind}. {hint.get(self.category,"One guess a round.")}',15,SOFT,bold=False,width=620)
+        kind='Club name' if self.question.category=='Clubs' else 'Full name or surname'
+        self.label(M,520,f'{kind}. One guess, so make it obscure.',15,SOFT,bold=False,width=620)
         self.sound_control(M,570)
         self.button(W-M-196,570,196,44,'Pass',lambda:self.choose(''),RAISED,16)
         if self.timed:
-            self.end=monotonic()+20
+            self.end=monotonic()+SECONDS
             self.tick()
+
+    def scope(self):
+        return f'Premier League, 1992/93 to 2025/26  ·  {len(self.answers)} possible answers'
 
     def header(self,colour):
         parts=[f'Round {5-len(self.schedule)} of 5',f'{self.score} pts']
@@ -334,7 +320,7 @@ class Game:
 
     def hero(self,h):
         """Fill the top of the page with the colours of the clubs in the question."""
-        clubs=clubs_in(self.prompt)
+        clubs=self.question.clubs
         if len(clubs)==2:
             (a,trim_a),(b,trim_b)=(kits[c] for c in clubs)
             lean=34
@@ -345,7 +331,7 @@ class Game:
             self.poly(trim_b,mid+lean+30,0,mid+lean+46,0,mid-lean+46,h,mid-lean+30,h,tags='right')
             self.label(M,h/2+14,clubs[0],68,readable(a),width=350,tags='left')
             self.label(W-M,h/2+14,clubs[1],68,readable(b),'e',width=350,tags='right')
-            self.label(M,h-42,self.category,16,readable(a),tags='left')
+            self.label(M,h-42,self.question.category,16,readable(a),tags='left')
             self.header(readable(a))
             self.slide('left',-W/2)
             self.slide('right',W/2)
@@ -355,13 +341,14 @@ class Game:
             for x in (700,752,804):
                 self.poly(trim,x+68,0,x+94,0,x+26,h,x,h,tags='right')
             self.label(M,h/2+14,clubs[0],84,readable(main),width=620,tags='left')
-            self.label(M,h-42,self.category,16,readable(main),tags='left')
+            self.label(M,h-42,self.question.category,16,readable(main),tags='left')
             self.header(readable(main))
             self.slide('left',-60)
             self.slide('right',300)
         else:
             self.scarf(690,h)
-            self.label(M,h/2+14,TITLES.get(self.category,self.category),68,width=620,tags='left')
+            self.label(M,h/2+14,self.question.title,68,width=620,tags='left')
+            self.label(M,h-42,self.question.category,16,tags='left')
             self.header(WHITE)
             self.slide('left',-60)
 
@@ -376,7 +363,7 @@ class Game:
             self.choose(None)
             return
         colour=MISS if remaining<5 else WHITE
-        self.c.coords(self.bar,0,300,W*remaining/20,306)
+        self.c.coords(self.bar,0,300,W*remaining/SECONDS,306)
         self.c.itemconfigure(self.bar,fill=colour)
         self.c.itemconfigure(self.clock,text=str(ceil(remaining)),fill=colour)
         self.timer=self.c.after(33,self.tick)
@@ -384,7 +371,6 @@ class Game:
     def choose(self,raw):
         if self.page!='quiz':
             return
-        self.clear('answer')
         if self.timed and monotonic()>=self.end:
             raw = None
         name = match(raw or '',self.answers)
@@ -393,31 +379,44 @@ class Game:
         bonus = 30 if self.streak==3 else 0
         if bonus:
             self.streak = 0
-        gain = points(name)+bonus if correct else 0
-        self.sound.play("streak" if bonus else "goal" if correct else "miss")
-        self.score += gain
+        worth = points(name) if correct else 0
+        self.score += worth+bonus
         reply = name if correct else (raw or ('Time expired' if raw is None else 'Passed'))
-        summary=self.category
-        if self.category in ('Played for both','Scored for both'):
-            summary=' and '.join(clubs_in(self.prompt))
-        self.results.append((summary,reply,gain))
+        clubs = ' and '.join(self.question.clubs)
+        self.results.append((clubs or self.question.title,reply,worth+bonus,worth))
+        self.outcome=(name,reply,worth,bonus,bool(raw))
+        def land():
+            self.sound.play("streak" if bonus or worth==100 else "goal" if correct else "miss")
+        if raw:
+            # Points are settled by now. The kick only shows them.
+            self.clear('flight')
+            self.answered=monotonic()
+            shirts=[colour for club in self.question.clubs for colour in kits[club]]
+            Flight(self,worth or None,shirts or [kits[c][0] for c in SCARVES[:8]],tier,land,self.answer)
+        else:
+            land()
+            self.answer()
 
+    def answer(self):
+        name,reply,worth,bonus,tried=self.outcome
+        correct=worth>0
+        gain=worth+bonus
+        self.clear('answer')
         self.c.create_rectangle(0,0,W,236,fill=GOAL if correct else SURFACE,outline='')
         ink=INK if correct else WHITE
         self.header(ink)
-        verdict='Hat-trick! 30 bonus points' if bonus else 'Goal!' if correct else 'Off target' if raw else 'No points'
-        self.label(M,98,verdict,20,ink if correct else MISS,tags='left')
+        verdict=tier(worth)+('. Hat-trick! 30 bonus points' if bonus else '') if correct else 'Off target' if tried else 'No points'
+        self.label(M,98,verdict,20,ink if correct else MISS,width=590,tags='left')
         self.label(M,146,reply,60,ink,width=575,tags='left')
         if correct:
-            self.label(M,200,self.answers[name],18,ink,bold=False,tags='left')
+            self.label(M,200,self.answers[name],18,ink,bold=False,width=575,tags='left')
         total=self.label(W-M,146,f'+{gain}',84,ink,'e')
         if correct:
             self.count(total,gain,'+{}')
         self.slide('left',-60)
 
-        self.label(M,272,self.prompt,20,width=640)
-        self.label(M,298,self.period.replace('   •   ','  ·  '),15,SOFT,bold=False,width=640)
-        self.label(W-M,272,f'{len(self.answers)} possible answers',15,SOFT,'e',False)
+        self.label(M,272,self.question.prompt,20,width=W-2*M)
+        self.label(M,298,self.scope(),15,SOFT,bold=False,width=W-2*M)
         choices=list(self.answers)
         random.shuffle(choices)
         for i,n in enumerate(sorted(choices,key=points,reverse=True)[:3]):
@@ -426,45 +425,50 @@ class Game:
             self.label(M,y,n,20,width=400)
             self.label(500,y,self.answers[n],16,SOFT,bold=False,width=280)
             self.label(W-M,y,f'{points(n)} pts',18,anchor='e')
-        self.label(M,518,'Best answers shown.' if len(self.answers)>3 else '',14,SOFT,bold=False)
+        self.label(M,518,'Three of the most obscure answers.' if len(self.answers)>3 else '',14,SOFT,bold=False)
         self.sound_control(M,564)
         self.button(W-M-240,554,240,60,'Next round' if self.schedule else 'See result',self.advance,WHITE,20)
         if bonus:
             self.burst(W-160,150)
         self.answered=monotonic()
 
-    def finish(self):
+    def finish(self,fresh=True):
         self.clear('finish')
-        self.sound.play('finish')
-        record=self.score>self.best
+        if fresh:
+            self.sound.play('finish')
+        record=fresh and self.score>self.best
         self.best=max(self.best,self.score)
-        wins=sum(g>0 for _,_,g in self.results)
+        wins=sum(r[2]>0 for r in self.results)
         self.scarf(610,236)
-        self.label(M,40,'Full time',16)
+        self.label(M,40,f'Match {self.number}, full time' if self.mode=='daily' else 'Full time',16)
         total=self.label(M-4,122,str(self.score),116)
         self.count(total,self.score,'{}')
         verdict='Perfect game' if wins==5 else f'{wins} of 5 correct'
-        best='New session best' if record else f'Session best {self.best}'
+        best=('New session best' if record else f'Session best {self.best}') if self.mode!='daily' else 'New clues tomorrow'
         self.label(M,202,f'points  ·  {verdict}  ·  {best}',18,width=540)
-        for i,(category,reply,gain) in enumerate(self.results):
+        for i,(clue,reply,gain,worth) in enumerate(self.results):
             y=270+i*52
             if i:
                 self.c.create_line(M,y-26,W-M,y-26,fill=LINE)
             self.c.create_oval(M,y-6,M+12,y+6,fill=GOAL if gain else MISS,outline='')
-            self.label(M+32,y,reply,18,width=360)
-            self.label(470,y,category,16,SOFT,bold=False,width=340)
+            self.label(M+32,y,reply,18,width=270)
+            self.label(370,y,clue,16,SOFT,bold=False,width=220)
+            self.label(610,y,tier(worth) if gain else 'No points',16,SOFT,bold=False,width=205)
             self.label(W-M,y,f'+{gain}',18,WHITE if gain else SOFT,'e')
-        self.button(M,554,200,60,'Play again',lambda:self.start(self.timed),WHITE,20)
-        share=self.button(M+212,554,200,60,'Copy result',lambda:self.share(share))
-        self.button(M+424,554,168,60,'Main menu',self.home)
+        daily=self.mode=='daily'
+        if not daily:
+            self.button(M,554,200,60,'Play again',lambda:self.start(self.timed),WHITE,20)
+        x=M if daily else M+212
+        share=self.button(x,554,200,60,'Copy result',lambda:self.share(share),WHITE if daily else RAISED)
+        self.button(x+212,554,168,60,'Main menu',self.home)
         self.sound_control(W-M-76,564)
-        if wins==5:
+        if fresh and wins==5:
             self.burst(300,130)
         self.answered=monotonic()
 
     def share(self,label):
         self.root.clipboard_clear()
-        self.root.clipboard_append(share_text(self.score,self.results,self.pairs_only))
+        self.root.clipboard_append(share_text(self.score,self.results,self.mode,self.number))
         self.c.itemconfigure(label,text='Copied')
         self.handles['share']=self.c.after(1800,lambda:self.c.itemconfigure(label,text='Copy result'))
 

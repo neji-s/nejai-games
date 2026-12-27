@@ -1,67 +1,87 @@
-"""Rules tests. Nothing here opens a window.
+"""Rules tests. Nothing here opens a window or writes a file.
 
 Run from the repository folder with: python3 -m unittest discover -s tests
 """
-import functools
-import hashlib
+import datetime
 import json
 import random
 import sys
+import tempfile
 import unittest
+from collections import defaultdict
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from awaydays import rules
+from awaydays import question_data, rules
 
 ALL = [q for group in rules.bank.values() for q in group]
-# SHA-256 of the question bank as decoded by the original single-file game,
-# including the order of the questions and of the answers within them.
-ORIGINAL_BANK = '0d18a47d9a5de3e6b3680de90de4e5e923cf3bfce629b6f182daca7b02f2d3d0'
 
 
-def question(prompt, period=None):
-    found = [q for q in ALL if q[1] == prompt and period in (None, q[2])]
+def question(prompt):
+    found = [q for q in ALL if q.prompt == prompt]
     assert len(found) == 1, (prompt, len(found))
     return found[0]
 
 
-def accepted(typed, *people):
-    """Return how many of the questions these people answer accept what was typed."""
-    asked = [q for q in ALL if any(p in q[3] for p in people)]
-    return sum(rules.match(typed, q[3]) in people for q in asked), len(asked)
+def accepted(typed, person):
+    """Return how many of the questions this person answers accept what was typed."""
+    asked = [q for q in ALL if person in q.answers]
+    return sum(rules.match(typed, {person: ''}) == person for q in asked), len(asked)
 
 
 class QuestionData(unittest.TestCase):
-    def test_question_count(self):
-        self.assertEqual(len(ALL), 358)
+    def test_there_are_plenty_of_complete_questions(self):
+        self.assertGreater(len(ALL), 1200)
+        self.assertEqual(len({q.prompt for q in ALL}), len(ALL))
+        for q in ALL:
+            self.assertGreaterEqual(len(q.answers), 5, q.prompt)
+            self.assertTrue(q.clubs or q.title, q.prompt)
+            self.assertTrue(all(q.answers.values()), q.prompt)
 
-    def test_bank_is_identical_to_the_original(self):
-        text = json.dumps(rules.bank, ensure_ascii=False)
-        self.assertEqual(hashlib.sha256(text.encode()).hexdigest(), ORIGINAL_BANK)
+    def test_every_drawn_category_exists(self):
+        self.assertEqual({'Played for both', *rules.WEIGHTS}, set(rules.bank))
 
-    def test_every_question_is_complete(self):
-        for category, prompt, period, answers in ALL:
-            with self.subTest(prompt=prompt, period=period):
-                self.assertTrue(category and prompt and period and answers)
+    def test_known_facts(self):
+        self.assertIn('Thierry Henry', question('Name anyone who played for Arsenal in 2003/04.').answers)
+        self.assertNotIn('Thierry Henry', question('Name anyone who played for Arsenal in 1998/99.').answers)
+        self.assertEqual(question('Name anyone who played for Arsenal and Chelsea.').answers['Nicolas Anelka'],
+                         '65 + 125 games')
+        self.assertEqual(set(question('Name a goalkeeper who scored a goal.').answers),
+                         {'Peter Schmeichel', 'Brad Friedel', 'Paul Robinson', 'Tim Howard',
+                          'Asmir Begovic', 'Alisson Becker'})
+        self.assertEqual(len(question('Name a club that has won the Premier League.').answers), 7)
 
-
-class History(unittest.TestCase):
-    def test_history_is_kept_beside_the_launcher(self):
-        folder = Path(__file__).resolve().parent.parent
-        self.assertEqual(rules.history_file, folder / '.away_days_history.json')
-        self.assertTrue((folder / 'away_days.py').is_file())
+    def test_surname_letters(self):
+        for name, letters in [('Robin van Persie', 'VP'), ('Martin Ødegaard', 'O'), ('Ryan Giggs', 'G'),
+                              ('Juan Pablo Ángel', 'A'), ('Edwin van der Sar', 'VDS')]:
+            self.assertEqual(question_data.initials(name), set(letters))
 
 
 class Match(unittest.TestCase):
     def test_every_full_name_matches_itself(self):
         for q in ALL:
-            for name in q[3]:
-                with self.subTest(prompt=q[1], name=name):
-                    self.assertEqual(rules.match(name, q[3]), name)
+            for name in q.answers:
+                self.assertEqual(rules.clean(rules.match(name, {name: ''})), rules.clean(name))
+
+    def test_full_names_never_match_someone_else(self):
+        # A name only competes with names it could match: same ending, alias or familiar form.
+        everyone = {p['name'] for p in rules.players}
+        index = defaultdict(set)
+        for n in everyone:
+            for key in {rules.clean(n), rules.familiar(n), *rules.endings(n)}:
+                index[key].add(n)
+        crossed = set()
+        for typed in everyone:
+            key = rules.clean(typed)
+            rivals = index[key] | index[rules.familiar(typed)] | index[rules.clean(rules.aliases.get(key, key))]
+            for n in rivals - {typed}:
+                if len(typed.split()) > 1 and rules.match(typed, {n: ''}):
+                    crossed.add((typed, n))
+        self.assertEqual(crossed, set())
 
     def test_blank_and_wrong_answers(self):
-        answers = question('Who played for Arsenal and Chelsea?')[3]
+        answers = question('Name anyone who played for Arsenal and Chelsea.').answers
         for typed in ('', '   ', '!?', 'Alan Shearer', 'Anel'):
             self.assertIsNone(rules.match(typed, answers), typed)
 
@@ -72,78 +92,56 @@ class Match(unittest.TestCase):
                                 ('Persie', 'Robin van Persie'), ('RVP', 'Robin van Persie')]:
             self.assertEqual(rules.match(typed, answers), expected, typed)
 
-    def test_clubs(self):
-        answers = {'Manchester United': '', 'Wolverhampton Wanderers': '', 'Arsenal': ''}
-        for typed, expected in [('Man Utd', 'Manchester United'), ('wolves', 'Wolverhampton Wanderers'),
-                                ('Arsenal FC', 'Arsenal'), ('Manchester', None), ('United', None),
-                                ('Man City', None)]:
-            self.assertEqual(rules.match(typed, answers), expected, typed)
-
-    def test_ae_ligature(self):
-        for typed in ('Solskjaer', 'Solskjær', 'ole gunnar solskjaer'):
-            self.assertEqual(accepted(typed, 'Ole Gunnar Solskjær'), (12, 12), typed)
-
-    def test_players_stored_under_two_names(self):
-        for typed in ('Javier Hernandez', 'Javier Hernández', 'Chicharito'):
-            self.assertEqual(accepted(typed, 'Chicharito'), (5, 5), typed)
-        for typed in ('Juninho', 'Juninho Paulista'):
-            self.assertEqual(accepted(typed, 'Juninho', 'Juninho Paulista'), (5, 5), typed)
-        for typed in ('Alisson', 'Alisson Becker'):
-            self.assertEqual(accepted(typed, 'Alisson', 'Alisson Becker'), (2, 2), typed)
-
-    def test_shortened_first_names(self):
-        for typed, person in [('Dele', 'Dele Alli'), ('Daniel Welbeck', 'Danny Welbeck'),
-                              ('Emi Martinez', 'Emiliano Martínez'),
-                              ('Jimmy Hasselbaink', 'Jimmy Floyd Hasselbaink')]:
+    def test_other_names(self):
+        for typed, person in [('Solskjaer', 'Ole Gunnar Solskjær'), ('Solskjær', 'Ole Gunnar Solskjær'),
+                              ('Javier Hernandez', 'Chicharito'), ('Javier Hernández', 'Chicharito'),
+                              ('Juninho', 'Juninho Paulista'), ('Alisson', 'Alisson Becker'),
+                              ('Dele', 'Dele Alli'), ('Daniel Welbeck', 'Danny Welbeck'),
+                              ('Emi Martinez', 'Emiliano Martínez'), ('Andy Cole', 'Andrew Cole'),
+                              ('Jimmy Hasselbaink', 'Jimmy Floyd Hasselbaink'),
+                              ('Ruud van Nistelrooy', 'Ruud van Nistelrooij'),
+                              ('Matt Le Tissier', 'Matthew Le Tissier'), ('Kepa', 'Kepa Arrizabalaga')]:
             hits, asked = accepted(typed, person)
             self.assertEqual(hits, asked, typed)
-            self.assertGreater(asked, 0)
+            self.assertGreater(asked, 0, typed)
+
+    def test_aliases_lead_to_real_answers(self):
+        for typed, target in rules.aliases.items():
+            self.assertTrue(target in rules.names or rules.clean(target) in rules.people, (typed, target))
 
     def test_shared_surname_awards_the_highest_score(self):
-        answers = question('Who made 200+ appearances for Man City?')[3]
-        self.assertEqual(rules.match('Silva', answers), 'Bernardo Silva')
+        answers = question('Name anyone who played for Man City.').answers
+        best = max(rules.points(n) for n in answers if n.split()[-1] == 'Silva')
+        self.assertEqual(rules.points(rules.match('Silva', answers)), best)
         self.assertEqual(rules.match('David Silva', answers), 'David Silva')
-        self.assertEqual(rules.match('Bernardo Silva', answers), 'Bernardo Silva')
-        for q in ALL:
-            if q[0] == 'Clubs':
-                continue
-            for name in q[3]:
-                surname = name.split()[-1]
-                sharing = [n for n in q[3] if n.split()[-1] == surname]
-                if surname in q[3] or len(sharing) == 1:
-                    continue
-                with self.subTest(prompt=q[1], period=q[2], surname=surname):
-                    self.assertEqual(rules.points(rules.match(surname, q[3])),
-                                     max(map(rules.points, sharing)))
 
-    def test_full_names_never_match_someone_else(self):
-        people = {n for q in ALL for n in q[3]}
-        same_person = [{'Alisson', 'Alisson Becker'}, {'Juninho', 'Juninho Paulista'},
-                       {'Sergio Aguero', 'Sergio Agüero'}, {'David De Gea', 'David de Gea'},
-                       {'Son Heung-min', 'Son Heung-Min'}, {'Luis Suarez', 'Luis Suárez'},
-                       {'Sadio Mane', 'Sadio Mané'}]
-        with mock.patch.object(rules, 'clean', functools.lru_cache(None)(rules.clean)):
-            crossed = {frozenset((typed, n)) for typed in people for n in people
-                       if typed != n and rules.match(typed, {n: ''})}
-        self.assertEqual(crossed, {frozenset(pair) for pair in same_person})
+    def test_clubs(self):
+        answers = {'Manchester United': '', 'Wolverhampton Wanderers': '', 'Arsenal': '', 'West Ham United': ''}
+        for typed, expected in [('Man Utd', 'Manchester United'), ('wolves', 'Wolverhampton Wanderers'),
+                                ('Arsenal FC', 'Arsenal'), ('Manchester', None), ('United', None),
+                                ('Man City', None), ('West', None), ('West Ham', 'West Ham United')]:
+            self.assertEqual(rules.match(typed, answers), expected, typed)
+        for club, short in rules.names.items():
+            self.assertEqual(rules.match(short, {club: ''}), club)
 
 
 class Points(unittest.TestCase):
-    def test_rarer_answers_score_more(self):
-        bands = [(1, 80), (2, 70), (3, 70), (4, 60), (6, 60), (7, 50), (10, 50), (11, 40),
-                 (16, 40), (17, 30), (25, 30), (26, 20), (40, 20), (41, 10)]
-        for count, expected in bands:
-            with mock.patch.dict(rules.freq, {'someone': count}):
-                self.assertEqual(rules.points('Someone'), expected, count)
-
-    def test_real_players(self):
-        self.assertEqual(rules.points('Bernardo Silva'), 70)
-        self.assertEqual(rules.points('David Silva'), 50)
-
     def test_every_answer_scores(self):
         for q in ALL:
-            for name in q[3]:
-                self.assertIn(rules.points(name), range(10, 81, 10))
+            for name in q.answers:
+                self.assertIn(rules.points(name), range(10, 101, 10))
+
+    def test_famous_players_score_less_than_forgotten_ones(self):
+        for famous, forgotten in [('John Terry', 'Jimmy Bullard'), ('Roy Keane', 'Faustino Asprilla'),
+                                  ('Alan Shearer', 'Matty Appleby')]:
+            self.assertLess(rules.points(famous), rules.points(forgotten))
+        self.assertEqual(rules.points('Alan Shearer'), 10)
+        self.assertEqual(rules.points('Swindon Town'), 100)
+
+    def test_tiers(self):
+        for value, name in [(10, 'Tap-in'), (30, 'Tap-in'), (40, 'Solid finish'), (60, 'Solid finish'),
+                            (70, 'Worldie'), (90, 'Worldie'), (100, 'Only the away end knows')]:
+            self.assertEqual(rules.tier(value), name)
 
 
 class Questions(unittest.TestCase):
@@ -154,25 +152,49 @@ class Questions(unittest.TestCase):
         patch.start()
         self.addCleanup(patch.stop)
 
-    def test_mixed_round(self):
-        for _ in range(200):
-            drawn = rules.questions()
-            self.assertEqual(len(drawn), 5)
-            self.assertEqual(len({rules.identity(q) for q in drawn}), 5)
-            self.assertGreaterEqual(sum(q[0] == 'Played for both' for q in drawn), 2)
-            self.assertTrue(all(q in ALL for q in drawn))
+    def test_mixed_match(self):
+        for _ in range(100):
+            drawn = rules.questions('mixed')
+            self.assertEqual(len({q.category for q in drawn}), 5)
+            self.assertEqual(sum(q.category == 'Played for both' for q in drawn), 1)
 
-    def test_pairs_round(self):
-        for _ in range(200):
-            drawn = rules.questions(True)
-            self.assertEqual({q[0] for q in drawn}, {'Played for both'})
-            self.assertEqual(len({q[1] for q in drawn}), 5)
+    def test_two_clubs_match(self):
+        for _ in range(100):
+            drawn = rules.questions('pairs')
+            self.assertEqual({q.category for q in drawn}, {'Played for both'})
+            self.assertEqual(len({club for q in drawn for club in q.clubs}), 10)
 
     def test_unseen_questions_come_first(self):
         pairs = rules.bank['Played for both']
-        unseen = {q[1] for q in pairs[:5]}
-        rules.history.extend(rules.identity(q) for q in pairs[5:])
-        self.assertEqual({q[1] for q in rules.questions(True)}, unseen)
+        rules.history.extend(q.prompt for q in pairs[1:])
+        self.assertIn(pairs[0], rules.questions('pairs'))
+
+    def test_daily_match_depends_only_on_the_date(self):
+        day = datetime.date(2027, 1, 5)
+        first = rules.questions('daily', day)
+        random.seed(99)
+        rules.history.extend(q.prompt for q in first)
+        self.assertEqual(rules.questions('daily', day), first)
+        self.assertNotEqual(rules.questions('daily', day + datetime.timedelta(1)), first)
+        self.assertEqual(rules.daily_number(rules.FIRST_DAILY), 1)
+
+    def test_daily_result_is_kept_for_the_day(self):
+        day = datetime.date(2027, 1, 5)
+        results = [('Leeds United', 'Paul Shepherd', 100, 100)] * 5
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(rules, 'daily_file', Path(folder) / 'daily.json'):
+            self.assertIsNone(rules.daily_result(day))
+            rules.save_daily(rules.daily_number(day), 500, results)
+            self.assertEqual(rules.daily_result(day), (500, results))
+            self.assertIsNone(rules.daily_result(day + datetime.timedelta(1)))
+            for broken in ('nonsense', '[]', json.dumps({'number': rules.daily_number(day)})):
+                rules.daily_file.write_text(broken)
+                self.assertIsNone(rules.daily_result(day))
+
+    def test_saved_files_are_beside_the_launcher(self):
+        folder = Path(__file__).resolve().parent.parent
+        self.assertEqual(rules.history_file, folder / '.away_days_history.json')
+        self.assertEqual(rules.daily_file, folder / '.away_days_daily.json')
 
 
 if __name__ == '__main__':

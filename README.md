@@ -2,7 +2,7 @@
 
 ## Away Days
 
-A five-round Premier League trivia game for the desktop. Type a player, manager or club name and press Enter. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Leeds United in 2000/01**. The more obscure your answer, the more points it earns and the further the ball flies. Surnames work, and accents are optional.
 
 ### Run the game
 
@@ -16,16 +16,24 @@ python3 away_days.py
 
 On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_days.py` and select **Run Python File**.
 
-### Choose a mode
+### Choose a match
 
-- **Mixed quiz** combines Big Six club connections with questions about goals, assists, appearances, awards and league finishes.
-- **Played for both** challenges you to name players who appeared for both clubs in each of five Big Six pairings. Premier League loan appearances count.
+- **Daily** has the same five clues for everyone that day. You get one go, and the result can be compared with friends.
+- **Mixed** draws from more than a thousand clues: clubs, seasons, countries, first names, red cards, own goals and more.
+- **Two clubs** asks for a player who appeared for both clubs in every clue.
 
-Play with 20 seconds per question or choose **Play untimed**. Correct answers earn 10–80 points based on how many questions accept that answer. Three correct answers in a row earn a 30-point bonus.
+You get 20 seconds a clue. Mixed and Two clubs can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
 
-The game remembers recent questions in `.away_days_history.json` beside the script. This local file is ignored by Git.
+| Points | Tier |
+| --- | --- |
+| 100 | Only the away end knows |
+| 70–90 | Worldie |
+| 40–60 | Solid finish |
+| 10–30 | Tap-in |
 
-Select **Copy result** at full time to paste your score into a message.
+Points estimate how hard a player is to think of, from their games, goals, assists, clubs and how recently they played. They don't measure what other people answer. If a surname fits several valid players, you get the one worth most.
+
+The game keeps recent clues in `.away_days_history.json` and today's daily result in `.away_days_daily.json`, both beside the script and ignored by Git.
 
 ### Match sounds
 
@@ -35,13 +43,13 @@ Click **Sound on** or **Sound off** to toggle effects for this session. The clip
 
 ### Football data
 
-The game uses [Premier League match records](https://github.com/ethankaufman/PL-History-Dashboard), [RSSSF historical tables](https://www.rsssf.org/tablese/engchamp.html) and [Premier League awards](https://www.premierleague.com/en/awards). Each clue displays the relevant period.
+Player and club facts cover the Premier League from 1992/93 to 2025/26 and come from [PL-History-Dashboard](https://github.com/ethankaufman/PL-History-Dashboard). Award winners come from [Premier League awards](https://www.premierleague.com/en/awards), up to 2024/25.
 
-`tools/generate_questions.py` rebuilds `awaydays/data/questions.json` from a clone of the match records and lists any differences. It never changes the game data. The original generator wasn't kept, so this one was reconstructed from the questions. League tables and award winners were entered by hand and are not generated.
+`tools/build_players.py` rebuilds the facts and points from a clone of the source and lists any differences. It only changes the game if you add `--write`.
 
 ```sh
 git clone https://github.com/ethankaufman/PL-History-Dashboard
-python3 tools/generate_questions.py PL-History-Dashboard
+python3 tools/build_players.py PL-History-Dashboard
 ```
 
 ### Files
@@ -49,12 +57,13 @@ python3 tools/generate_questions.py PL-History-Dashboard
 | Path | Contents |
 | --- | --- |
 | `away_days.py` | Starts the game |
-| `awaydays/interface.py` | Window, drawing and match flow |
-| `awaydays/rules.py` | Answer matching, points, question selection and history |
+| `awaydays/interface.py`, `awaydays/style.py` | Screens, match flow and colours |
+| `awaydays/flight.py` | The kick animation |
+| `awaydays/rules.py` | Answer matching, points, question selection and the daily match |
 | `awaydays/sounds.py`, `awaydays/sound_clips.py` | Sound playback and the clips |
-| `awaydays/question_data.py` | Loads the questions |
-| `awaydays/data/` | Questions, league tables and award winners as JSON |
-| `tools/generate_questions.py` | Rebuilds the questions and compares them with the game |
+| `awaydays/question_data.py` | Builds the clues from the facts |
+| `awaydays/data/` | Players, clubs and award winners as JSON |
+| `tools/build_players.py` | Rebuilds the facts and compares them with the game |
 
 ### Run the tests
 

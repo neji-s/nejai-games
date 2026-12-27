@@ -1,133 +1,190 @@
-"""Game rules: matching answers, scoring and drawing questions."""
+"""Game rules: matching answers, scoring, drawing questions and the daily match."""
+import datetime
 import json
 import random
 import unicodedata
-from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 
-from .question_data import bank, counts, names, records
+from .question_data import bank, clubs, names, players
+
+TIERS = [(100,'Only the away end knows'),(70,'Worldie'),(40,'Solid finish'),(0,'Tap-in')]
+# How often each kind of question comes up in a mixed match.
+WEIGHTS = {'Wore the shirt':5,'Time machine':5,'Around the world':5,'On the scoresheet':3,'Blink and you missed it':3,
+           'Seeing red':3,'First names':3,'Safe hands':2,'Wrong end':2,'Hat-trick heroes':2,'A to Z':2,
+           'Clubs':1,'Silverware':1,'Well travelled':1,'One-club players':1}
+FIRST_DAILY = datetime.date(2026,12,27)
 
 
+@lru_cache(maxsize=None)
 def clean(s):
-    return ''.join(ch for ch in unicodedata.normalize('NFKD',s.casefold().translate(str.maketrans({'ø':'o','ł':'l','đ':'d','ð':'d','æ':'ae'}))) if ch.isalnum())
+    return ''.join(ch for ch in unicodedata.normalize('NFKD',s.casefold().translate(str.maketrans({'ø':'o','ł':'l','đ':'d','ð':'d','æ':'ae','ı':'i'}))) if ch.isalnum())
 
 
-freq = Counter(n for rows in records.values() for _,n,_ in rows)
-freq.update(counts)
-aliases = {clean(n):n for n in freq}
-for n in freq:
-    if n in names:
-        aliases[clean(names[n])] = n
-        if n.split()[0] not in ('Manchester','Sheffield') and n.split()[-1] in ('City','United','Town','Rovers','County','Wanderers'):
-            aliases.setdefault(clean(n.split()[0]),n)
-    else:
-        aliases[clean(n.split()[-1])] = n
-        aliases[clean(n.partition(' ')[2] or n)] = n
+# Other names people type, and the name in the player list.
+aliases = {}
+for n,short in names.items():
+    aliases[clean(n)] = aliases[clean(short)] = n
+    if n.split()[0] not in ('Manchester','Sheffield','West') and n.split()[-1] in ('City','United','Town','Rovers','County','Wanderers','Athletic','Albion'):
+        aliases[clean(n.split()[0])] = n
 for person,variants in {
     'Erling Haaland':'haland|erling haland|erling braut haaland|erling braut haland',
-    'Jurgen Klopp':'juergen klopp|kloppo','Jose Mourinho':'the special one',
-    'Sergio Aguero':'kun aguero|sergio kun aguero',
-    'Alex Ferguson':'sir alex ferguson|fergie|saf|sir alex',
-    'Kenny Dalglish':'sir kenny dalglish', 'Andrew Cole':'andy cole',
-    'Kevin De Bruyne':'kdb', 'Virgil van Dijk':'vvd','Cristiano Ronaldo':'cr7',
-    'Son Heung-min':'son|heung min son|sonny','Mohamed Salah':'mo salah|mohammed salah',
-    'Alisson':'alisson becker','Ederson':'ederson moraes',
-    'Trent Alexander-Arnold':'taa|trent','Robin van Persie':'rvp','Pep Guardiola':'pep',
-    'Juninho':'juninho paulista','Freddie Ljungberg':'fredrik ljungberg',
+    'Sergio Agüero':'kun aguero|sergio kun aguero','Andrew Cole':'andy cole',
+    'Kevin De Bruyne':'kdb','Virgil van Dijk':'vvd','Cristiano Ronaldo':'cr7',
+    'Son Heung-Min':'son|heung min son|sonny','Mohamed Salah':'mo salah|mohammed salah',
+    'Alisson Becker':'alisson','Ederson':'ederson moraes','Ruud van Nistelrooij':'ruud van nistelrooy|van nistelrooy|nistelrooy|rvn',
+    'Trent Alexander-Arnold':'taa|trent','Robin van Persie':'rvp',
+    'Juninho Paulista':'juninho','Freddie Ljungberg':'fredrik ljungberg',
+    'Cesc Fàbregas':'cesc','Jimmy Floyd Hasselbaink':'jfh|jimmy hasselbaink','Pierre-Emerick Aubameyang':'auba',
+    'Steven Gerrard':'stevie g','Kepa Arrizabalaga':'kepa','Matthew Le Tissier':'matt le tissier|le tiss',
+    'Geremi Sorele Nijtap Fotso':'geremi','Park Ji-Sung':'park|ji sung park','Chicharito':'javier hernandez|chicharito hernandez',
+    'Ki Sung-Yueng':'ki|sung yueng ki','Paul Gascoigne':'gazza','Dele Alli':'dele','Danny Welbeck':'daniel welbeck',
+    'Emiliano Martínez':'emi martinez','Kanu':'nwankwo kanu','Yakubu':'yakubu aiyegbeni',
     'Manchester United':'man utd|manchester utd|man u|mufc','Manchester City':'mcfc',
-    'Nottingham Forest':'forest|notts forest','Aston Villa':'villa',
+    'Nottingham Forest':'forest|notts forest|nottm forest','Aston Villa':'villa',
     'Tottenham Hotspur':'tottenham','Brighton & Hove Albion':'brighton and hove albion',
     'Sheffield United':'sheffield utd|sheff united','West Bromwich Albion':'wba',
-    'Newcastle United':'newcastle utd','West Ham United':'west ham utd',
-    'Crystal Palace':'palace','Wolverhampton Wanderers':'wolves'
+    'Newcastle United':'newcastle utd','West Ham United':'west ham utd','Crystal Palace':'palace',
 }.items():
     for v in variants.split('|'):
         aliases[clean(v)] = person
 
-freq=Counter(clean(n) for group in bank.values() for q in group for n in q[3])
-aliases.update({'cesc':'Cesc Fabregas','jfh':'Jimmy Floyd Hasselbaink','auba':'Pierre-Emerick Aubameyang',
-                'stevieg':'Steven Gerrard','kepa':'Kepa Arrizabalaga','mattletissier':'Matthew Le Tissier',
-                'geremi':'Geremi Sorele Nijtap Fotso','park':'Park Ji-Sung','jisungpark':'Park Ji-Sung','chicharito':'Javier Hernandez','chicharitohernandez':'Javier Hernandez',
-                'ki':'Ki Sung-Yueng','sungyuengki':'Ki Sung-Yueng','rubenloftuscheek':'Ruben Loftus-Cheek','gazza':'Paul Gascoigne',
-                'dele':'Dele Alli','danielwelbeck':'Danny Welbeck','emimartinez':'Emiliano Martínez',
-                'jimmyhasselbaink':'Jimmy Floyd Hasselbaink'})
+# First names people swap freely.
+SAME = {name:group.split()[0] for group in ('andrew andy','anthony tony','benjamin ben','christopher chris',
+    'daniel danny dan','david dave','edward eddie ed','gareth gaz','gregory greg','james jamie jim jimmy',
+    'jonathan jon jonny john','joseph joe joey','joshua josh','kenneth ken kenny','lawrence lawrie',
+    'leonard lee len','matthew matt matty','michael mike mick micky','nathaniel nathan nat','nicholas nick nicky',
+    'oliver ollie','patrick pat paddy','peter pete','philip phillip phil','raymond ray','richard rich ricky dick',
+    'robert rob robbie bob bobby','ronald ron ronnie','samuel sam sammy','stephen steven steve stevie',
+    'stuart stewart stu','terence terry','thomas tom tommy','timothy tim','william will bill billy willie',
+    'zachary zak zach') for name in group.split()}
+
+
+@lru_cache(maxsize=None)
+def familiar(s):
+    """Clean a name after replacing a short first name, so Matt and Matthew agree."""
+    first,_,rest=s.strip().partition(' ')
+    return SAME.get(clean(first),clean(first))+' '+clean(rest) if clean(rest) else ''
+
+
+scores = {}
+for p in players:
+    # Where players share a name, the more famous one sets the points.
+    scores.setdefault(clean(p['name']),p['points'])
+club_scores = {clean(n):c['points'] for n,c in clubs.items()}
+people = set(scores)
+
+
+@lru_cache(maxsize=None)
+def endings(n):
+    """Return each way to shorten a full name to a surname."""
+    words=n.split()
+    return {clean(''.join(words[i:])) for i in range(1,len(words))}
 
 
 def match(s, answers):
     key=clean(s)
     if not key:
         return None
-    # Some players are stored under two names, so resolve both sides.
     person=clean(aliases.get(key,key))
     for n in answers:
         if key==clean(n):
             return n
+    # Only relax the first name if this is not already another player's exact name.
+    nickname=familiar(s) if key not in people else ''
     found=[]
     for n in answers:
         if n in names:
             if n==aliases.get(key) or (key.endswith('fc') and n==aliases.get(key[:-2])):
                 return n
-        elif person==clean(aliases.get(clean(n),n)) or any(key==clean(''.join(n.split()[i:])) for i in range(1,len(n.split()))):
+        elif person==clean(n) or key in endings(n) or (nickname and nickname==familiar(n)):
             found.append(n)
     # A surname can fit several answers. Award the one worth most.
     return max(found,key=points,default=None)
 
 
 def points(n):
-    count=freq[clean(n)]
-    return next(value for cutoff,value in [(1,80),(3,70),(6,60),(10,50),(16,40),(25,30),(40,20),(9999,10)] if count<=cutoff)
+    return club_scores[clean(n)] if n in names else scores[clean(n)]
 
 
-history_file=Path(__file__).resolve().parent.parent/'.away_days_history.json'  # Beside away_days.py.
+def tier(value):
+    return next(name for least,name in TIERS if value>=least)
+
+
+folder=Path(__file__).resolve().parent.parent  # Beside away_days.py.
+history_file=folder/'.away_days_history.json'
+daily_file=folder/'.away_days_daily.json'
 try:
-    history=json.loads(history_file.read_text())
+    history=json.loads(history_file.read_text(encoding='utf-8'))
     if not isinstance(history,list) or not all(isinstance(h,str) for h in history):
         history=[]
 except (OSError,ValueError):
     history=[]
 
 
-def identity(q):
-    return q[1]+' '+q[2]
+def pick(options, rng):
+    return options[int(rng.random()*len(options))]
 
 
-def questions(pairs_only=False):
-    # Draw unseen clues first. Once a pool is exhausted, recycle its oldest clues.
-    other=random.sample(['Club legends','Finishers','Playmakers','Opposition','Hat-tricks',
-                         'Season scorers','Century club','Career records','Career paths',
-                         'Journeymen','Awards','Tables'],2)
-    pairs='Played for both'
-    groups=[pairs]*5 if pairs_only else [pairs,pairs,random.choice([pairs,'Scored for both']),*other]
-    out=[]
-    used=set()
-    teams=set()
-    rank={k:i for i,k in enumerate(history)}
-    for group in groups:
-        def clubs(q):
-            if group not in (pairs,'Scored for both'):
-                return set()
-            return set(q[1].split(' for ',1)[1].rstrip('?').split(' and '))
-        pool=[q for q in bank[group] if q[1].split(' for ')[-1] not in used]
-        oldest=min(rank.get(identity(q),-1) for q in pool)
-        choices=[q for q in pool if rank.get(identity(q),-1)==oldest]
-        diverse=[q for q in choices if not clubs(q)&teams]
-        options=diverse or choices
-        q=random.choices(options,weights=[min(len(x[3]),25) for x in options])[0]
+def draw(categories, rng, seen):
+    """Draw one question per category, avoiding repeated clubs and recent questions."""
+    rank={k:i for i,k in enumerate(seen)}
+    out,worn=[],set()
+    for category in categories:
+        pool=[q for q in bank[category] if q not in out]
+        fresh=[q for q in pool if not worn&set(q.clubs)] or pool
+        oldest=min(rank.get(q.prompt,-1) for q in fresh)
+        q=pick([q for q in fresh if rank.get(q.prompt,-1)==oldest],rng)
         out.append(q)
-        used.add(q[1].split(' for ')[-1])
-        teams.update(clubs(q))
-    # Keep the oldest pair first when a mixed match spans two cycles.
-    pair_order=[q for q in out if q[0]==pairs]
-    random.shuffle(out)
-    return [pair_order.pop() if q[0]==pairs else q for q in out]
+        worn.update(q.clubs)
+    return out
+
+
+def mixture(rng):
+    """Return a pairing and four other kinds of question, in random order."""
+    chosen=['Played for both']
+    while len(chosen)<5:
+        choices=[c for c in WEIGHTS if c not in chosen]
+        chosen.append(pick([c for c in choices for _ in range(WEIGHTS[c])],rng))
+    return sorted(chosen,key=lambda c:rng.random())
+
+
+def questions(mode='mixed', today=None):
+    """Return five questions. The daily match is the same for everyone on that date."""
+    if mode=='daily':
+        rng=random.Random(f'Away Days {daily_number(today)}')
+        return draw(mixture(rng),rng,[])
+    categories=['Played for both']*5 if mode=='pairs' else mixture(random)
+    return draw(categories,random,history)
 
 
 def remember(q):
-    key=identity(q)
-    if key in history:
-        history.remove(key)
-    history.append(key)
+    if q.prompt in history:
+        history.remove(q.prompt)
+    history.append(q.prompt)
     try:
-        history_file.write_text(json.dumps(history))
+        history_file.write_text(json.dumps(history),encoding='utf-8')
     except OSError:
         pass  # A read-only folder still permits in-session rotation.
+
+
+def daily_number(today=None):
+    return ((today or datetime.date.today())-FIRST_DAILY).days+1
+
+
+def daily_result(today=None):
+    """Return today's finished daily match, or None if it has not been played."""
+    try:
+        saved=json.loads(daily_file.read_text(encoding='utf-8'))
+        if saved['number']==daily_number(today) and len(saved['results'])==5:
+            return int(saved['score']),[(str(a),str(b),int(c),int(d)) for a,b,c,d in saved['results']]
+    except (OSError,ValueError,KeyError,TypeError):
+        pass
+    return None
+
+
+def save_daily(number, score, results):
+    try:
+        daily_file.write_text(json.dumps({'number':number,'score':score,'results':results}),encoding='utf-8')
+    except OSError:
+        pass
