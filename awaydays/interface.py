@@ -5,7 +5,7 @@ from math import ceil, cos, pi, sin
 from time import monotonic
 from tkinter import font as tkfont
 
-from .flight import Flight
+from .goals import Goal
 from .rules import (daily_number, daily_result, match, points, questions, remember, save_daily, tier)
 from .sounds import MatchSound
 from .style import GOAL, INK, LINE, MISS, RAISED, SCARVES, SOFT, SURFACE, WHITE, blend, kits, readable
@@ -14,7 +14,7 @@ W, H, M = 960, 640, 48
 SECONDS = 20
 FONTS = ('Avenir Next', 'Helvetica Neue', 'Segoe UI', 'Inter', 'Arial')
 MODES = [('daily','Daily'),('mixed','Mixed'),('pairs','Two clubs')]
-MARKS = {'Only the away end knows':'⭐','Worldie':'⚡','Solid finish':'⚽','Tap-in':'✅'}
+MARKS = {'Only the away end knows':'⭐','Puskas worthy':'🏆','Worldie':'⚡','Solid finish':'⚽','Tap-in':'✅'}
 
 
 def share_text(score,results,mode,number=0):
@@ -62,8 +62,8 @@ class Game:
         elif self.page=='home':
             self.kick_off()
         elif monotonic()-self.answered>=.5:
-            # A double press must not skip the kick, the answer or the result.
-            if self.page=='flight':
+            # A double press must not skip the goal, the answer or the result.
+            if self.page=='goal':
                 self.answer()
             elif self.page=='answer':
                 self.advance()
@@ -149,7 +149,7 @@ class Game:
         self.highlight(next((i for x,y,X,Y,i,_,_ in self.buttons if x<=e.x<=X and y<=e.y<=Y),None))
 
     def click(self,e):
-        if self.page=='flight':
+        if self.page=='goal':
             if monotonic()-self.answered>=.5:
                 self.answer()
             return
@@ -230,7 +230,7 @@ class Game:
         self.label(M-5,100,'Away',108)
         self.label(M-5,200,'Days',108)
         self.label(M,280,'One clue. Thousands of answers.',19,width=450)
-        self.label(M,308,'The more obscure your answer, the further it flies.',16,SOFT,bold=False,width=440)
+        self.label(M,308,'The more obscure your answer, the better the goal.',16,SOFT,bold=False,width=440)
         self.rect(M,342,420,52,SURFACE,26)
         for i,(mode,title) in enumerate(MODES):
             chosen=mode==self.mode
@@ -388,11 +388,11 @@ class Game:
         def land():
             self.sound.play("streak" if bonus or worth==100 else "goal" if correct else "miss")
         if raw:
-            # Points are settled by now. The kick only shows them.
-            self.clear('flight')
+            # Points are settled by now. The goal only shows them.
+            self.clear('goal')
             self.answered=monotonic()
-            shirts=[colour for club in self.question.clubs for colour in kits[club]]
-            Flight(self,worth or None,shirts or [kits[c][0] for c in SCARVES[:8]],tier,land,self.answer)
+            club=next(iter(self.question.clubs),None) or random.choice(SCARVES)
+            Goal(self,worth or None,kits[club],tier,land,self.answer)
         else:
             land()
             self.answer()

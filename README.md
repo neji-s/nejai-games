@@ -2,7 +2,7 @@
 
 ## Away Days
 
-A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 2003/04**. The more obscure your answer, the more points it earns and the further the ball flies. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 2003/04**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, and accents are optional.
 
 ### Run the game
 
@@ -29,9 +29,12 @@ You get 20 seconds a clue. Mixed and Two clubs can also be played untimed. Three
 | Points | Tier |
 | --- | --- |
 | 100 | Only the away end knows |
-| 70–90 | Worldie |
-| 40–60 | Solid finish |
-| 10–30 | Tap-in |
+| 85 | Puskas worthy |
+| 60 | Worldie |
+| 30 | Solid finish |
+| 10 | Tap-in |
+
+Each tier plays its own goal. A worldie recreates Gerrard's equaliser in the 2006 FA Cup final, and Puskas worthy recreates Maradona's run against England in 1986. Both are approximate. Press Enter or click to skip a goal.
 
 Points estimate how hard a player is to think of, from their games, goals, assists, clubs and how recently they played. Managers are ranked by the games they took charge of. Points don't measure what other people answer. If a surname fits several valid answers, you get the least famous one.
 
@@ -60,7 +63,8 @@ python3 tools/build_players.py PL-History-Dashboard
 | --- | --- |
 | `away_days.py` | Starts the game |
 | `awaydays/interface.py`, `awaydays/style.py` | Screens, match flow and colours |
-| `awaydays/flight.py` | The kick animation |
+| `awaydays/goals.py` | The goal played for each tier |
+| `awaydays/stage.py` | The 3D pitch, players, crowd and camera |
 | `awaydays/rules.py` | Answer matching, points, question selection and the daily match |
 | `awaydays/sounds.py`, `awaydays/sound_clips.py` | Sound playback and the clips |
 | `awaydays/question_data.py` | Builds the clues from the facts |

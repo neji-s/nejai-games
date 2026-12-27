@@ -161,7 +161,7 @@ class Points(unittest.TestCase):
     def test_every_answer_scores(self):
         for q in ALL:
             for name in q.answers:
-                self.assertIn(rules.points(name, q.kind), range(10, 101, 10))
+                self.assertIn(rules.points(name, q.kind), (10, 30, 60, 85, 100))
 
     def test_famous_players_score_less_than_forgotten_ones(self):
         for famous, forgotten in [('John Terry', 'Jimmy Bullard'), ('Roy Keane', 'Faustino Asprilla'),
@@ -171,8 +171,8 @@ class Points(unittest.TestCase):
         self.assertEqual(rules.points('Swindon Town', 'club'), 100)
 
     def test_tiers(self):
-        for value, name in [(10, 'Tap-in'), (30, 'Tap-in'), (40, 'Solid finish'), (60, 'Solid finish'),
-                            (70, 'Worldie'), (90, 'Worldie'), (100, 'Only the away end knows')]:
+        for value, name in [(10, 'Tap-in'), (30, 'Solid finish'), (60, 'Worldie'),
+                            (85, 'Puskas worthy'), (100, 'Only the away end knows')]:
             self.assertEqual(rules.tier(value), name)
 
 

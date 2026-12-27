@@ -9,7 +9,7 @@ Written against source commit 07ef2e873d61d5c74d644b103952fb75876ce653.
 Points estimate how hard a player is to think of. They are not based on what people answer.
 Every game, goal and assist adds to a player's fame, more so at a big club or in recent
 seasons. Goalkeepers get extra for each game, since they rarely score. Players are then
-ranked: the most famous are worth 10 and the least 100. Award winners are worth 20 at most.
+ranked: the most famous are worth 10 and the least 100. Award winners are always worth 10.
 Managers are ranked in the same way, by the league games they took charge of.
 
 Managers come from the season pages in data/raw/seasons, which list each club's manager and
@@ -28,8 +28,8 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / 'awaydays' / 'data'
 FIRST, LAST = 1992, 2025
 BIG = {'Arsenal', 'Chelsea', 'Liverpool', 'Manchester City', 'Manchester United', 'Tottenham Hotspur'}
-# Points, and how many of the most famous players are worth that or less.
-BANDS = [(10, 100), (20, 220), (30, 380), (40, 600), (50, 900), (60, 1300), (70, 1850), (80, 2600), (90, 3500)]
+# How many of the most famous players are in each band. Everyone else is worth 100.
+BANDS = [(10, 386), (30, 1300), (60, 2600), (85, 3500)]
 
 
 def rows(source, name):
@@ -65,7 +65,7 @@ def build_players(source):
 
     def points(p):
         value = next((value for value, limit in BANDS if order[p] < limit), 100)
-        return min(value, 20) if people[p]['name'] in winners else value
+        return 10 if people[p]['name'] in winners else value
 
     return [{'name': people[p]['name'], 'country': people[p]['country'], 'position': people[p]['position'],
              'points': points(p), 'seasons': history[p]} for p in sorted(order, key=order.get)]
@@ -78,8 +78,7 @@ def build_clubs(source):
 
     def points(club):
         seasons = len(finishes[club])
-        return next((value for value, limit in [(10, 28), (20, 18), (30, 14), (40, 11), (50, 9), (60, 7), (80, 4),
-                                                (90, 2)] if seasons >= limit), 100)
+        return next((value for value, limit in [(10, 14), (30, 7), (60, 4), (85, 2)] if seasons >= limit), 100)
     return {club: {'points': points(club), 'finishes': finishes[club]} for club in sorted(finishes)}
 
 
@@ -234,7 +233,7 @@ def build_managers(source):
     if unknown:
         print('no manager found at the end of', unknown)
     order = sorted(fame, key=lambda key: (-fame[key], key))
-    limits = [(10, 12), (20, 25), (30, 40), (40, 60), (50, 85), (60, 110), (70, 140), (80, 170), (90, 205)]
+    limits = [(10, 40), (30, 110), (60, 170), (85, 205)]
     return [{'name': spelling[key], 'country': countries[key].most_common(1)[0][0],
              'points': next((value for value, limit in limits if rank < limit), 100),
              'titles': titles[key], 'seasons': [list(spell) for spell in sorted(spells[key], key=lambda s: s[1])]}

@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .question_data import bank, clubs, managers, names, players
 
-TIERS = [(100,'Only the away end knows'),(70,'Worldie'),(40,'Solid finish'),(0,'Tap-in')]
+TIERS = [(100,'Only the away end knows'),(85,'Puskas worthy'),(60,'Worldie'),(30,'Solid finish'),(0,'Tap-in')]
 # How often each kind of question comes up in a mixed match.
 WEIGHTS = {'In the dugout':6,'Time machine':5,'Around the world':5,'Wore the shirt':4,'Season scorers':3,'Career totals':3,
            'New signing':3,'On the scoresheet':3,'Blink and you missed it':3,'Seeing red':3,'First names':3,'Safe hands':2,
