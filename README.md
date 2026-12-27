@@ -2,7 +2,7 @@
 
 ## Away Days
 
-A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Leeds United in 2000/01**. The more obscure your answer, the more points it earns and the further the ball flies. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 2003/04**. The more obscure your answer, the more points it earns and the further the ball flies. Surnames work, and accents are optional.
 
 ### Run the game
 
@@ -19,8 +19,10 @@ On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_
 ### Choose a match
 
 - **Daily** has the same five clues for everyone that day. You get one go, and the result can be compared with friends.
-- **Mixed** draws from more than a thousand clues: clubs, seasons, countries, first names, red cards, own goals and more.
-- **Two clubs** asks for a player who appeared for both clubs in every clue.
+- **Mixed** draws from more than 600 clues about players and managers: seasons, countries, career totals, first names, red cards and more.
+- **Two clubs** asks for someone who played or scored for both clubs in every clue.
+
+Any club named in a clue is one of the Big Six: Arsenal, Chelsea, Liverpool, Man City, Man United or Spurs. Other clues cover the whole league, so any player can be an answer.
 
 You get 20 seconds a clue. Mixed and Two clubs can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
 
@@ -31,7 +33,7 @@ You get 20 seconds a clue. Mixed and Two clubs can also be played untimed. Three
 | 40–60 | Solid finish |
 | 10–30 | Tap-in |
 
-Points estimate how hard a player is to think of, from their games, goals, assists, clubs and how recently they played. They don't measure what other people answer. If a surname fits several valid players, you get the one worth most.
+Points estimate how hard a player is to think of, from their games, goals, assists, clubs and how recently they played. Managers are ranked by the games they took charge of. Points don't measure what other people answer. If a surname fits several valid answers, you get the least famous one.
 
 The game keeps recent clues in `.away_days_history.json` and today's daily result in `.away_days_daily.json`, both beside the script and ignored by Git.
 
@@ -43,7 +45,7 @@ Click **Sound on** or **Sound off** to toggle effects for this session. The clip
 
 ### Football data
 
-Player and club facts cover the Premier League from 1992/93 to 2025/26 and come from [PL-History-Dashboard](https://github.com/ethankaufman/PL-History-Dashboard). Award winners come from [Premier League awards](https://www.premierleague.com/en/awards), up to 2024/25.
+Player, manager and club facts cover the Premier League from 1992/93 to 2025/26 and come from [PL-History-Dashboard](https://github.com/ethankaufman/PL-History-Dashboard). Four Big Six caretakers missing from that source were added by hand: Freddie Ljungberg, Graham Rix, Steve Holland and Darren Fletcher. Some short caretaker spells at other clubs are still missing. Award winners come from [Premier League awards](https://www.premierleague.com/en/awards), up to 2024/25.
 
 `tools/build_players.py` rebuilds the facts and points from a clone of the source and lists any differences. It only changes the game if you add `--write`.
 
@@ -62,7 +64,7 @@ python3 tools/build_players.py PL-History-Dashboard
 | `awaydays/rules.py` | Answer matching, points, question selection and the daily match |
 | `awaydays/sounds.py`, `awaydays/sound_clips.py` | Sound playback and the clips |
 | `awaydays/question_data.py` | Builds the clues from the facts |
-| `awaydays/data/` | Players, clubs and award winners as JSON |
+| `awaydays/data/` | Players, managers, clubs and award winners as JSON |
 | `tools/build_players.py` | Rebuilds the facts and compares them with the game |
 
 ### Run the tests

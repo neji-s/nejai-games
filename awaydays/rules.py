@@ -6,13 +6,14 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-from .question_data import bank, clubs, names, players
+from .question_data import bank, clubs, managers, names, players
 
 TIERS = [(100,'Only the away end knows'),(70,'Worldie'),(40,'Solid finish'),(0,'Tap-in')]
 # How often each kind of question comes up in a mixed match.
-WEIGHTS = {'Wore the shirt':5,'Time machine':5,'Around the world':5,'On the scoresheet':3,'Blink and you missed it':3,
-           'Seeing red':3,'First names':3,'Safe hands':2,'Wrong end':2,'Hat-trick heroes':2,'A to Z':2,
-           'Clubs':1,'Silverware':1,'Well travelled':1,'One-club players':1}
+WEIGHTS = {'In the dugout':6,'Time machine':5,'Around the world':5,'Wore the shirt':4,'Season scorers':3,'Career totals':3,
+           'New signing':3,'On the scoresheet':3,'Blink and you missed it':3,'Seeing red':3,'First names':3,'Safe hands':2,
+           'Wrong end':2,'Hat-trick heroes':2,'A to Z':2,'Well travelled':2,'Clubs':1,'Silverware':1,'One-club players':1}
+PAIRINGS = ('Played for both','Scored for both')
 FIRST_DAILY = datetime.date(2026,12,27)
 
 
@@ -40,6 +41,10 @@ for person,variants in {
     'Geremi Sorele Nijtap Fotso':'geremi','Park Ji-Sung':'park|ji sung park','Chicharito':'javier hernandez|chicharito hernandez',
     'Ki Sung-Yueng':'ki|sung yueng ki','Paul Gascoigne':'gazza','Dele Alli':'dele','Danny Welbeck':'daniel welbeck',
     'Emiliano Martínez':'emi martinez','Kanu':'nwankwo kanu','Yakubu':'yakubu aiyegbeni',
+    'Alex Ferguson':'fergie|saf|sir alex|sir alex ferguson','Pep Guardiola':'pep','José Mourinho':'the special one',
+    'Kenny Dalglish':'sir kenny dalglish|king kenny','Bobby Robson':'sir bobby robson|sir bobby',
+    'Sam Allardyce':'big sam','Mauricio Pochettino':'poch','Jürgen Klopp':'juergen klopp|kloppo',
+    'Nuno Espírito Santo':'nuno','Louis van Gaal':'lvg','Osvaldo Ardiles':'ossie ardiles',
     'Manchester United':'man utd|manchester utd|man u|mufc','Manchester City':'mcfc',
     'Nottingham Forest':'forest|notts forest|nottm forest','Aston Villa':'villa',
     'Tottenham Hotspur':'tottenham','Brighton & Hove Albion':'brighton and hove albion',
@@ -54,7 +59,7 @@ SAME = {name:group.split()[0] for group in ('andrew andy','anthony tony','benjam
     'daniel danny dan','david dave','edward eddie ed','gareth gaz','gregory greg','james jamie jim jimmy',
     'jonathan jon jonny john','joseph joe joey','joshua josh','kenneth ken kenny','lawrence lawrie',
     'leonard lee len','matthew matt matty','michael mike mick micky','nathaniel nathan nat','nicholas nick nicky',
-    'oliver ollie','patrick pat paddy','peter pete','philip phillip phil','raymond ray','richard rich ricky dick',
+    'oliver ollie','patrick pat paddy','peter pete','philip phillip phil','rafael rafa','raymond ray','richard rich ricky dick',
     'robert rob robbie bob bobby','ronald ron ronnie','samuel sam sammy','stephen steven steve stevie',
     'stuart stewart stu','terence terry','thomas tom tommy','timothy tim','william will bill billy willie',
     'zachary zak zach') for name in group.split()}
@@ -67,12 +72,12 @@ def familiar(s):
     return SAME.get(clean(first),clean(first))+' '+clean(rest) if clean(rest) else ''
 
 
-scores = {}
+# Points for each kind of answer. Someone can be a famous player but a forgotten manager.
+scores = {'player':{},'manager':{clean(m['name']):m['points'] for m in managers},
+          'club':{clean(n):c['points'] for n,c in clubs.items()}}
 for p in players:
     # Where players share a name, the more famous one sets the points.
-    scores.setdefault(clean(p['name']),p['points'])
-club_scores = {clean(n):c['points'] for n,c in clubs.items()}
-people = set(scores)
+    scores['player'].setdefault(clean(p['name']),p['points'])
 
 
 @lru_cache(maxsize=None)
@@ -82,7 +87,7 @@ def endings(n):
     return {clean(''.join(words[i:])) for i in range(1,len(words))}
 
 
-def match(s, answers):
+def match(s, answers, kind='player'):
     key=clean(s)
     if not key:
         return None
@@ -91,20 +96,20 @@ def match(s, answers):
         if key==clean(n):
             return n
     # Only relax the first name if this is not already another player's exact name.
-    nickname=familiar(s) if key not in people else ''
+    nickname=familiar(s) if key not in scores[kind] else ''
     found=[]
     for n in answers:
-        if n in names:
+        if kind=='club':
             if n==aliases.get(key) or (key.endswith('fc') and n==aliases.get(key[:-2])):
                 return n
         elif person==clean(n) or key in endings(n) or (nickname and nickname==familiar(n)):
             found.append(n)
-    # A surname can fit several answers. Award the one worth most.
-    return max(found,key=points,default=None)
+    # A surname can fit several answers. Award the least famous.
+    return max(found,key=lambda n:points(n,kind),default=None)
 
 
-def points(n):
-    return club_scores[clean(n)] if n in names else scores[clean(n)]
+def points(n, kind='player'):
+    return scores[kind][clean(n)]
 
 
 def tier(value):
@@ -131,7 +136,8 @@ def draw(categories, rng, seen):
     rank={k:i for i,k in enumerate(seen)}
     out,worn=[],set()
     for category in categories:
-        pool=[q for q in bank[category] if q not in out]
+        # Two clubs can meet only once in a match, whether for games or goals.
+        pool=[q for q in bank[category] if q not in out and (len(q.clubs)<2 or q.clubs not in [o.clubs for o in out])]
         fresh=[q for q in pool if not worn&set(q.clubs)] or pool
         oldest=min(rank.get(q.prompt,-1) for q in fresh)
         q=pick([q for q in fresh if rank.get(q.prompt,-1)==oldest],rng)
@@ -142,7 +148,7 @@ def draw(categories, rng, seen):
 
 def mixture(rng):
     """Return a pairing and four other kinds of question, in random order."""
-    chosen=['Played for both']
+    chosen=[pick([*PAIRINGS,PAIRINGS[0]],rng)]
     while len(chosen)<5:
         choices=[c for c in WEIGHTS if c not in chosen]
         chosen.append(pick([c for c in choices for _ in range(WEIGHTS[c])],rng))
@@ -154,7 +160,7 @@ def questions(mode='mixed', today=None):
     if mode=='daily':
         rng=random.Random(f'Away Days {daily_number(today)}')
         return draw(mixture(rng),rng,[])
-    categories=['Played for both']*5 if mode=='pairs' else mixture(random)
+    categories=[random.choice(PAIRINGS) for _ in range(5)] if mode=='pairs' else mixture(random)
     return draw(categories,random,history)
 
 

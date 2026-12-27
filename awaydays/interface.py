@@ -229,7 +229,7 @@ class Game:
         self.scarf(520,H,True)
         self.label(M-5,100,'Away',108)
         self.label(M-5,200,'Days',108)
-        self.label(M,280,'One clue. Thousands of players.',19,width=450)
+        self.label(M,280,'One clue. Thousands of answers.',19,width=450)
         self.label(M,308,'The more obscure your answer, the further it flies.',16,SOFT,bold=False,width=440)
         self.rect(M,342,420,52,SURFACE,26)
         for i,(mode,title) in enumerate(MODES):
@@ -247,8 +247,8 @@ class Game:
         else:
             self.button(M,412,240,60,'Kick off',self.kick_off,WHITE,20)
             self.button(M+252,412,168,60,'Play untimed',lambda:self.start(False),RAISED,16)
-            note=('Every clue names two clubs. Find someone who played for both.' if self.mode=='pairs'
-                  else 'Five clues from more than a thousand, 20 seconds each.')
+            note=('Every clue pairs two of the Big Six. Find the link.' if self.mode=='pairs'
+                  else 'Players, managers and the Big Six. 20 seconds a clue.')
         self.label(M,498,note,15,SOFT,bold=False,width=420)
         if self.best:
             self.label(M+116,590,f'Session best {self.best} pts',15)
@@ -373,13 +373,13 @@ class Game:
             return
         if self.timed and monotonic()>=self.end:
             raw = None
-        name = match(raw or '',self.answers)
+        name = match(raw or '',self.answers,self.question.kind)
         correct = name in self.answers
         self.streak = self.streak+1 if correct else 0
         bonus = 30 if self.streak==3 else 0
         if bonus:
             self.streak = 0
-        worth = points(name) if correct else 0
+        worth = points(name,self.question.kind) if correct else 0
         self.score += worth+bonus
         reply = name if correct else (raw or ('Time expired' if raw is None else 'Passed'))
         clubs = ' and '.join(self.question.clubs)
@@ -419,12 +419,12 @@ class Game:
         self.label(M,298,self.scope(),15,SOFT,bold=False,width=W-2*M)
         choices=list(self.answers)
         random.shuffle(choices)
-        for i,n in enumerate(sorted(choices,key=points,reverse=True)[:3]):
+        for i,n in enumerate(sorted(choices,key=lambda n:points(n,self.question.kind),reverse=True)[:3]):
             y=354+58*i
             self.c.create_line(M,y-28,W-M,y-28,fill=LINE)
             self.label(M,y,n,20,width=400)
             self.label(500,y,self.answers[n],16,SOFT,bold=False,width=280)
-            self.label(W-M,y,f'{points(n)} pts',18,anchor='e')
+            self.label(W-M,y,f'{points(n,self.question.kind)} pts',18,anchor='e')
         self.label(M,518,'Three of the most obscure answers.' if len(self.answers)>3 else '',14,SOFT,bold=False)
         self.sound_control(M,564)
         self.button(W-M-240,554,240,60,'Next round' if self.schedule else 'See result',self.advance,WHITE,20)
