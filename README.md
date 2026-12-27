@@ -25,11 +25,13 @@ Play with 20 seconds per question or choose **Play untimed**. Correct answers ea
 
 The game remembers recent questions in `.away_days_history.json` beside the script. This local file is ignored by Git.
 
+Select **Copy result** at full time to paste your score into a message.
+
 ### Match sounds
 
 A whistle starts the game and a double whistle ends it. Correct answers trigger a cheer, with a longer celebration for a hat-trick. A short sound marks a miss, pass or timeout.
 
-Click **Sound on** or **Sound off** on any screen to toggle effects for this session. The clips are included with the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
+Click **Sound on** or **Sound off** to toggle effects for this session. The clips are included with the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
 
 ### Football data
 
