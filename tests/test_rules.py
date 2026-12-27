@@ -89,6 +89,14 @@ class Match(unittest.TestCase):
         for typed in ('Alisson', 'Alisson Becker'):
             self.assertEqual(accepted(typed, 'Alisson', 'Alisson Becker'), (2, 2), typed)
 
+    def test_shortened_first_names(self):
+        for typed, person in [('Dele', 'Dele Alli'), ('Daniel Welbeck', 'Danny Welbeck'),
+                              ('Emi Martinez', 'Emiliano Martínez'),
+                              ('Jimmy Hasselbaink', 'Jimmy Floyd Hasselbaink')]:
+            hits, asked = accepted(typed, person)
+            self.assertEqual(hits, asked, typed)
+            self.assertGreater(asked, 0)
+
     def test_full_names_never_match_someone_else(self):
         people = {n for q in ALL for n in q[3]}
         same_person = [{'Alisson', 'Alisson Becker'}, {'Juninho', 'Juninho Paulista'},

@@ -469,7 +469,9 @@ freq=Counter(clean(n) for group in bank.values() for q in group for n in q[3])
 aliases.update({'cesc':'Cesc Fabregas','jfh':'Jimmy Floyd Hasselbaink','auba':'Pierre-Emerick Aubameyang',
                 'stevieg':'Steven Gerrard','kepa':'Kepa Arrizabalaga','mattletissier':'Matthew Le Tissier',
                 'geremi':'Geremi Sorele Nijtap Fotso','park':'Park Ji-Sung','jisungpark':'Park Ji-Sung','chicharito':'Javier Hernandez','chicharitohernandez':'Javier Hernandez',
-                'ki':'Ki Sung-Yueng','sungyuengki':'Ki Sung-Yueng','rubenloftuscheek':'Ruben Loftus-Cheek','gazza':'Paul Gascoigne'})
+                'ki':'Ki Sung-Yueng','sungyuengki':'Ki Sung-Yueng','rubenloftuscheek':'Ruben Loftus-Cheek','gazza':'Paul Gascoigne',
+                'dele':'Dele Alli','danielwelbeck':'Danny Welbeck','emimartinez':'Emiliano Martínez',
+                'jimmyhasselbaink':'Jimmy Floyd Hasselbaink'})
 
 
 def match(s, answers):
