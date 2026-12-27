@@ -1,0 +1,5558 @@
+{
+  "Played for both": [
+    {
+      "question": "Who played for Arsenal and Chelsea?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "65 + 125 games",
+        "Emmanuel Petit": "85 + 55 games",
+        "Ashley Cole": "156 + 229 games",
+        "William Gallas": "101 + 159 games",
+        "Cesc Fàbregas": "212 + 138 games",
+        "Petr Cech": "110 + 333 games",
+        "Lassana Diarra": "7 + 13 games",
+        "Yossi Benayoun": "19 + 14 games",
+        "David Luiz": "53 + 160 games",
+        "Raheem Sterling": "17 + 59 games",
+        "Olivier Giroud": "180 + 75 games",
+        "Willian": "25 + 234 games",
+        "Pierre-Emerick Aubameyang": "128 + 15 games",
+        "Jorginho": "53 + 143 games",
+        "Kepa Arrizabalaga": "1 + 109 games",
+        "Kai Havertz": "72 + 91 games",
+        "Noni Madueke": "26 + 67 games"
+      }
+    },
+    {
+      "question": "Who played for Arsenal and Liverpool?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "65 + 20 games",
+        "Kolo Touré": "225 + 46 games",
+        "Jermaine Pennant": "12 + 55 games",
+        "Yossi Benayoun": "19 + 92 games",
+        "Alex Oxlade-Chamberlain": "132 + 103 games",
+        "Raheem Sterling": "17 + 95 games"
+      }
+    },
+    {
+      "question": "Who played for Arsenal and Man City?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "David Seaman": "325 + 19 games",
+        "Paul Dickov": "21 + 37 games",
+        "Patrick Vieira": "279 + 28 games",
+        "Nicolas Anelka": "65 + 89 games",
+        "Sylvinho": "55 + 10 games",
+        "Kolo Touré": "225 + 82 games",
+        "Gaël Clichy": "187 + 138 games",
+        "Emmanuel Adebayor": "104 + 34 games",
+        "Bacary Sagna": "213 + 54 games",
+        "Samir Nasri": "86 + 129 games",
+        "Raheem Sterling": "17 + 225 games",
+        "Gabriel Jesus": "84 + 159 games",
+        "Oleksandr Zinchenko": "69 + 76 games"
+      }
+    },
+    {
+      "question": "Who played for Arsenal and Man United?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Mikaël Silvestre": "26 + 249 games",
+        "Robin van Persie": "194 + 86 games",
+        "Danny Welbeck": "88 + 92 games",
+        "Alexis Sánchez": "122 + 32 games",
+        "Henrikh Mkhitaryan": "39 + 39 games"
+      }
+    },
+    {
+      "question": "Who played for Arsenal and Spurs?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Sol Campbell": "146 + 255 games",
+        "William Gallas": "101 + 61 games",
+        "David Bentley": "1 + 42 games",
+        "Emmanuel Adebayor": "104 + 92 games"
+      }
+    },
+    {
+      "question": "Who played for Chelsea and Liverpool?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "125 + 20 games",
+        "Boudewijn Zenden": "43 + 23 games",
+        "Glen Johnson": "42 + 160 games",
+        "Joe Cole": "183 + 26 games",
+        "Daniel Sturridge": "63 + 116 games",
+        "Fernando Torres": "110 + 102 games",
+        "Yossi Benayoun": "14 + 92 games",
+        "Fabio Borini": "4 + 25 games",
+        "Raul Meireles": "31 + 35 games",
+        "Raheem Sterling": "59 + 95 games",
+        "Victor Moses": "87 + 19 games",
+        "Mohamed Salah": "13 + 315 games"
+      }
+    },
+    {
+      "question": "Who played for Chelsea and Man City?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Terry Phelan": "15 + 103 games",
+        "David Rocastle": "29 + 21 games",
+        "Danny Granville": "18 + 19 games",
+        "Nicolas Anelka": "125 + 89 games",
+        "Laurent Charvet": "11 + 20 games",
+        "George Weah": "11 + 7 games",
+        "Shaun Wright-Phillips": "82 + 178 games",
+        "Frank Lampard": "429 + 32 games",
+        "Wayne Bridge": "87 + 42 games",
+        "Daniel Sturridge": "63 + 21 games",
+        "Scott Sinclair": "5 + 13 games",
+        "Tal Ben Haim": "13 + 9 games",
+        "Raheem Sterling": "59 + 225 games",
+        "Nathan Aké": "7 + 107 games",
+        "Kevin De Bruyne": "3 + 285 games",
+        "Willy Caballero": "11 + 23 games",
+        "Mateo Kovacic": "142 + 67 games",
+        "Liam Delap": "28 + 2 games",
+        "Cole Palmer": "96 + 19 games"
+      }
+    },
+    {
+      "question": "Who played for Chelsea and Man United?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Mark Hughes": "95 + 111 games",
+        "Paul Parker": "4 + 79 games",
+        "Mark Bosnich": "5 + 23 games",
+        "Juan Sebastián Verón": "7 + 51 games",
+        "Nemanja Matic": "123 + 128 games",
+        "Romelu Lukaku": "36 + 66 games",
+        "Juan Mata": "82 + 196 games",
+        "Radamel Falcao": "10 + 26 games",
+        "Mason Mount": "129 + 54 games",
+        "Jadon Sancho": "31 + 58 games",
+        "Alejandro Garnacho": "24 + 93 games"
+      }
+    },
+    {
+      "question": "Who played for Chelsea and Spurs?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Gustavo Poyet": "105 + 82 games",
+        "Carlo Cudicini": "142 + 19 games",
+        "Neil Sullivan": "4 + 64 games",
+        "Eidur Gudjohnsen": "186 + 11 games",
+        "William Gallas": "159 + 61 games",
+        "Scott Parker": "15 + 50 games",
+        "Timo Werner": "56 + 31 games",
+        "Conor Gallagher": "72 + 16 games"
+      }
+    },
+    {
+      "question": "Who played for Liverpool and Man City?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "David James": "214 + 93 games",
+        "Steve McManaman": "240 + 35 games",
+        "Nigel Clough": "39 + 15 games",
+        "Robbie Fowler": "266 + 80 games",
+        "Mark Kennedy": "16 + 25 games",
+        "Nicolas Anelka": "20 + 89 games",
+        "Dietmar Hamann": "191 + 54 games",
+        "Kolo Touré": "46 + 82 games",
+        "Scott Carson": "4 + 1 games",
+        "Albert Riera": "40 + 15 games",
+        "Craig Bellamy": "54 + 40 games",
+        "Daniel Sturridge": "116 + 21 games",
+        "James Milner": "230 + 147 games",
+        "Mario Balotelli": "16 + 54 games",
+        "Raheem Sterling": "95 + 225 games"
+      }
+    },
+    {
+      "question": "Who played for Liverpool and Man United?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Paul Ince": "65 + 116 games",
+        "Michael Owen": "216 + 31 games"
+      }
+    },
+    {
+      "question": "Who played for Liverpool and Spurs?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Neil Ruddock": "115 + 38 games",
+        "Ronny Rosenthal": "30 + 88 games",
+        "Jamie Redknapp": "231 + 48 games",
+        "Nick Barmby": "32 + 87 games",
+        "John Scales": "65 + 33 games",
+        "Danny Murphy": "170 + 22 games",
+        "Oyvind Leonhardsen": "37 + 54 games",
+        "Brad Friedel": "25 + 50 games",
+        "Christian Ziege": "16 + 47 games",
+        "Robbie Keane": "19 + 238 games",
+        "Paul Konchesky": "15 + 12 games",
+        "Peter Crouch": "85 + 73 games",
+        "Steven Caulker": "3 + 18 games",
+        "Dominic Solanke": "21 + 42 games"
+      }
+    },
+    {
+      "question": "Who played for Man City and Man United?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Andrei Kanchelskis": "10 + 88 games",
+        "Peter Schmeichel": "29 + 252 games",
+        "Andrew Cole": "22 + 195 games",
+        "Carlos Tevez": "113 + 63 games",
+        "Owen Hargreaves": "1 + 27 games"
+      }
+    },
+    {
+      "question": "Who played for Man City and Spurs?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Michael Brown": "21 + 50 games",
+        "Ben Thatcher": "47 + 36 games",
+        "Emmanuel Adebayor": "34 + 92 games",
+        "Vedran Corluka": "38 + 81 games",
+        "Kyle Walker": "212 + 183 games"
+      }
+    },
+    {
+      "question": "Who played for Man United and Spurs?",
+      "period": "PL appearances only   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "104 + 236 games",
+        "Louis Saha": "86 + 10 games",
+        "Michael Carrick": "316 + 64 games",
+        "Dimitar Berbatov": "108 + 70 games",
+        "Fraizer Campbell": "2 + 10 games",
+        "Ezekiel Fryers": "2 + 7 games",
+        "Christian Eriksen": "73 + 226 games",
+        "Sergio Reguilón": "9 + 56 games"
+      }
+    }
+  ],
+  "Scored for both": [
+    {
+      "question": "Who scored for Arsenal and Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "23 + 38 goals",
+        "Emmanuel Petit": "9 + 2 goals",
+        "Ashley Cole": "8 + 7 goals",
+        "William Gallas": "12 + 12 goals",
+        "Cesc Fàbregas": "35 + 15 goals",
+        "Yossi Benayoun": "4 + 1 goals",
+        "David Luiz": "3 + 11 goals",
+        "Olivier Giroud": "73 + 17 goals",
+        "Willian": "1 + 37 goals",
+        "Pierre-Emerick Aubameyang": "68 + 1 goals",
+        "Kai Havertz": "24 + 19 goals",
+        "Noni Madueke": "3 + 13 goals"
+      }
+    },
+    {
+      "question": "Who scored for Arsenal and Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "23 + 4 goals",
+        "Kolo Touré": "9 + 1 goals",
+        "Jermaine Pennant": "3 + 3 goals",
+        "Yossi Benayoun": "4 + 18 goals",
+        "Alex Oxlade-Chamberlain": "9 + 11 goals"
+      }
+    },
+    {
+      "question": "Who scored for Arsenal and Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Paul Dickov": "3 + 4 goals",
+        "Patrick Vieira": "28 + 3 goals",
+        "Nicolas Anelka": "23 + 37 goals",
+        "Kolo Touré": "9 + 2 goals",
+        "Gaël Clichy": "1 + 2 goals",
+        "Emmanuel Adebayor": "46 + 15 goals",
+        "Samir Nasri": "18 + 18 goals",
+        "Gabriel Jesus": "21 + 58 goals"
+      }
+    },
+    {
+      "question": "Who scored for Arsenal and Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mikaël Silvestre": "3 + 6 goals",
+        "Robin van Persie": "96 + 48 goals",
+        "Danny Welbeck": "16 + 20 goals",
+        "Alexis Sánchez": "60 + 3 goals",
+        "Henrikh Mkhitaryan": "8 + 5 goals"
+      }
+    },
+    {
+      "question": "Who scored for Arsenal and Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Sol Campbell": "8 + 10 goals",
+        "William Gallas": "12 + 1 goals",
+        "Emmanuel Adebayor": "46 + 35 goals"
+      }
+    },
+    {
+      "question": "Who scored for Chelsea and Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "38 + 4 goals",
+        "Boudewijn Zenden": "4 + 2 goals",
+        "Glen Johnson": "3 + 8 goals",
+        "Joe Cole": "27 + 3 goals",
+        "Daniel Sturridge": "13 + 50 goals",
+        "Fernando Torres": "20 + 65 goals",
+        "Yossi Benayoun": "1 + 18 goals",
+        "Raul Meireles": "2 + 5 goals",
+        "Raheem Sterling": "14 + 18 goals",
+        "Victor Moses": "7 + 1 goals",
+        "Mohamed Salah": "2 + 191 goals"
+      }
+    },
+    {
+      "question": "Who scored for Chelsea and Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "38 + 37 goals",
+        "George Weah": "3 + 1 goals",
+        "Shaun Wright-Phillips": "4 + 27 goals",
+        "Frank Lampard": "147 + 6 goals",
+        "Daniel Sturridge": "13 + 5 goals",
+        "Raheem Sterling": "14 + 91 goals",
+        "Mateo Kovacic": "4 + 7 goals"
+      }
+    },
+    {
+      "question": "Who scored for Chelsea and Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Hughes": "25 + 35 goals",
+        "Juan Sebastián Verón": "1 + 7 goals",
+        "Nemanja Matic": "4 + 2 goals",
+        "Romelu Lukaku": "8 + 28 goals",
+        "Juan Mata": "18 + 34 goals",
+        "Radamel Falcao": "1 + 4 goals",
+        "Mason Mount": "27 + 5 goals",
+        "Jadon Sancho": "3 + 9 goals",
+        "Alejandro Garnacho": "1 + 16 goals"
+      }
+    },
+    {
+      "question": "Who scored for Chelsea and Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gustavo Poyet": "36 + 18 goals",
+        "Eidur Gudjohnsen": "54 + 1 goals",
+        "William Gallas": "12 + 1 goals",
+        "Timo Werner": "10 + 2 goals",
+        "Conor Gallagher": "8 + 1 goals"
+      }
+    },
+    {
+      "question": "Who scored for Liverpool and Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nigel Clough": "7 + 2 goals",
+        "Robbie Fowler": "128 + 21 goals",
+        "Nicolas Anelka": "4 + 37 goals",
+        "Kolo Touré": "1 + 2 goals",
+        "Albert Riera": "3 + 1 goals",
+        "Craig Bellamy": "13 + 13 goals",
+        "Daniel Sturridge": "50 + 5 goals",
+        "James Milner": "19 + 13 goals",
+        "Mario Balotelli": "1 + 20 goals",
+        "Raheem Sterling": "18 + 91 goals"
+      }
+    },
+    {
+      "question": "Who scored for Liverpool and Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Paul Ince": "14 + 19 goals",
+        "Michael Owen": "118 + 5 goals"
+      }
+    },
+    {
+      "question": "Who scored for Liverpool and Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Neil Ruddock": "11 + 3 goals",
+        "Ronny Rosenthal": "6 + 4 goals",
+        "Jamie Redknapp": "29 + 4 goals",
+        "Nick Barmby": "2 + 20 goals",
+        "Danny Murphy": "25 + 1 goals",
+        "Oyvind Leonhardsen": "7 + 7 goals",
+        "Christian Ziege": "1 + 7 goals",
+        "Robbie Keane": "5 + 91 goals",
+        "Peter Crouch": "22 + 12 goals",
+        "Dominic Solanke": "1 + 12 goals"
+      }
+    },
+    {
+      "question": "Who scored for Man City and Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andrew Cole": "9 + 93 goals",
+        "Carlos Tevez": "58 + 19 goals"
+      }
+    },
+    {
+      "question": "Who scored for Man City and Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Emmanuel Adebayor": "15 + 35 goals",
+        "Vedran Corluka": "1 + 1 goals",
+        "Kyle Walker": "3 + 4 goals"
+      }
+    },
+    {
+      "question": "Who scored for Man United and Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "31 + 97 goals",
+        "Louis Saha": "28 + 3 goals",
+        "Michael Carrick": "17 + 2 goals",
+        "Dimitar Berbatov": "48 + 27 goals",
+        "Christian Eriksen": "3 + 51 goals"
+      }
+    }
+  ],
+  "Club legends": [
+    {
+      "question": "Who made 100+ appearances for Bournemouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dan Gosling": "138 appearances",
+        "Junior Stanislas": "103 appearances",
+        "Andrew Surman": "108 appearances",
+        "Adam Smith": "255 appearances",
+        "Nathan Aké": "115 appearances",
+        "Steve Cook": "168 appearances",
+        "Callum Wilson": "126 appearances",
+        "Simon Francis": "136 appearances",
+        "Joshua King": "161 appearances",
+        "Charlie Daniels": "129 appearances",
+        "Lewis Cook": "190 appearances",
+        "Ryan Fraser": "120 appearances",
+        "Philip Billing": "109 appearances",
+        "Dominic Solanke": "113 appearances",
+        "David Brooks": "118 appearances",
+        "Jefferson Lerma": "100 appearances",
+        "Marcus Tavernier": "116 appearances",
+        "Ryan Christie": "124 appearances",
+        "Marcos Senesi": "116 appearances",
+        "Antoine Semenyo": "101 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Arsenal?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Tony Adams": "255 appearances",
+        "Lee Dixon": "305 appearances",
+        "David Seaman": "325 appearances",
+        "Nigel Winterburn": "270 appearances",
+        "Ray Parlour": "333 appearances",
+        "Martin Keown": "310 appearances",
+        "Dennis Bergkamp": "315 appearances",
+        "Patrick Vieira": "279 appearances",
+        "Freddie Ljungberg": "216 appearances",
+        "Thierry Henry": "258 appearances",
+        "Kolo Touré": "225 appearances",
+        "Cesc Fàbregas": "212 appearances",
+        "Theo Walcott": "270 appearances",
+        "Bacary Sagna": "213 appearances",
+        "Aaron Ramsey": "262 appearances",
+        "Laurent Koscielny": "255 appearances",
+        "Granit Xhaka": "225 appearances",
+        "Bukayo Saka": "226 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Aston Villa?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Wright": "260 appearances",
+        "Steve Staunton": "244 appearances",
+        "Ugo Ehiogu": "229 appearances",
+        "Ian Taylor": "233 appearances",
+        "Lee Hendrie": "251 appearances",
+        "Gareth Barry": "365 appearances",
+        "Olof Mellberg": "232 appearances",
+        "Gabriel Agbonlahor": "322 appearances",
+        "Ashley Young": "210 appearances",
+        "Emiliano Martínez": "213 appearances",
+        "John McGinn": "233 appearances",
+        "Ezri Konsa": "231 appearances",
+        "Ollie Watkins": "221 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Birmingham City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jeff Kenna": "54 appearances",
+        "Stephen Carr": "73 appearances",
+        "Kenny Cunningham": "134 appearances",
+        "Emile Heskey": "68 appearances",
+        "Stan Lazaridis": "97 appearances",
+        "Lee Bowyer": "64 appearances",
+        "Maik Taylor": "142 appearances",
+        "Jamie Clapham": "84 appearances",
+        "Robbie Savage": "82 appearances",
+        "Stephen Clemence": "87 appearances",
+        "Matt Upson": "104 appearances",
+        "Clinton Morrison": "87 appearances",
+        "Damien Johnson": "150 appearances",
+        "Mikael Forssell": "93 appearances",
+        "Mario Melchiot": "57 appearances",
+        "Julian Gray": "53 appearances",
+        "Olivier Tebily": "70 appearances",
+        "Stern John": "62 appearances",
+        "Jermaine Pennant": "50 appearances",
+        "Barry Ferguson": "72 appearances",
+        "James McFadden": "52 appearances",
+        "Liam Ridgewell": "102 appearances",
+        "Sebastian Larsson": "103 appearances",
+        "Cameron Jerome": "99 appearances",
+        "Roger Johnson": "76 appearances",
+        "Keith Fahey": "58 appearances",
+        "Scott Dann": "50 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Blackburn Rovers?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Tim Sherwood": "235 appearances",
+        "Colin Hendry": "204 appearances",
+        "Henning Berg": "209 appearances",
+        "Brad Friedel": "261 appearances",
+        "David Dunn": "205 appearances",
+        "Tugay Kerimoglu": "233 appearances",
+        "Brett Emerton": "247 appearances",
+        "Morten Pedersen": "260 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Bolton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gary Speed": "121 appearances",
+        "Gudni Bergsson": "130 appearances",
+        "Kevin Davies": "316 appearances",
+        "Per Frandsen": "134 appearances",
+        "Jussi Jääskeläinen": "379 appearances",
+        "Kevin Nolan": "261 appearances",
+        "Ricardo Gardner": "251 appearances",
+        "Henrik Pedersen": "143 appearances",
+        "Bruno N'Gotty": "148 appearances",
+        "Jay Jay Okocha": "124 appearances",
+        "El Hadji Diouf": "114 appearances",
+        "Ivan Campo": "172 appearances",
+        "Nicky Hunt": "127 appearances",
+        "Stelios Giannakopoulos": "137 appearances",
+        "Matthew Taylor": "123 appearances",
+        "Gary Cahill": "130 appearances",
+        "Fabrice Muamba": "130 appearances",
+        "Grétar Steinsson": "126 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Brentford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Rico Henry": "106 appearances",
+        "Bryan Mbeumo": "136 appearances",
+        "Vitaly Janelt": "161 appearances",
+        "Kristoffer Ajer": "112 appearances",
+        "Ethan Pinnock": "117 appearances",
+        "Christian Nørgaard": "122 appearances",
+        "Yoane Wissa": "137 appearances",
+        "Mathias Jensen": "160 appearances",
+        "Nathan Collins": "105 appearances",
+        "Keane Lewis-Potter": "114 appearances",
+        "Mikkel Damsgaard": "120 appearances",
+        "Kevin Schade": "102 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Brighton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Danny Welbeck": "176 appearances",
+        "Shane Duffy": "109 appearances",
+        "Mathew Ryan": "121 appearances",
+        "Pascal Groß": "247 appearances",
+        "Davy Pröpper": "107 appearances",
+        "Lewis Dunk": "299 appearances",
+        "Solly March": "194 appearances",
+        "Yves Bissouma": "112 appearances",
+        "Neal Maupay": "102 appearances",
+        "Leandro Trossard": "116 appearances",
+        "Adam Webster": "138 appearances",
+        "Tariq Lamptey": "103 appearances",
+        "Joël Veltman": "165 appearances",
+        "Kaoru Mitoma": "113 appearances",
+        "Jan Paul van Hecke": "106 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Burnley?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Wood": "144 appearances",
+        "Sam Vokes": "102 appearances",
+        "Jack Cork": "156 appearances",
+        "Matthew Lowton": "159 appearances",
+        "Jay Rodriguez": "117 appearances",
+        "Ashley Westwood": "162 appearances",
+        "Ben Mee": "217 appearances",
+        "Ashley Barnes": "207 appearances",
+        "Jóhann Gudmundsson": "162 appearances",
+        "James Tarkowski": "194 appearances",
+        "Jeff Hendrick": "122 appearances",
+        "Nick Pope": "141 appearances",
+        "Charlie Taylor": "161 appearances",
+        "Dwight McNeil": "134 appearances",
+        "Josh Brownhill": "111 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Charlton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Graham Stuart": "111 appearances",
+        "Jason Euell": "139 appearances",
+        "Chris Powell": "187 appearances",
+        "Hermann Hreidarsson": "132 appearances",
+        "Mark Fish": "102 appearances",
+        "John Robinson": "100 appearances",
+        "Luke Young": "187 appearances",
+        "Scott Parker": "110 appearances",
+        "Kevin Lisbie": "113 appearances",
+        "Paul Konchesky": "138 appearances",
+        "Dean Kiely": "177 appearances",
+        "Claus Jensen": "122 appearances",
+        "Radostin Kishishev": "179 appearances",
+        "Matt Holland": "126 appearances",
+        "Jonatan Johansson": "148 appearances",
+        "Shaun Bartlett": "123 appearances",
+        "Jonathan Fortune": "123 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dennis Wise": "261 appearances",
+        "Frank Lampard": "429 appearances",
+        "Gianfranco Zola": "229 appearances",
+        "John Terry": "492 appearances",
+        "Ashley Cole": "229 appearances",
+        "Petr Cech": "333 appearances",
+        "Didier Drogba": "254 appearances",
+        "John Obi Mikel": "249 appearances",
+        "Branislav Ivanovic": "261 appearances",
+        "Eden Hazard": "245 appearances",
+        "César Azpilicueta": "349 appearances",
+        "Willian": "234 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Coventry City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Steve Ogrizovic": "191 appearances",
+        "Richard Shaw": "179 appearances",
+        "Gary McAllister": "119 appearances",
+        "Dion Dublin": "145 appearances",
+        "David Burrows": "110 appearances",
+        "Peter Ndlovu": "154 appearances",
+        "Brian Borrows": "147 appearances",
+        "Noel Whelan": "134 appearances",
+        "Marcus Hall": "103 appearances",
+        "Paul Williams": "164 appearances",
+        "Paul Telfer": "191 appearances",
+        "Gary Breen": "116 appearances",
+        "Magnus Hedman": "100 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Crystal Palace?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Damien Delaney": "130 appearances",
+        "James Tomkins": "125 appearances",
+        "Wayne Hennessey": "110 appearances",
+        "Scott Dann": "164 appearances",
+        "Martin Kelly": "121 appearances",
+        "Patrick van Aanholt": "126 appearances",
+        "Joel Ward": "306 appearances",
+        "James McArthur": "240 appearances",
+        "Jason Puncheon": "153 appearances",
+        "Christian Benteke": "162 appearances",
+        "Andros Townsend": "168 appearances",
+        "Wilfried Zaha": "291 appearances",
+        "Jeffrey Schlupp": "220 appearances",
+        "Cheikhou Kouyaté": "129 appearances",
+        "Jordan Ayew": "195 appearances",
+        "Luka Milivojevic": "183 appearances",
+        "Will Hughes": "137 appearances",
+        "Vicente Guaita": "149 appearances",
+        "Tyrick Mitchell": "207 appearances",
+        "Eberechi Eze": "147 appearances",
+        "Joachim Andersen": "105 appearances",
+        "Jean-Philippe Mateta": "162 appearances",
+        "Marc Guéhi": "152 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Derby County?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Craig Burley": "53 appearances",
+        "Spencer Prior": "54 appearances",
+        "Gary Rowett": "70 appearances",
+        "Lars Bohinen": "56 appearances",
+        "Georgi Kinkladze": "65 appearances",
+        "Darryl Powell": "170 appearances",
+        "Dean Sturridge": "128 appearances",
+        "Christian Dailly": "67 appearances",
+        "Jacob Laursen": "137 appearances",
+        "Chris Powell": "72 appearances",
+        "Russell Hoult": "67 appearances",
+        "Igor Stimac": "57 appearances",
+        "Lee Carsley": "80 appearances",
+        "Paulo Wanchope": "72 appearances",
+        "Mart Poom": "133 appearances",
+        "Stefano Eranio": "95 appearances",
+        "Deon Burton": "118 appearances",
+        "Francesco Baiano": "64 appearances",
+        "Rory Delap": "103 appearances",
+        "Danny Higginbotham": "63 appearances",
+        "Stefan Schnoor": "60 appearances",
+        "Horacio Carbonari": "88 appearances",
+        "Malcolm Christie": "92 appearances",
+        "Seth Johnson": "73 appearances",
+        "Chris Riggott": "69 appearances"
+      }
+    },
+    {
+      "question": "Who made 300+ appearances for Everton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "David Unsworth": "302 appearances",
+        "Leon Osman": "352 appearances",
+        "Tim Howard": "354 appearances",
+        "Leighton Baines": "348 appearances",
+        "Phil Jagielka": "322 appearances",
+        "Séamus Coleman": "374 appearances",
+        "Jordan Pickford": "331 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Fulham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Schwarzer": "172 appearances",
+        "Damien Duff": "130 appearances",
+        "Danny Murphy": "169 appearances",
+        "Luís Boa Morte": "166 appearances",
+        "Aaron Hughes": "196 appearances",
+        "Alain Goma": "114 appearances",
+        "Simon Davies": "137 appearances",
+        "Edwin van der Sar": "127 appearances",
+        "Steed Malbranque": "172 appearances",
+        "Sylvain Legwinski": "128 appearances",
+        "Tomasz Radzinski": "103 appearances",
+        "Zat Knight": "150 appearances",
+        "Brian McBride": "140 appearances",
+        "Chris Baird": "127 appearances",
+        "Moritz Volz": "125 appearances",
+        "Carlos Bocanegra": "116 appearances",
+        "Clint Dempsey": "189 appearances",
+        "Brede Hangeland": "217 appearances",
+        "Tom Cairney": "157 appearances",
+        "Harrison Reed": "114 appearances",
+        "Andreas Pereira": "103 appearances",
+        "Bobby De Cordova-Reid": "102 appearances",
+        "Bernd Leno": "150 appearances",
+        "Harry Wilson": "125 appearances",
+        "Kenny Tete": "111 appearances",
+        "Antonee Robinson": "158 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Huddersfield Town?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jonathan Hogg": "59 appearances",
+        "Zanka": "62 appearances",
+        "Christopher Schindler": "74 appearances",
+        "Chris Löwe": "52 appearances",
+        "Steve Mounié": "59 appearances",
+        "Jonas Lössl": "69 appearances",
+        "Aaron Mooy": "65 appearances",
+        "Laurent Depoitre": "56 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Hull City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "George Boateng": "52 appearances",
+        "Michael Dawson": "50 appearances",
+        "Curtis Davies": "84 appearances",
+        "Tom Huddlestone": "98 appearances",
+        "Paul McShane": "74 appearances",
+        "Geovanni": "60 appearances",
+        "Boaz Myhill": "55 appearances",
+        "Andy Dawson": "60 appearances",
+        "Kamil Zayatte": "55 appearances",
+        "David Meyler": "78 appearances",
+        "Jake Livermore": "92 appearances",
+        "Ahmed El Mohamady": "109 appearances",
+        "Allan McGregor": "52 appearances",
+        "Andy Robertson": "57 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Ipswich Town?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Phil Whelan": "74 appearances",
+        "Geraint Williams": "109 appearances",
+        "Gavin Johnson": "73 appearances",
+        "John Wark": "101 appearances",
+        "Chris Kiwomya": "90 appearances",
+        "Craig Forrest": "74 appearances",
+        "Mick Stockwell": "96 appearances",
+        "Neil Thompson": "73 appearances",
+        "David Linighan": "112 appearances",
+        "Simon Milton": "52 appearances",
+        "Frank Yallop": "54 appearances",
+        "Steve Palmer": "55 appearances",
+        "Bontcho Guenchev": "61 appearances",
+        "Stuart Slater": "55 appearances",
+        "Jim Magilton": "57 appearances",
+        "Jamie Clapham": "67 appearances",
+        "Hermann Hreidarsson": "74 appearances",
+        "Alun Armstrong": "53 appearances",
+        "Marcus Stewart": "62 appearances",
+        "Mark Venus": "54 appearances",
+        "Matt Holland": "76 appearances",
+        "Martijn Reuser": "50 appearances",
+        "Jermaine Wright": "66 appearances",
+        "John McGreal": "55 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Leeds United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nigel Martyn": "207 appearances",
+        "Carlton Palmer": "102 appearances",
+        "John Lukic": "129 appearances",
+        "Tony Dorigo": "133 appearances",
+        "Gary McAllister": "151 appearances",
+        "David Batty": "129 appearances",
+        "Gary Speed": "143 appearances",
+        "Rod Wallace": "178 appearances",
+        "Brian Deane": "138 appearances",
+        "David Wetherall": "201 appearances",
+        "Gary Kelly": "325 appearances",
+        "Dominic Matteo": "115 appearances",
+        "Lucas Radebe": "197 appearances",
+        "Ian Harte": "213 appearances",
+        "Harry Kewell": "181 appearances",
+        "Lee Bowyer": "203 appearances",
+        "Danny Mills": "101 appearances",
+        "Jonathan Woodgate": "104 appearances",
+        "Alan Smith": "172 appearances",
+        "Eirik Bakke": "129 appearances",
+        "Mark Viduka": "130 appearances",
+        "Pascal Struijk": "119 appearances",
+        "Jack Harrison": "118 appearances",
+        "Illan Meslier": "107 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Leicester City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andy Impey": "120 appearances",
+        "Frank Sinclair": "131 appearances",
+        "Emile Heskey": "124 appearances",
+        "Neil Lennon": "155 appearances",
+        "Muzzy Izzet": "222 appearances",
+        "Matt Elliott": "199 appearances",
+        "Steve Guppy": "161 appearances",
+        "Robbie Savage": "172 appearances",
+        "Kasper Schmeichel": "276 appearances",
+        "Danny Simpson": "113 appearances",
+        "Jonny Evans": "121 appearances",
+        "Marc Albrighton": "224 appearances",
+        "Wes Morgan": "170 appearances",
+        "Riyad Mahrez": "139 appearances",
+        "Jamie Vardy": "342 appearances",
+        "Shinji Okazaki": "114 appearances",
+        "Christian Fuchs": "116 appearances",
+        "Kelechi Iheanacho": "150 appearances",
+        "Demarai Gray": "133 appearances",
+        "Daniel Amartey": "106 appearances",
+        "Wilfred Ndidi": "220 appearances",
+        "Harvey Barnes": "146 appearances",
+        "Ricardo Pereira": "112 appearances",
+        "James Maddison": "163 appearances",
+        "Youri Tielemans": "151 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "David James": "214 appearances",
+        "Steve McManaman": "240 appearances",
+        "Jamie Redknapp": "231 appearances",
+        "Robbie Fowler": "266 appearances",
+        "Jamie Carragher": "508 appearances",
+        "Michael Owen": "216 appearances",
+        "Steven Gerrard": "504 appearances",
+        "Sami Hyypiä": "318 appearances",
+        "John Arne Riise": "234 appearances",
+        "James Milner": "230 appearances",
+        "Pepe Reina": "285 appearances",
+        "Dirk Kuijt": "208 appearances",
+        "Lucas Leiva": "247 appearances",
+        "Martin Skrtel": "242 appearances",
+        "Jordan Henderson": "360 appearances",
+        "Mohamed Salah": "315 appearances",
+        "Andy Robertson": "275 appearances",
+        "Roberto Firmino": "256 appearances",
+        "Virgil van Dijk": "272 appearances",
+        "Trent Alexander-Arnold": "259 appearances",
+        "Alisson Becker": "255 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Richard Dunne": "253 appearances",
+        "Joe Hart": "266 appearances",
+        "Vincent Kompany": "265 appearances",
+        "Pablo Zabaleta": "230 appearances",
+        "Kyle Walker": "212 appearances",
+        "David Silva": "309 appearances",
+        "Yaya Touré": "230 appearances",
+        "Sergio Agüero": "275 appearances",
+        "Raheem Sterling": "225 appearances",
+        "Kevin De Bruyne": "285 appearances",
+        "Fernandinho": "264 appearances",
+        "Ilkay Gündogan": "221 appearances",
+        "Ederson": "276 appearances",
+        "Bernardo Silva": "304 appearances",
+        "Phil Foden": "225 appearances"
+      }
+    },
+    {
+      "question": "Who made 300+ appearances for Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "632 appearances",
+        "Roy Keane": "326 appearances",
+        "Gary Neville": "400 appearances",
+        "Paul Scholes": "499 appearances",
+        "Rio Ferdinand": "312 appearances",
+        "Michael Carrick": "316 appearances",
+        "Wayne Rooney": "393 appearances",
+        "David de Gea": "415 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Middlesbrough?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robbie Mustoe": "197 appearances",
+        "Gareth Southgate": "160 appearances",
+        "Ugo Ehiogu": "126 appearances",
+        "Curtis Fleming": "146 appearances",
+        "Colin Cooper": "158 appearances",
+        "Steve Vickers": "156 appearances",
+        "Juninho Paulista": "125 appearances",
+        "Gianluca Festa": "100 appearances",
+        "Mark Schwarzer": "332 appearances",
+        "George Boateng": "182 appearances",
+        "Hamilton Ricard": "106 appearances",
+        "Szilard Nemeth": "117 appearances",
+        "Franck Queudrue": "150 appearances",
+        "Stewart Downing": "211 appearances",
+        "Emanuel Pogatetz": "110 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Newcastle?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "303 appearances",
+        "Gary Speed": "213 appearances",
+        "Robert Lee": "267 appearances",
+        "Shay Given": "354 appearances",
+        "Aaron Hughes": "205 appearances",
+        "Nolberto Solano": "230 appearances",
+        "Shola Ameobi": "294 appearances",
+        "Fabricio Coloccini": "211 appearances",
+        "Jacob Murphy": "218 appearances",
+        "Fabian Schär": "211 appearances",
+        "Joelinton": "212 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Norwich City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Bryan Gunn": "104 appearances",
+        "Mark Bowen": "119 appearances",
+        "Ian Crook": "106 appearances",
+        "John Ruddy": "117 appearances",
+        "Russell Martin": "125 appearances",
+        "Wes Hoolahan": "112 appearances",
+        "Bradley Johnson": "101 appearances",
+        "Jonny Howson": "104 appearances",
+        "Alexander Tettey": "101 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Nottm Forest?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ian Woan": "132 appearances",
+        "Mark Crossley": "162 appearances",
+        "Stuart Pearce": "123 appearances",
+        "Steve Chettle": "174 appearances",
+        "Scot Gemmill": "127 appearances",
+        "Steve Stone": "118 appearances",
+        "Colin Cooper": "108 appearances",
+        "Des Lyttle": "113 appearances",
+        "Morgan Gibbs-White": "143 appearances",
+        "Neco Williams": "129 appearances",
+        "Ryan Yates": "118 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Oldham Athletic?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Richard Jobson": "77 appearances",
+        "Steve Redmond": "64 appearances",
+        "Paul Bernard": "65 appearances",
+        "Mike Milligan": "81 appearances",
+        "Graeme Sharp": "55 appearances",
+        "Gunnar Halle": "64 appearances",
+        "Nick Henry": "54 appearances",
+        "Neil Pointon": "59 appearances",
+        "Craig Fleming": "61 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Portsmouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "David James": "134 appearances",
+        "Dejan Stefanovic": "112 appearances",
+        "Kanu": "101 appearances",
+        "Sean Davis": "102 appearances",
+        "Linvoy Primus": "113 appearances",
+        "Matthew Taylor": "144 appearances",
+        "Gary O'Neil": "100 appearances",
+        "Richard Hughes": "114 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for QPR?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andy Impey": "142 appearances",
+        "Clive Wilson": "119 appearances",
+        "Alan McDonald": "116 appearances",
+        "Les Ferdinand": "110 appearances",
+        "Ian Holloway": "107 appearances",
+        "David Bardsley": "131 appearances",
+        "Simon Barker": "132 appearances",
+        "Trevor Sinclair": "102 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Reading?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ivar Ingimarsson": "73 appearances",
+        "Nicky Shorey": "90 appearances",
+        "Kevin Doyle": "68 appearances",
+        "James Harper": "76 appearances",
+        "Marcus Hahnemann": "76 appearances",
+        "Graeme Murty": "51 appearances",
+        "Stephen Hunt": "72 appearances",
+        "Shane Long": "50 appearances"
+      }
+    },
+    {
+      "question": "Who made 50+ appearances for Sheff Utd?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Glyn Hodges": "62 appearances",
+        "Carl Bradshaw": "72 appearances",
+        "Paul Beesley": "64 appearances",
+        "Paul Rogers": "52 appearances",
+        "Alan Kelly": "63 appearances",
+        "Dane Whitehouse": "52 appearances",
+        "Phil Jagielka": "54 appearances",
+        "Chris Basham": "77 appearances",
+        "Jack Robinson": "51 appearances",
+        "Enda Stevens": "68 appearances",
+        "Oliver McBurnie": "80 appearances",
+        "Oliver Norwood": "97 appearances",
+        "John Fleck": "65 appearances",
+        "David McGoldrick": "63 appearances",
+        "John Egan": "73 appearances",
+        "John Lundstram": "62 appearances",
+        "George Baldock": "83 appearances",
+        "Ben Osborn": "61 appearances",
+        "Jayden Bogle": "50 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Sheff Wed?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Peter Atherton": "214 appearances",
+        "Mark Bright": "133 appearances",
+        "Graham Hyde": "159 appearances",
+        "Chris Waddle": "108 appearances",
+        "David Hirst": "105 appearances",
+        "Chris Bart-Williams": "109 appearances",
+        "John Sheridan": "100 appearances",
+        "Kevin Pressman": "207 appearances",
+        "Des Walker": "264 appearances",
+        "Guy Whittingham": "113 appearances",
+        "Ian Nolan": "165 appearances",
+        "Andy Booth": "115 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Southampton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jason Dodd": "329 appearances",
+        "Matthew Le Tissier": "270 appearances",
+        "Francis Benali": "243 appearances",
+        "Matt Oakley": "232 appearances",
+        "Claus Lundekvam": "290 appearances",
+        "James Beattie": "204 appearances",
+        "Ryan Bertrand": "214 appearances",
+        "Oriol Romeu": "217 appearances",
+        "James Ward-Prowse": "343 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Stoke City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Rory Delap": "134 appearances",
+        "Matthew Etherington": "152 appearances",
+        "Peter Crouch": "202 appearances",
+        "Robert Huth": "149 appearances",
+        "Jonathan Walters": "226 appearances",
+        "Ricardo Fuller": "110 appearances",
+        "Dean Whitehead": "132 appearances",
+        "Andy Wilkinson": "123 appearances",
+        "Ryan Shawcross": "317 appearances",
+        "Glenn Whelan": "277 appearances",
+        "Marc Wilson": "146 appearances",
+        "Asmir Begovic": "160 appearances",
+        "Steven Nzonzi": "109 appearances",
+        "Mame Diouf": "122 appearances",
+        "Charlie Adam": "144 appearances",
+        "Geoff Cameron": "168 appearances",
+        "Erik Pieters": "169 appearances",
+        "Marko Arnautovic": "125 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Sunderland?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Niall Quinn": "129 appearances",
+        "Michael Gray": "171 appearances",
+        "Darren Williams": "108 appearances",
+        "Gavin McCann": "105 appearances",
+        "Thomas Sørensen": "126 appearances",
+        "Kevin Phillips": "139 appearances",
+        "Jody Craddock": "108 appearances",
+        "Kevin Kilbane": "108 appearances",
+        "Steed Malbranque": "102 appearances",
+        "John O'Shea": "189 appearances",
+        "Kieran Richardson": "134 appearances",
+        "Adam Johnson": "122 appearances",
+        "Phil Bardsley": "174 appearances",
+        "Lee Cattermole": "169 appearances",
+        "Sebastian Larsson": "176 appearances",
+        "Jack Colback": "115 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Swansea City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Wayne Routledge": "198 appearances",
+        "Lukasz Fabianski": "149 appearances",
+        "Kyle Naughton": "102 appearances",
+        "Angel Rangel": "169 appearances",
+        "Nathan Dyer": "163 appearances",
+        "Leon Britton": "149 appearances",
+        "Ashley Williams": "181 appearances",
+        "Neil Taylor": "131 appearances",
+        "Gylfi Sigurdsson": "124 appearances",
+        "Ki Sung-Yueng": "139 appearances",
+        "Federico Fernández": "117 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Darren Anderton": "299 appearances",
+        "Ian Walker": "240 appearances",
+        "Teddy Sheringham": "236 appearances",
+        "Sol Campbell": "255 appearances",
+        "Stephen Carr": "226 appearances",
+        "Ledley King": "268 appearances",
+        "Robbie Keane": "238 appearances",
+        "Jermain Defoe": "276 appearances",
+        "Aaron Lennon": "266 appearances",
+        "Michael Dawson": "236 appearances",
+        "Harry Kane": "317 appearances",
+        "Ben Davies": "245 appearances",
+        "Jan Vertonghen": "232 appearances",
+        "Hugo Lloris": "361 appearances",
+        "Christian Eriksen": "226 appearances",
+        "Eric Dier": "274 appearances",
+        "Son Heung-Min": "333 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Watford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ben Foster": "131 appearances",
+        "Adrian Mariappa": "100 appearances",
+        "Heurelho Gomes": "100 appearances",
+        "Craig Cathcart": "153 appearances",
+        "Étienne Capoue": "156 appearances",
+        "José Holebas": "114 appearances",
+        "Troy Deeney": "165 appearances",
+        "Abdoulaye Doucouré": "129 appearances",
+        "Christian Kabasele": "108 appearances",
+        "Roberto Pereyra": "106 appearances",
+        "Kiko Femenía": "107 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for West Brom?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Neil Clement": "102 appearances",
+        "Jonathan Greening": "106 appearances",
+        "James Morrison": "244 appearances",
+        "Ben Foster": "209 appearances",
+        "Chris Brunt": "269 appearances",
+        "Jonas Olsson": "201 appearances",
+        "Graham Dorrans": "121 appearances",
+        "Youssouf Mulumbu": "157 appearances",
+        "Craig Dawson": "153 appearances",
+        "Gareth McAuley": "203 appearances",
+        "Claudio Yacob": "160 appearances",
+        "Saido Berahino": "105 appearances",
+        "Salomón Rondón": "108 appearances"
+      }
+    },
+    {
+      "question": "Who made 200+ appearances for West Ham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Steve Potts": "204 appearances",
+        "Carlton Cole": "216 appearances",
+        "Mark Noble": "414 appearances",
+        "Aaron Cresswell": "312 appearances",
+        "Angelo Ogbonna": "201 appearances",
+        "Michail Antonio": "268 appearances",
+        "Jarrod Bowen": "231 appearances",
+        "Declan Rice": "204 appearances",
+        "Tomás Soucek": "229 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Wigan?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Kirkland": "131 appearances",
+        "Gary Caldwell": "100 appearances",
+        "Emmerson Boyce": "194 appearances",
+        "Paul Scharner": "159 appearances",
+        "Ali Al Habsi": "101 appearances",
+        "Maynor Figueroa": "179 appearances",
+        "Hugo Rodallega": "112 appearances",
+        "James McCarthy": "115 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Wimbledon?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Vinnie Jones": "177 appearances",
+        "Andy Clarke": "123 appearances",
+        "Robbie Earle": "244 appearances",
+        "Dean Holdsworth": "168 appearances",
+        "Hans Segers": "118 appearances",
+        "Warren Barton": "101 appearances",
+        "Dean Blackwell": "157 appearances",
+        "Neal Ardley": "169 appearances",
+        "Neil Sullivan": "179 appearances",
+        "Efan Ekoku": "123 appearances",
+        "Alan Kimble": "181 appearances",
+        "Marcus Gayle": "204 appearances",
+        "Chris Perry": "167 appearances",
+        "Kenny Cunningham": "201 appearances",
+        "Jason Euell": "105 appearances"
+      }
+    },
+    {
+      "question": "Who made 100+ appearances for Wolves?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Matthew Jarvis": "108 appearances",
+        "Matt Doherty": "146 appearances",
+        "Conor Coady": "151 appearances",
+        "Adama Traoré": "157 appearances",
+        "Rúben Neves": "177 appearances",
+        "João Moutinho": "175 appearances",
+        "Rui Patrício": "112 appearances",
+        "Raúl Jiménez": "135 appearances",
+        "Jonny": "107 appearances",
+        "Romain Saïss": "110 appearances",
+        "Leander Dendoncker": "124 appearances",
+        "Maximilian Kilman": "127 appearances",
+        "Pedro Neto": "111 appearances",
+        "Nélson Semedo": "165 appearances",
+        "Rayan Aït-Nouri": "135 appearances",
+        "José Sá": "160 appearances",
+        "Hwang Hee-Chan": "133 appearances",
+        "Toti Gomes": "106 appearances",
+        "João Gomes": "116 appearances"
+      }
+    }
+  ],
+  "Finishers": [
+    {
+      "question": "Who scored 10+ goals for Bournemouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dan Gosling": "12 goals",
+        "Junior Stanislas": "20 goals",
+        "Callum Wilson": "41 goals",
+        "Steve Cook": "10 goals",
+        "Joshua King": "48 goals",
+        "Nathan Aké": "11 goals",
+        "Benik Afobe": "10 goals",
+        "Ryan Fraser": "16 goals",
+        "Dominic Solanke": "28 goals",
+        "Philip Billing": "10 goals",
+        "David Brooks": "12 goals",
+        "Marcus Tavernier": "18 goals",
+        "Antoine Semenyo": "30 goals",
+        "Justin Kluivert": "21 goals",
+        "Evanilson": "16 goals",
+        "Junior Kroupi": "13 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Arsenal?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ian Wright": "104 goals",
+        "Dennis Bergkamp": "87 goals",
+        "Thierry Henry": "175 goals",
+        "Robert Pirès": "62 goals",
+        "Robin van Persie": "96 goals",
+        "Theo Walcott": "65 goals",
+        "Olivier Giroud": "73 goals",
+        "Alexis Sánchez": "60 goals",
+        "Alexandre Lacazette": "54 goals",
+        "Pierre-Emerick Aubameyang": "68 goals",
+        "Bukayo Saka": "60 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for Aston Villa?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dion Dublin": "48 goals",
+        "Dwight Yorke": "60 goals",
+        "Dean Saunders": "38 goals",
+        "Julian Joachim": "39 goals",
+        "Gareth Barry": "41 goals",
+        "Darius Vassell": "35 goals",
+        "Juan Pablo Ángel": "44 goals",
+        "Gabriel Agbonlahor": "74 goals",
+        "Ashley Young": "31 goals",
+        "John Carew": "37 goals",
+        "Christian Benteke": "42 goals",
+        "Ollie Watkins": "91 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Blackburn Rovers?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "112 goals",
+        "Mike Newell": "22 goals",
+        "Kevin Gallacher": "46 goals",
+        "Tim Sherwood": "25 goals",
+        "Chris Sutton": "47 goals",
+        "Jason Wilcox": "27 goals",
+        "Andrew Cole": "27 goals",
+        "Damien Duff": "21 goals",
+        "David Dunn": "31 goals",
+        "Jason Roberts": "24 goals",
+        "Morten Pedersen": "34 goals",
+        "Benni McCarthy": "37 goals",
+        "Roque Santa Cruz": "23 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Bolton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Davies": "68 goals",
+        "Nicolas Anelka": "21 goals",
+        "Kevin Nolan": "39 goals",
+        "El Hadji Diouf": "21 goals",
+        "Henrik Pedersen": "22 goals",
+        "Stelios Giannakopoulos": "20 goals",
+        "Matthew Taylor": "23 goals",
+        "Ivan Klasnic": "20 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Brentford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Christian Nørgaard": "11 goals",
+        "Ivan Toney": "36 goals",
+        "Bryan Mbeumo": "42 goals",
+        "Vitaly Janelt": "10 goals",
+        "Yoane Wissa": "45 goals",
+        "Mathias Jensen": "11 goals",
+        "Kevin Schade": "21 goals",
+        "Igor Thiago": "22 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Brighton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Danny Welbeck": "46 goals",
+        "Glenn Murray": "26 goals",
+        "Pascal Groß": "31 goals",
+        "Solly March": "14 goals",
+        "Lewis Dunk": "17 goals",
+        "Neal Maupay": "26 goals",
+        "Leandro Trossard": "25 goals",
+        "Alexis Mac Allister": "16 goals",
+        "João Pedro": "19 goals",
+        "Kaoru Mitoma": "23 goals",
+        "Evan Ferguson": "13 goals",
+        "Jack Hinshelwood": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Burnley?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jay Rodriguez": "13 goals",
+        "Chris Wood": "49 goals",
+        "Danny Ings": "11 goals",
+        "Ashley Barnes": "42 goals",
+        "Sam Vokes": "17 goals",
+        "Jóhann Gudmundsson": "10 goals",
+        "Zian Flemming": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Charlton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Graham Stuart": "14 goals",
+        "Jason Euell": "34 goals",
+        "Andy Hunt": "10 goals",
+        "Jonatan Johansson": "27 goals",
+        "Claus Jensen": "16 goals",
+        "Matt Holland": "11 goals",
+        "Shaun Bartlett": "24 goals",
+        "Kevin Lisbie": "14 goals",
+        "Darren Bent": "31 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gianfranco Zola": "59 goals",
+        "Frank Lampard": "147 goals",
+        "Jimmy Floyd Hasselbaink": "69 goals",
+        "Eidur Gudjohnsen": "54 goals",
+        "Didier Drogba": "104 goals",
+        "Eden Hazard": "85 goals",
+        "Diego Costa": "52 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Coventry City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "John Williams": "11 goals",
+        "Dion Dublin": "61 goals",
+        "Gary McAllister": "20 goals",
+        "Peter Ndlovu": "35 goals",
+        "Mick Quinn": "25 goals",
+        "Noel Whelan": "31 goals",
+        "Darren Huckerby": "28 goals",
+        "John Aloisi": "10 goals",
+        "Robbie Keane": "12 goals",
+        "Mustapha Hadji": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Crystal Palace?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Armstrong": "23 goals",
+        "Andrew Johnson": "21 goals",
+        "Christian Benteke": "35 goals",
+        "Wilfried Zaha": "68 goals",
+        "Jordan Ayew": "22 goals",
+        "Luka Milivojevic": "28 goals",
+        "Eberechi Eze": "34 goals",
+        "Jean-Philippe Mateta": "50 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Derby County?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dean Sturridge": "32 goals",
+        "Paulo Wanchope": "23 goals",
+        "Francesco Baiano": "16 goals",
+        "Deon Burton": "22 goals",
+        "Rory Delap": "11 goals",
+        "Branko Strupar": "15 goals",
+        "Malcolm Christie": "22 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for Everton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Campbell": "45 goals",
+        "David Unsworth": "33 goals",
+        "Duncan Ferguson": "60 goals",
+        "Leon Osman": "44 goals",
+        "Tim Cahill": "56 goals",
+        "Romelu Lukaku": "68 goals",
+        "Dominic Calvert-Lewin": "57 goals",
+        "Richarlison": "43 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Fulham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Louis Saha": "26 goals",
+        "Luís Boa Morte": "26 goals",
+        "Steed Malbranque": "32 goals",
+        "Brian McBride": "32 goals",
+        "Collins John": "20 goals",
+        "Bobby Zamora": "20 goals",
+        "Clint Dempsey": "50 goals",
+        "Aleksandar Mitrovic": "28 goals",
+        "Raúl Jiménez": "28 goals",
+        "Harry Wilson": "22 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for Leeds United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Brian Deane": "32 goals",
+        "Rod Wallace": "42 goals",
+        "Lee Bowyer": "38 goals",
+        "Jimmy Floyd Hasselbaink": "34 goals",
+        "Harry Kewell": "45 goals",
+        "Alan Smith": "38 goals",
+        "Mark Viduka": "59 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for Leicester City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Emile Heskey": "33 goals",
+        "Muzzy Izzet": "33 goals",
+        "Jamie Vardy": "145 goals",
+        "Riyad Mahrez": "39 goals",
+        "Kelechi Iheanacho": "30 goals",
+        "James Maddison": "43 goals",
+        "Harvey Barnes": "35 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robbie Fowler": "128 goals",
+        "Michael Owen": "118 goals",
+        "Steven Gerrard": "120 goals",
+        "Dirk Kuijt": "51 goals",
+        "Fernando Torres": "65 goals",
+        "Daniel Sturridge": "50 goals",
+        "Luis Suárez": "69 goals",
+        "Mohamed Salah": "191 goals",
+        "Sadio Mané": "90 goals",
+        "Roberto Firmino": "82 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Carlos Tevez": "58 goals",
+        "Yaya Touré": "62 goals",
+        "David Silva": "60 goals",
+        "Edin Dzeko": "50 goals",
+        "Sergio Agüero": "184 goals",
+        "Raheem Sterling": "91 goals",
+        "Kevin De Bruyne": "72 goals",
+        "Gabriel Jesus": "58 goals",
+        "Phil Foden": "68 goals",
+        "Erling Haaland": "112 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Eric Cantona": "64 goals",
+        "Ryan Giggs": "109 goals",
+        "Andrew Cole": "93 goals",
+        "Paul Scholes": "107 goals",
+        "David Beckham": "62 goals",
+        "Ole Gunnar Solskjær": "91 goals",
+        "Ruud van Nistelrooij": "95 goals",
+        "Wayne Rooney": "183 goals",
+        "Cristiano Ronaldo": "103 goals",
+        "Anthony Martial": "63 goals",
+        "Marcus Rashford": "87 goals",
+        "Bruno Fernandes": "71 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Middlesbrough?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Juninho Paulista": "29 goals",
+        "Jimmy Floyd Hasselbaink": "22 goals",
+        "Hamilton Ricard": "31 goals",
+        "Alen Boksic": "22 goals",
+        "Mark Viduka": "26 goals",
+        "Szilard Nemeth": "23 goals",
+        "Yakubu": "25 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for Newcastle?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "148 goals",
+        "Les Ferdinand": "41 goals",
+        "Peter Beardsley": "46 goals",
+        "Andrew Cole": "43 goals",
+        "Robert Lee": "34 goals",
+        "Nolberto Solano": "37 goals",
+        "Shola Ameobi": "43 goals",
+        "Papiss Cissé": "37 goals",
+        "Ayoze Pérez": "33 goals",
+        "Callum Wilson": "47 goals",
+        "Bruno Guimarães": "30 goals",
+        "Alexander Isak": "54 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Norwich City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ruel Fox": "11 goals",
+        "Mark Robins": "19 goals",
+        "Chris Sutton": "33 goals",
+        "Efan Ekoku": "15 goals",
+        "Wes Hoolahan": "12 goals",
+        "Grant Holt": "23 goals",
+        "Anthony Pilkington": "14 goals",
+        "Steve Morison": "10 goals",
+        "Robert Snodgrass": "12 goals",
+        "Teemu Pukki": "22 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Nottm Forest?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Stuart Pearce": "18 goals",
+        "Nigel Clough": "11 goals",
+        "Ian Woan": "17 goals",
+        "Steve Stone": "16 goals",
+        "Bryan Roy": "24 goals",
+        "Stan Collymore": "22 goals",
+        "Jason Lee": "12 goals",
+        "Chris Wood": "38 goals",
+        "Callum Hudson-Odoi": "16 goals",
+        "Morgan Gibbs-White": "32 goals",
+        "Anthony Elanga": "11 goals",
+        "Taiwo Awoniyi": "21 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Portsmouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kanu": "17 goals",
+        "Jermain Defoe": "15 goals",
+        "Peter Crouch": "11 goals",
+        "Lomana Lua Lua": "19 goals",
+        "Yakubu": "28 goals",
+        "Gary O'Neil": "11 goals",
+        "Matthew Taylor": "16 goals",
+        "Benjani": "19 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for QPR?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Les Ferdinand": "60 goals",
+        "Simon Barker": "15 goals",
+        "Andy Impey": "11 goals",
+        "Gary Penrice": "17 goals",
+        "Bradley Allen": "20 goals",
+        "Trevor Sinclair": "10 goals",
+        "Kevin Gallen": "18 goals",
+        "Danny Dichio": "13 goals",
+        "Charlie Austin": "18 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Sheff Wed?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Bright": "48 goals",
+        "David Hirst": "34 goals",
+        "Chris Bart-Williams": "16 goals",
+        "Graham Hyde": "11 goals",
+        "Chris Waddle": "10 goals",
+        "Gordon Watson": "15 goals",
+        "Guy Whittingham": "22 goals",
+        "Mark Pembridge": "12 goals",
+        "Andy Booth": "25 goals",
+        "Benito Carbone": "25 goals",
+        "Paolo Di Canio": "15 goals",
+        "Gilles De Bilde": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 20+ goals for Southampton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Matthew Le Tissier": "100 goals",
+        "Iain Dowie": "21 goals",
+        "Egil Ostenstad": "28 goals",
+        "James Beattie": "68 goals",
+        "Marian Pahars": "42 goals",
+        "Kevin Phillips": "22 goals",
+        "Shane Long": "28 goals",
+        "Rickie Lambert": "28 goals",
+        "Jay Rodriguez": "26 goals",
+        "Nathan Redmond": "21 goals",
+        "Graziano Pellè": "23 goals",
+        "Dusan Tadic": "20 goals",
+        "Sadio Mané": "21 goals",
+        "Danny Ings": "41 goals",
+        "James Ward-Prowse": "49 goals",
+        "Ché Adams": "25 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Stoke City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "James Beattie": "10 goals",
+        "Peter Crouch": "45 goals",
+        "Matthew Etherington": "13 goals",
+        "Ricardo Fuller": "18 goals",
+        "Robert Huth": "13 goals",
+        "Kenwyne Jones": "13 goals",
+        "Ryan Shawcross": "14 goals",
+        "Mame Diouf": "23 goals",
+        "Charlie Adam": "19 goals",
+        "Jonathan Walters": "43 goals",
+        "Marko Arnautovic": "22 goals",
+        "Bojan": "14 goals",
+        "Xherdan Shaqiri": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Sunderland?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Niall Quinn": "29 goals",
+        "Kevin Phillips": "61 goals",
+        "Jermain Defoe": "34 goals",
+        "Darren Bent": "32 goals",
+        "Djibril Cissé": "10 goals",
+        "Kieran Richardson": "14 goals",
+        "Adam Johnson": "19 goals",
+        "Craig Gardner": "11 goals",
+        "Kenwyne Jones": "26 goals",
+        "Sebastian Larsson": "12 goals",
+        "Steven Fletcher": "23 goals",
+        "Asamoah Gyan": "10 goals",
+        "Stéphane Sessègnon": "17 goals",
+        "Connor Wickham": "11 goals",
+        "Fabio Borini": "14 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Swansea City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Danny Graham": "15 goals",
+        "Nathan Dyer": "17 goals",
+        "Wayne Routledge": "16 goals",
+        "Gylfi Sigurdsson": "34 goals",
+        "Jonjo Shelvey": "10 goals",
+        "Michu": "20 goals",
+        "Wilfried Bony": "27 goals",
+        "Ki Sung-Yueng": "12 goals",
+        "Bafétimbi Gomis": "13 goals",
+        "André Ayew": "12 goals",
+        "Fernando Llorente": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 50+ goals for Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "97 goals",
+        "Robbie Keane": "91 goals",
+        "Jermain Defoe": "91 goals",
+        "Gareth Bale": "53 goals",
+        "Christian Eriksen": "51 goals",
+        "Harry Kane": "213 goals",
+        "Dele Alli": "51 goals",
+        "Son Heung-Min": "127 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Watford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gerard Deulofeu": "15 goals",
+        "Odion Ighalo": "16 goals",
+        "Troy Deeney": "47 goals",
+        "Andre Gray": "14 goals",
+        "Roberto Pereyra": "16 goals",
+        "Abdoulaye Doucouré": "17 goals",
+        "Ismaïla Sarr": "10 goals",
+        "Emmanuel Dennis": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for West Brom?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Zoltán Gera": "12 goals",
+        "Robert Earnshaw": "12 goals",
+        "James Morrison": "29 goals",
+        "Shane Long": "19 goals",
+        "Chris Brunt": "24 goals",
+        "Marc-Antoine Fortuné": "11 goals",
+        "Peter Odemwingie": "30 goals",
+        "Youssouf Mulumbu": "12 goals",
+        "Gareth McAuley": "15 goals",
+        "Romelu Lukaku": "17 goals",
+        "Saido Berahino": "23 goals",
+        "Craig Dawson": "12 goals",
+        "Salomón Rondón": "24 goals",
+        "Matheus Pereira": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 30+ goals for West Ham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Trevor Sinclair": "37 goals",
+        "Paolo Di Canio": "47 goals",
+        "Carlton Cole": "41 goals",
+        "Mark Noble": "47 goals",
+        "Andy Carroll": "33 goals",
+        "Michail Antonio": "68 goals",
+        "Jarrod Bowen": "65 goals",
+        "Tomás Soucek": "41 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Wigan?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Emile Heskey": "15 goals",
+        "Henri Camara": "20 goals",
+        "Charles N'Zogbia": "15 goals",
+        "Paul Scharner": "14 goals",
+        "Amr Zaki": "10 goals",
+        "Emmerson Boyce": "11 goals",
+        "Ben Watson": "10 goals",
+        "Hugo Rodallega": "24 goals",
+        "Franco Di Santo": "13 goals",
+        "Jordi Gómez": "10 goals",
+        "Arouna Koné": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Wimbledon?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Vinnie Jones": "12 goals",
+        "Dean Holdsworth": "58 goals",
+        "Robbie Earle": "45 goals",
+        "John Fashanu": "17 goals",
+        "Neal Ardley": "12 goals",
+        "Andy Clarke": "11 goals",
+        "Efan Ekoku": "37 goals",
+        "Marcus Gayle": "34 goals",
+        "Oyvind Leonhardsen": "13 goals",
+        "Jon Goodman": "11 goals",
+        "John Hartson": "11 goals",
+        "Jason Euell": "22 goals",
+        "Carl Cort": "16 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals for Wolves?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Doyle": "18 goals",
+        "Steven Fletcher": "22 goals",
+        "Sylvan Ebanks-Blake": "10 goals",
+        "Matthew Jarvis": "15 goals",
+        "Rúben Neves": "21 goals",
+        "Raúl Jiménez": "40 goals",
+        "Adama Traoré": "10 goals",
+        "Matt Doherty": "11 goals",
+        "Diogo Jota": "16 goals",
+        "Pedro Neto": "11 goals",
+        "Daniel Podence": "12 goals",
+        "Hwang Hee-Chan": "24 goals",
+        "Matheus Cunha": "29 goals",
+        "Jørgen Strand Larsen": "15 goals"
+      }
+    }
+  ],
+  "Playmakers": [
+    {
+      "question": "Who provided 10+ assists for Bournemouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Junior Stanislas": "12 assists",
+        "Charlie Daniels": "11 assists",
+        "Joshua King": "14 assists",
+        "Adam Smith": "15 assists",
+        "Ryan Fraser": "26 assists",
+        "Lewis Cook": "13 assists",
+        "Dominic Solanke": "12 assists",
+        "Callum Wilson": "12 assists",
+        "Marcus Tavernier": "17 assists",
+        "Marcos Senesi": "10 assists",
+        "Antoine Semenyo": "10 assists"
+      }
+    },
+    {
+      "question": "Who provided 40+ assists for Arsenal?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dennis Bergkamp": "94 assists",
+        "Thierry Henry": "74 assists",
+        "Robert Pirès": "41 assists",
+        "Cesc Fàbregas": "70 assists",
+        "Theo Walcott": "43 assists",
+        "Aaron Ramsey": "46 assists",
+        "Mesut Özil": "54 assists",
+        "Bukayo Saka": "50 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Aston Villa?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Steve Staunton": "27 assists",
+        "Dwight Yorke": "27 assists",
+        "Lee Hendrie": "25 assists",
+        "Gareth Barry": "41 assists",
+        "James Milner": "28 assists",
+        "Gabriel Agbonlahor": "34 assists",
+        "Ashley Young": "42 assists",
+        "John McGinn": "27 assists",
+        "Ollie Watkins": "37 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for Blackburn Rovers?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mike Newell": "21 assists",
+        "Stuart Ripley": "36 assists",
+        "Alan Shearer": "28 assists",
+        "Kevin Gallacher": "18 assists",
+        "Jason Wilcox": "39 assists",
+        "Tim Sherwood": "22 assists",
+        "Graeme Le Saux": "18 assists",
+        "Chris Sutton": "24 assists",
+        "Damien Duff": "15 assists",
+        "David Dunn": "16 assists",
+        "Jason Roberts": "16 assists",
+        "Brett Emerton": "30 assists",
+        "Morten Pedersen": "39 assists",
+        "David Bentley": "17 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Bolton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gary Speed": "11 assists",
+        "Kevin Davies": "45 assists",
+        "Per Frandsen": "11 assists",
+        "Ricardo Gardner": "11 assists",
+        "Kevin Nolan": "15 assists",
+        "El Hadji Diouf": "16 assists",
+        "Jay Jay Okocha": "11 assists",
+        "Stelios Giannakopoulos": "11 assists",
+        "Martin Petrov": "11 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Brentford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ivan Toney": "11 assists",
+        "Mathias Jensen": "13 assists",
+        "Christian Nørgaard": "12 assists",
+        "Bryan Mbeumo": "28 assists",
+        "Yoane Wissa": "11 assists",
+        "Vitaly Janelt": "11 assists",
+        "Mikkel Damsgaard": "16 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dennis Wise": "39 assists",
+        "Dan Petrescu": "28 assists",
+        "Gianfranco Zola": "42 assists",
+        "Jimmy Floyd Hasselbaink": "27 assists",
+        "Frank Lampard": "90 assists",
+        "Joe Cole": "25 assists",
+        "Eidur Gudjohnsen": "27 assists",
+        "Didier Drogba": "55 assists",
+        "Cesc Fàbregas": "41 assists",
+        "Juan Mata": "27 assists",
+        "Eden Hazard": "54 assists",
+        "César Azpilicueta": "35 assists",
+        "Willian": "33 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Coventry City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gary McAllister": "16 assists",
+        "John Salako": "12 assists",
+        "Peter Ndlovu": "13 assists",
+        "Noel Whelan": "10 assists",
+        "Dion Dublin": "24 assists",
+        "Paul Telfer": "12 assists",
+        "Mustapha Hadji": "10 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for Crystal Palace?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "James McArthur": "20 assists",
+        "Jason Puncheon": "17 assists",
+        "Andros Townsend": "21 assists",
+        "Wilfried Zaha": "28 assists",
+        "Jordan Ayew": "20 assists",
+        "Eberechi Eze": "23 assists",
+        "Tyrick Mitchell": "15 assists",
+        "Michael Olise": "22 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Everton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nick Barmby": "25 assists",
+        "Andy Hinchcliffe": "29 assists",
+        "Thomas Gravesen": "25 assists",
+        "Leon Osman": "27 assists",
+        "Mikel Arteta": "36 assists",
+        "Leighton Baines": "53 assists",
+        "Steven Pienaar": "31 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for Fulham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Damien Duff": "18 assists",
+        "Luís Boa Morte": "25 assists",
+        "Simon Davies": "21 assists",
+        "Steed Malbranque": "33 assists",
+        "Bobby Zamora": "16 assists",
+        "Clint Dempsey": "15 assists",
+        "Andreas Pereira": "17 assists",
+        "Antonee Robinson": "17 assists",
+        "Harry Wilson": "17 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for Leeds United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Rod Wallace": "18 assists",
+        "Gary McAllister": "22 assists",
+        "Brian Deane": "22 assists",
+        "Gary Speed": "17 assists",
+        "Gary Kelly": "31 assists",
+        "Lee Bowyer": "26 assists",
+        "Jimmy Floyd Hasselbaink": "19 assists",
+        "Harry Kewell": "29 assists",
+        "Ian Harte": "33 assists",
+        "Alan Smith": "23 assists",
+        "Mark Viduka": "17 assists",
+        "Jack Harrison": "16 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Leicester City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Muzzy Izzet": "26 assists",
+        "Steve Guppy": "34 assists",
+        "Marc Albrighton": "34 assists",
+        "Jamie Vardy": "48 assists",
+        "Riyad Mahrez": "27 assists",
+        "James Maddison": "32 assists",
+        "Harvey Barnes": "25 assists"
+      }
+    },
+    {
+      "question": "Who provided 40+ assists for Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Steve McManaman": "58 assists",
+        "Steven Gerrard": "92 assists",
+        "Jordan Henderson": "45 assists",
+        "Mohamed Salah": "93 assists",
+        "Andy Robertson": "56 assists",
+        "Roberto Firmino": "50 assists",
+        "Trent Alexander-Arnold": "64 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "James Milner": "25 assists",
+        "Samir Nasri": "31 assists",
+        "Yaya Touré": "32 assists",
+        "David Silva": "93 assists",
+        "Sergio Agüero": "47 assists",
+        "Raheem Sterling": "42 assists",
+        "Kevin De Bruyne": "118 assists",
+        "Riyad Mahrez": "34 assists",
+        "Leroy Sané": "28 assists",
+        "Gabriel Jesus": "29 assists",
+        "Bernardo Silva": "50 assists",
+        "Phil Foden": "33 assists"
+      }
+    },
+    {
+      "question": "Who provided 40+ assists for Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Eric Cantona": "51 assists",
+        "Ryan Giggs": "162 assists",
+        "Paul Scholes": "55 assists",
+        "David Beckham": "80 assists",
+        "Wayne Rooney": "92 assists",
+        "Nani": "43 assists",
+        "Marcus Rashford": "40 assists",
+        "Bruno Fernandes": "72 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Newcastle?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Peter Beardsley": "26 assists",
+        "Alan Shearer": "36 assists",
+        "Robert Lee": "31 assists",
+        "Nolberto Solano": "54 assists",
+        "Kieron Dyer": "26 assists",
+        "Laurent Robert": "29 assists",
+        "Jacob Murphy": "30 assists",
+        "Bruno Guimarães": "25 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Nottm Forest?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Scot Gemmill": "13 assists",
+        "Ian Woan": "27 assists",
+        "Bryan Roy": "15 assists",
+        "Steve Stone": "16 assists",
+        "Morgan Gibbs-White": "30 assists",
+        "Anthony Elanga": "20 assists",
+        "Elliot Anderson": "10 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for QPR?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ian Holloway": "15 assists",
+        "Ray Wilkins": "13 assists",
+        "Les Ferdinand": "22 assists",
+        "David Bardsley": "16 assists",
+        "Simon Barker": "12 assists",
+        "Trevor Sinclair": "15 assists",
+        "Kevin Gallen": "10 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Sheff Wed?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Waddle": "21 assists",
+        "Chris Bart-Williams": "14 assists",
+        "David Hirst": "14 assists",
+        "John Sheridan": "10 assists",
+        "Mark Bright": "13 assists",
+        "Peter Atherton": "11 assists",
+        "Ian Nolan": "13 assists",
+        "Mark Pembridge": "12 assists",
+        "Andy Booth": "10 assists",
+        "Benito Carbone": "18 assists",
+        "Wim Jonk": "13 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for Southampton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Matthew Le Tissier": "63 assists",
+        "Jason Dodd": "26 assists",
+        "James Beattie": "24 assists",
+        "Steven Davis": "17 assists",
+        "Ryan Bertrand": "15 assists",
+        "Rickie Lambert": "15 assists",
+        "James Ward-Prowse": "38 assists",
+        "Nathan Redmond": "20 assists",
+        "Dusan Tadic": "27 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Stoke City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Matthew Etherington": "24 assists",
+        "Peter Crouch": "18 assists",
+        "Jermaine Pennant": "14 assists",
+        "Glenn Whelan": "12 assists",
+        "Charlie Adam": "11 assists",
+        "Jonathan Walters": "19 assists",
+        "Marko Arnautovic": "23 assists",
+        "Xherdan Shaqiri": "15 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Sunderland?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Niall Quinn": "14 assists",
+        "Kevin Phillips": "16 assists",
+        "Julio Arca": "12 assists",
+        "Steed Malbranque": "16 assists",
+        "Andy Reid": "12 assists",
+        "Kieran Richardson": "10 assists",
+        "Adam Johnson": "17 assists",
+        "Sebastian Larsson": "13 assists",
+        "Kenwyne Jones": "11 assists",
+        "Stéphane Sessègnon": "15 assists"
+      }
+    },
+    {
+      "question": "Who provided 25+ assists for Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "44 assists",
+        "Darren Anderton": "67 assists",
+        "David Ginola": "26 assists",
+        "Aaron Lennon": "45 assists",
+        "Christian Eriksen": "62 assists",
+        "Harry Kane": "46 assists",
+        "Dele Alli": "34 assists",
+        "Son Heung-Min": "71 assists"
+      }
+    },
+    {
+      "question": "Who provided 15+ assists for West Ham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Trevor Sinclair": "25 assists",
+        "Eyal Berkovic": "21 assists",
+        "Paolo Di Canio": "31 assists",
+        "Carlton Cole": "17 assists",
+        "Mark Noble": "35 assists",
+        "Aaron Cresswell": "30 assists",
+        "Dimitri Payet": "18 assists",
+        "Manuel Lanzini": "17 assists",
+        "Michail Antonio": "33 assists",
+        "Jarrod Bowen": "49 assists",
+        "Vladimír Coufal": "19 assists",
+        "Saïd Benrahma": "16 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Wimbledon?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robbie Earle": "23 assists",
+        "Neal Ardley": "24 assists",
+        "Gary Elkins": "10 assists",
+        "Vinnie Jones": "12 assists",
+        "Dean Holdsworth": "15 assists",
+        "Alan Kimble": "24 assists",
+        "Warren Barton": "11 assists",
+        "Marcus Gayle": "20 assists",
+        "Michael Hughes": "10 assists",
+        "Kenny Cunningham": "14 assists"
+      }
+    },
+    {
+      "question": "Who provided 10+ assists for Wolves?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Doyle": "12 assists",
+        "Matthew Jarvis": "13 assists",
+        "Adama Traoré": "13 assists",
+        "João Moutinho": "18 assists",
+        "Raúl Jiménez": "18 assists",
+        "Pedro Neto": "19 assists",
+        "Rayan Aït-Nouri": "11 assists",
+        "Matheus Cunha": "13 assists"
+      }
+    }
+  ],
+  "Opposition": [
+    {
+      "question": "Who scored 6+ goals against Bournemouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Romelu Lukaku": "8 goals",
+        "Eden Hazard": "6 goals",
+        "Raheem Sterling": "10 goals",
+        "Mohamed Salah": "12 goals",
+        "Harry Kane": "7 goals",
+        "Jamie Vardy": "6 goals",
+        "Son Heung-Min": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Arsenal?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "8 goals",
+        "Robbie Fowler": "10 goals",
+        "Peter Crouch": "9 goals",
+        "Wayne Rooney": "12 goals",
+        "Didier Drogba": "8 goals",
+        "Sergio Agüero": "8 goals",
+        "Raheem Sterling": "8 goals",
+        "Mohamed Salah": "11 goals",
+        "Harry Kane": "14 goals",
+        "Jamie Vardy": "11 goals",
+        "Sadio Mané": "8 goals",
+        "Kevin De Bruyne": "8 goals",
+        "Son Heung-Min": "8 goals",
+        "Roberto Firmino": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Aston Villa?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "12 goals",
+        "Les Ferdinand": "9 goals",
+        "Matthew Le Tissier": "8 goals",
+        "Robbie Fowler": "12 goals",
+        "Frank Lampard": "13 goals",
+        "Kevin Davies": "8 goals",
+        "Thierry Henry": "12 goals",
+        "Steven Gerrard": "12 goals",
+        "Jermain Defoe": "8 goals",
+        "Wayne Rooney": "13 goals",
+        "Cristiano Ronaldo": "8 goals",
+        "Sergio Agüero": "9 goals",
+        "Romelu Lukaku": "9 goals",
+        "Olivier Giroud": "9 goals",
+        "Mohamed Salah": "9 goals",
+        "Harry Kane": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Birmingham City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "4 goals",
+        "Robbie Keane": "6 goals",
+        "Thierry Henry": "6 goals",
+        "Steven Gerrard": "6 goals",
+        "Mark Viduka": "7 goals",
+        "Jermain Defoe": "5 goals",
+        "Darren Bent": "5 goals",
+        "Wayne Rooney": "5 goals",
+        "Emmanuel Adebayor": "4 goals",
+        "Dimitar Berbatov": "4 goals",
+        "Carlos Tevez": "4 goals",
+        "Florent Malouda": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Blackburn Rovers?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Emile Heskey": "8 goals",
+        "Michael Owen": "9 goals",
+        "Frank Lampard": "9 goals",
+        "Nicolas Anelka": "12 goals",
+        "Peter Crouch": "8 goals",
+        "Robin van Persie": "11 goals",
+        "Dimitar Berbatov": "9 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Bolton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "9 goals",
+        "Robbie Fowler": "12 goals",
+        "Paul Scholes": "8 goals",
+        "Frank Lampard": "12 goals",
+        "Robbie Keane": "8 goals",
+        "Darren Bent": "11 goals",
+        "Wayne Rooney": "9 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Brentford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Danny Welbeck": "4 goals",
+        "Mohamed Salah": "7 goals",
+        "Chris Wood": "4 goals",
+        "Phil Foden": "7 goals",
+        "Harvey Barnes": "4 goals",
+        "Harry Wilson": "4 goals",
+        "Jarrod Bowen": "5 goals",
+        "Ollie Watkins": "6 goals",
+        "Bruno Guimarães": "4 goals",
+        "Erling Haaland": "5 goals",
+        "Alexander Isak": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Brighton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mohamed Salah": "10 goals",
+        "Harry Kane": "7 goals",
+        "Chris Wood": "7 goals",
+        "Jamie Vardy": "7 goals",
+        "Phil Foden": "8 goals",
+        "Bruno Fernandes": "6 goals",
+        "Ollie Watkins": "9 goals",
+        "Bryan Mbeumo": "6 goals",
+        "Erling Haaland": "7 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Burnley?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Sergio Agüero": "6 goals",
+        "Harry Kane": "9 goals",
+        "Jamie Vardy": "6 goals",
+        "Riyad Mahrez": "8 goals",
+        "Callum Wilson": "8 goals",
+        "Son Heung-Min": "6 goals",
+        "Pierre-Emerick Aubameyang": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Charlton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robbie Fowler": "6 goals",
+        "Ole Gunnar Solskjær": "7 goals",
+        "Alan Smith": "6 goals",
+        "Thierry Henry": "12 goals",
+        "Mark Viduka": "7 goals",
+        "Ruud van Nistelrooij": "8 goals",
+        "Jermain Defoe": "7 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "8 goals",
+        "Teddy Sheringham": "7 goals",
+        "Ian Wright": "7 goals",
+        "Dion Dublin": "7 goals",
+        "Andrew Cole": "6 goals",
+        "Paul Scholes": "6 goals",
+        "Emile Heskey": "7 goals",
+        "James Beattie": "6 goals",
+        "Louis Saha": "7 goals",
+        "Thierry Henry": "8 goals",
+        "Jermain Defoe": "6 goals",
+        "Wayne Rooney": "6 goals",
+        "Robin van Persie": "7 goals",
+        "Carlos Tevez": "7 goals",
+        "Danny Welbeck": "7 goals",
+        "Sergio Agüero": "10 goals",
+        "Gylfi Sigurdsson": "6 goals",
+        "Christian Benteke": "7 goals",
+        "Steven Naismith": "6 goals",
+        "Harry Kane": "6 goals",
+        "Sadio Mané": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Coventry City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Campbell": "8 goals",
+        "Alan Shearer": "14 goals",
+        "Ian Wright": "8 goals",
+        "Rod Wallace": "7 goals",
+        "Dwight Yorke": "10 goals",
+        "Chris Sutton": "6 goals",
+        "Andrew Cole": "10 goals",
+        "Jimmy Floyd Hasselbaink": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Crystal Palace?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jermain Defoe": "9 goals",
+        "Romelu Lukaku": "8 goals",
+        "Mohamed Salah": "9 goals",
+        "Harry Kane": "11 goals",
+        "Sadio Mané": "13 goals",
+        "Son Heung-Min": "9 goals",
+        "Erling Haaland": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Derby County?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "4 goals",
+        "Dwight Yorke": "7 goals",
+        "Ian Marshall": "4 goals",
+        "Robbie Fowler": "6 goals",
+        "Julian Joachim": "5 goals",
+        "Lee Bowyer": "7 goals",
+        "Ian Harte": "4 goals",
+        "Fabrizio Ravanelli": "4 goals",
+        "Emile Heskey": "5 goals",
+        "Gianfranco Zola": "6 goals",
+        "Michael Owen": "5 goals",
+        "Frank Lampard": "5 goals",
+        "Jimmy Floyd Hasselbaink": "5 goals",
+        "Paolo Di Canio": "4 goals",
+        "Gustavo Poyet": "6 goals",
+        "Harry Kewell": "5 goals",
+        "Kevin Phillips": "5 goals",
+        "Thierry Henry": "4 goals",
+        "Alen Boksic": "4 goals",
+        "Emmanuel Adebayor": "6 goals",
+        "Benjani": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Everton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "16 goals",
+        "Les Ferdinand": "16 goals",
+        "Ian Wright": "8 goals",
+        "Dwight Yorke": "8 goals",
+        "Chris Armstrong": "8 goals",
+        "Efan Ekoku": "8 goals",
+        "Robbie Fowler": "9 goals",
+        "Nicolas Anelka": "8 goals",
+        "Steven Gerrard": "9 goals",
+        "Mohamed Salah": "9 goals",
+        "Harry Kane": "15 goals",
+        "Callum Wilson": "9 goals",
+        "Joshua King": "8 goals",
+        "Gabriel Jesus": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Fulham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "8 goals",
+        "Thierry Henry": "8 goals",
+        "Mark Viduka": "8 goals",
+        "Ruud van Nistelrooij": "8 goals",
+        "Wayne Rooney": "10 goals",
+        "Yakubu": "8 goals",
+        "Robin van Persie": "8 goals",
+        "Erling Haaland": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Hull City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Steven Gerrard": "4 goals",
+        "Jermain Defoe": "5 goals",
+        "Wayne Rooney": "7 goals",
+        "James Milner": "5 goals",
+        "Fernando Torres": "4 goals",
+        "Graham Alexander": "4 goals",
+        "Romelu Lukaku": "4 goals",
+        "Loïc Rémy": "4 goals",
+        "Harry Kane": "4 goals",
+        "Diego Costa": "4 goals",
+        "Alexis Sánchez": "7 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Ipswich Town?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Campbell": "4 goals",
+        "Mark Bright": "4 goals",
+        "Alan Shearer": "7 goals",
+        "Les Ferdinand": "4 goals",
+        "Ian Wright": "8 goals",
+        "Andrew Cole": "10 goals",
+        "Ole Gunnar Solskjær": "4 goals",
+        "Erling Haaland": "4 goals",
+        "Alexander Isak": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Leeds United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "20 goals",
+        "Teddy Sheringham": "9 goals",
+        "Les Ferdinand": "6 goals",
+        "Dwight Yorke": "7 goals",
+        "Tony Cottee": "6 goals",
+        "Chris Sutton": "6 goals",
+        "Andrew Cole": "6 goals",
+        "Robbie Fowler": "7 goals",
+        "Stan Collymore": "6 goals",
+        "Thierry Henry": "10 goals",
+        "Mohamed Salah": "9 goals",
+        "Harvey Barnes": "7 goals",
+        "Bruno Fernandes": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Leicester City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dion Dublin": "6 goals",
+        "Dwight Yorke": "8 goals",
+        "Chris Sutton": "6 goals",
+        "Andrew Cole": "7 goals",
+        "Robbie Fowler": "6 goals",
+        "Paolo Di Canio": "6 goals",
+        "Thierry Henry": "6 goals",
+        "Harry Kane": "18 goals",
+        "Chris Wood": "8 goals",
+        "Wilfried Zaha": "7 goals",
+        "Son Heung-Min": "9 goals",
+        "Roberto Firmino": "6 goals",
+        "Marcus Rashford": "8 goals",
+        "Gabriel Jesus": "7 goals",
+        "Richarlison": "6 goals",
+        "Diogo Jota": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "7 goals",
+        "Dion Dublin": "6 goals",
+        "Chris Sutton": "6 goals",
+        "Andrew Cole": "11 goals",
+        "Jimmy Floyd Hasselbaink": "7 goals",
+        "Thierry Henry": "8 goals",
+        "Mark Viduka": "6 goals",
+        "Wayne Rooney": "7 goals",
+        "Robin van Persie": "7 goals",
+        "Jonathan Walters": "7 goals",
+        "Sergio Agüero": "7 goals",
+        "Christian Benteke": "6 goals",
+        "Olivier Giroud": "7 goals",
+        "Harry Kane": "9 goals",
+        "Jamie Vardy": "8 goals",
+        "Son Heung-Min": "7 goals",
+        "Richarlison": "6 goals",
+        "Leandro Trossard": "6 goals",
+        "Ollie Watkins": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "11 goals",
+        "Ian Rush": "8 goals",
+        "Robbie Keane": "8 goals",
+        "Jermain Defoe": "8 goals",
+        "Wayne Rooney": "9 goals",
+        "Mohamed Salah": "9 goals",
+        "Jamie Vardy": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "10 goals",
+        "Les Ferdinand": "8 goals",
+        "Robbie Fowler": "8 goals",
+        "Thierry Henry": "8 goals",
+        "Steven Gerrard": "8 goals",
+        "Sergio Agüero": "8 goals",
+        "Mohamed Salah": "13 goals",
+        "Erling Haaland": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Middlesbrough?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "10 goals",
+        "Teddy Sheringham": "7 goals",
+        "Les Ferdinand": "6 goals",
+        "Ryan Giggs": "7 goals",
+        "Robbie Fowler": "7 goals",
+        "Dennis Bergkamp": "7 goals",
+        "Emile Heskey": "6 goals",
+        "James Beattie": "7 goals",
+        "Robbie Keane": "7 goals",
+        "Thierry Henry": "12 goals",
+        "Craig Bellamy": "6 goals",
+        "Robert Pirès": "7 goals",
+        "Didier Drogba": "6 goals",
+        "Luke Moore": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Newcastle?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andrew Cole": "11 goals",
+        "Robbie Fowler": "8 goals",
+        "Paul Scholes": "9 goals",
+        "Michael Owen": "13 goals",
+        "Frank Lampard": "8 goals",
+        "Steven Gerrard": "8 goals",
+        "Ruud van Nistelrooij": "9 goals",
+        "Jermain Defoe": "8 goals",
+        "Wayne Rooney": "15 goals",
+        "Robin van Persie": "8 goals",
+        "Sergio Agüero": "15 goals",
+        "Olivier Giroud": "9 goals",
+        "Raheem Sterling": "9 goals",
+        "Mohamed Salah": "10 goals",
+        "Harry Kane": "9 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Norwich City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "5 goals",
+        "Les Ferdinand": "4 goals",
+        "Matthew Le Tissier": "4 goals",
+        "Peter Beardsley": "5 goals",
+        "Ryan Giggs": "4 goals",
+        "Andrew Cole": "4 goals",
+        "Robbie Fowler": "4 goals",
+        "Thierry Henry": "4 goals",
+        "Cristiano Ronaldo": "4 goals",
+        "Robin van Persie": "4 goals",
+        "Gabriel Agbonlahor": "4 goals",
+        "Danny Welbeck": "4 goals",
+        "Luis Suárez": "12 goals",
+        "Sergio Agüero": "6 goals",
+        "Juan Mata": "5 goals",
+        "Raheem Sterling": "8 goals",
+        "Harry Kane": "6 goals",
+        "Jamie Vardy": "4 goals",
+        "Danny Ings": "4 goals",
+        "Georginio Wijnaldum": "4 goals",
+        "Son Heung-Min": "4 goals",
+        "Michail Antonio": "5 goals",
+        "Pierre-Emerick Aubameyang": "5 goals",
+        "Mason Mount": "5 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Nottm Forest?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "10 goals",
+        "Les Ferdinand": "6 goals",
+        "Matthew Le Tissier": "8 goals",
+        "Eric Cantona": "5 goals",
+        "Niall Quinn": "4 goals",
+        "Ryan Giggs": "4 goals",
+        "Dwight Yorke": "4 goals",
+        "Paul Rideout": "4 goals",
+        "Jason Wilcox": "5 goals",
+        "Robbie Fowler": "6 goals",
+        "Duncan Ferguson": "4 goals",
+        "Ole Gunnar Solskjær": "6 goals",
+        "Benito Carbone": "5 goals",
+        "Darren Huckerby": "4 goals",
+        "Michael Owen": "5 goals",
+        "Raheem Sterling": "4 goals",
+        "Harry Kane": "4 goals",
+        "Dominic Solanke": "4 goals",
+        "Raúl Jiménez": "4 goals",
+        "Diogo Jota": "4 goals",
+        "Erling Haaland": "5 goals",
+        "Alexander Isak": "6 goals",
+        "Matheus Cunha": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Portsmouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "7 goals",
+        "Nicolas Anelka": "6 goals",
+        "Thierry Henry": "7 goals",
+        "Jermain Defoe": "6 goals",
+        "Wayne Rooney": "10 goals",
+        "Cristiano Ronaldo": "6 goals",
+        "Didier Drogba": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against QPR?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Bright": "7 goals",
+        "Alan Shearer": "7 goals",
+        "Brian Deane": "4 goals",
+        "Teddy Sheringham": "8 goals",
+        "David White": "4 goals",
+        "Peter Beardsley": "4 goals",
+        "Ryan Giggs": "4 goals",
+        "Stuart Barlow": "4 goals",
+        "Jonathan Walters": "5 goals",
+        "Sergio Agüero": "6 goals",
+        "Michu": "4 goals",
+        "Christian Benteke": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Sheff Wed?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "13 goals",
+        "Teddy Sheringham": "7 goals",
+        "Les Ferdinand": "6 goals",
+        "Ian Wright": "6 goals",
+        "Dion Dublin": "6 goals",
+        "Rod Wallace": "6 goals",
+        "Andrew Cole": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 8+ goals against Southampton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "14 goals",
+        "Teddy Sheringham": "9 goals",
+        "Gary Speed": "8 goals",
+        "Dion Dublin": "9 goals",
+        "Andrew Cole": "11 goals",
+        "Robbie Fowler": "9 goals",
+        "Frank Lampard": "8 goals",
+        "Romelu Lukaku": "9 goals",
+        "Raheem Sterling": "8 goals",
+        "Mohamed Salah": "11 goals",
+        "Harry Kane": "12 goals",
+        "Jamie Vardy": "8 goals",
+        "Ayoze Pérez": "9 goals",
+        "Son Heung-Min": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Stoke City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "5 goals",
+        "Jermain Defoe": "4 goals",
+        "Wayne Rooney": "6 goals",
+        "Didier Drogba": "4 goals",
+        "Robin van Persie": "10 goals",
+        "Dimitar Berbatov": "4 goals",
+        "Carlos Tevez": "4 goals",
+        "Niko Kranjcar": "4 goals",
+        "Clint Dempsey": "4 goals",
+        "Daniel Sturridge": "5 goals",
+        "Chicharito": "5 goals",
+        "Demba Ba": "4 goals",
+        "Sergio Agüero": "8 goals",
+        "Yohan Cabaye": "4 goals",
+        "James McArthur": "4 goals",
+        "Papiss Cissé": "4 goals",
+        "Romelu Lukaku": "6 goals",
+        "Wilfried Bony": "4 goals",
+        "Willian": "5 goals",
+        "Harry Kane": "9 goals",
+        "Dele Alli": "4 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Sunderland?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "9 goals",
+        "Nicolas Anelka": "7 goals",
+        "Robbie Keane": "8 goals",
+        "Thierry Henry": "7 goals",
+        "Craig Bellamy": "6 goals",
+        "Shola Ameobi": "7 goals",
+        "Kevin Nolan": "6 goals",
+        "Wayne Rooney": "7 goals",
+        "James Milner": "6 goals",
+        "Robin van Persie": "6 goals",
+        "Fernando Torres": "6 goals",
+        "Luis Suárez": "7 goals",
+        "Sergio Agüero": "6 goals",
+        "Romelu Lukaku": "8 goals",
+        "Christian Benteke": "7 goals",
+        "Olivier Giroud": "6 goals",
+        "Alexis Sánchez": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 4+ goals against Swansea City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Jermain Defoe": "5 goals",
+        "Peter Crouch": "5 goals",
+        "Wayne Rooney": "4 goals",
+        "Yakubu": "4 goals",
+        "Emmanuel Adebayor": "4 goals",
+        "Daniel Sturridge": "4 goals",
+        "Andy Carroll": "5 goals",
+        "Yaya Touré": "4 goals",
+        "David Silva": "4 goals",
+        "Sergio Agüero": "5 goals",
+        "Papiss Cissé": "4 goals",
+        "Romelu Lukaku": "5 goals",
+        "Christian Benteke": "4 goals",
+        "Oscar": "4 goals",
+        "Wilfried Bony": "4 goals",
+        "Christian Eriksen": "6 goals",
+        "Glenn Murray": "4 goals",
+        "Diego Costa": "8 goals",
+        "Riyad Mahrez": "4 goals",
+        "Salomón Rondón": "4 goals",
+        "Roberto Firmino": "5 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals against Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "14 goals",
+        "Les Ferdinand": "10 goals",
+        "Ryan Giggs": "10 goals",
+        "Jimmy Floyd Hasselbaink": "11 goals",
+        "Wayne Rooney": "11 goals",
+        "Sergio Agüero": "11 goals",
+        "Mohamed Salah": "12 goals",
+        "Jamie Vardy": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Watford?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Noble": "6 goals",
+        "Sergio Agüero": "8 goals",
+        "Raheem Sterling": "9 goals",
+        "Mohamed Salah": "9 goals",
+        "Jamie Vardy": "9 goals",
+        "Riyad Mahrez": "7 goals",
+        "Sadio Mané": "6 goals",
+        "Son Heung-Min": "6 goals",
+        "Roberto Firmino": "8 goals",
+        "Gabriel Jesus": "6 goals",
+        "Pierre-Emerick Aubameyang": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against West Brom?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Michael Owen": "6 goals",
+        "Frank Lampard": "6 goals",
+        "Robbie Keane": "8 goals",
+        "Wayne Rooney": "7 goals",
+        "Didier Drogba": "8 goals",
+        "Demba Ba": "6 goals",
+        "Sergio Agüero": "8 goals",
+        "Eden Hazard": "7 goals",
+        "Harry Kane": "9 goals",
+        "Jamie Vardy": "7 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ goals against West Ham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "10 goals",
+        "Andrew Cole": "11 goals",
+        "Michael Owen": "13 goals",
+        "Jimmy Floyd Hasselbaink": "11 goals",
+        "Wayne Rooney": "14 goals",
+        "Mohamed Salah": "11 goals",
+        "Harry Kane": "11 goals",
+        "Callum Wilson": "12 goals",
+        "Erling Haaland": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Wigan?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "7 goals",
+        "Nicolas Anelka": "6 goals",
+        "Jermain Defoe": "10 goals",
+        "Wayne Rooney": "8 goals",
+        "Cristiano Ronaldo": "6 goals",
+        "Robin van Persie": "7 goals",
+        "Dimitar Berbatov": "8 goals",
+        "Carlos Tevez": "7 goals",
+        "Clint Dempsey": "6 goals",
+        "Steven Fletcher": "6 goals",
+        "Chicharito": "6 goals",
+        "Luis Suárez": "6 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Wimbledon?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Campbell": "6 goals",
+        "Alan Shearer": "8 goals",
+        "Les Ferdinand": "9 goals",
+        "Peter Beardsley": "6 goals",
+        "Ian Wright": "8 goals",
+        "Dion Dublin": "6 goals",
+        "Dwight Yorke": "6 goals",
+        "Dean Saunders": "6 goals",
+        "Tony Cottee": "6 goals",
+        "Andrew Cole": "8 goals"
+      }
+    },
+    {
+      "question": "Who scored 6+ goals against Wolves?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robbie Keane": "6 goals",
+        "Danny Welbeck": "6 goals",
+        "Mohamed Salah": "7 goals",
+        "Chris Wood": "8 goals",
+        "Kevin De Bruyne": "6 goals",
+        "Alex Iwobi": "6 goals",
+        "Gabriel Jesus": "6 goals",
+        "Richarlison": "6 goals",
+        "Jarrod Bowen": "6 goals",
+        "Erling Haaland": "10 goals"
+      }
+    }
+  ],
+  "Hat-tricks": [
+    {
+      "question": "Who scored a hat-trick for Bournemouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Callum Wilson": "2 hat-tricks",
+        "Joshua King": "1 hat-trick",
+        "Dominic Solanke": "1 hat-trick",
+        "Justin Kluivert": "2 hat-tricks",
+        "Dango Ouattara": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Arsenal?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Campbell": "2 hat-tricks",
+        "Ian Wright": "5 hat-tricks",
+        "Dennis Bergkamp": "1 hat-trick",
+        "Nicolas Anelka": "1 hat-trick",
+        "Kanu": "1 hat-trick",
+        "Marc Overmars": "1 hat-trick",
+        "Ray Parlour": "1 hat-trick",
+        "Thierry Henry": "8 hat-tricks",
+        "Sylvain Wiltord": "1 hat-trick",
+        "Jermaine Pennant": "1 hat-trick",
+        "Robert Pirès": "1 hat-trick",
+        "Freddie Ljungberg": "1 hat-trick",
+        "Emmanuel Adebayor": "3 hat-tricks",
+        "Andrey Arshavin": "1 hat-trick",
+        "Theo Walcott": "3 hat-tricks",
+        "Robin van Persie": "3 hat-tricks",
+        "Santi Cazorla": "1 hat-trick",
+        "Alexis Sánchez": "2 hat-tricks",
+        "Olivier Giroud": "1 hat-trick",
+        "Aaron Ramsey": "1 hat-trick",
+        "Pierre-Emerick Aubameyang": "1 hat-trick",
+        "Eddie Nketiah": "1 hat-trick",
+        "Eberechi Eze": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Aston Villa?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Dean Saunders": "1 hat-trick",
+        "Tommy Johnson": "1 hat-trick",
+        "Dion Dublin": "1 hat-trick",
+        "Savo Milosevic": "1 hat-trick",
+        "Dwight Yorke": "1 hat-trick",
+        "Luke Moore": "1 hat-trick",
+        "John Carew": "1 hat-trick",
+        "Gabriel Agbonlahor": "1 hat-trick",
+        "Christian Benteke": "2 hat-tricks",
+        "Ollie Watkins": "2 hat-tricks"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Blackburn Rovers?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Sutton": "3 hat-tricks",
+        "Alan Shearer": "9 hat-tricks",
+        "Kevin Gallacher": "2 hat-tricks",
+        "Yakubu": "1 hat-trick",
+        "David Bentley": "1 hat-trick",
+        "Roque Santa Cruz": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Chelsea?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gavin Peacock": "1 hat-trick",
+        "Mark Hughes": "1 hat-trick",
+        "Gianluca Vialli": "1 hat-trick",
+        "Gianfranco Zola": "1 hat-trick",
+        "Tore Andre Flo": "1 hat-trick",
+        "Nicolas Anelka": "1 hat-trick",
+        "Jimmy Floyd Hasselbaink": "3 hat-tricks",
+        "Eidur Gudjohnsen": "1 hat-trick",
+        "Didier Drogba": "3 hat-tricks",
+        "Fernando Torres": "1 hat-trick",
+        "Frank Lampard": "3 hat-tricks",
+        "Salomon Kalou": "1 hat-trick",
+        "Samuel Eto'o": "1 hat-trick",
+        "Eden Hazard": "2 hat-tricks",
+        "André Schürrle": "1 hat-trick",
+        "Diego Costa": "1 hat-trick",
+        "Álvaro Morata": "1 hat-trick",
+        "Tammy Abraham": "1 hat-trick",
+        "Christian Pulisic": "1 hat-trick",
+        "Mason Mount": "1 hat-trick",
+        "Nicolas Jackson": "1 hat-trick",
+        "Cole Palmer": "4 hat-tricks",
+        "Noni Madueke": "1 hat-trick",
+        "João Pedro": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Coventry City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mick Quinn": "1 hat-trick",
+        "Peter Ndlovu": "1 hat-trick",
+        "Dion Dublin": "2 hat-tricks",
+        "Darren Huckerby": "2 hat-tricks"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Everton?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Tony Cottee": "2 hat-tricks",
+        "Kevin Campbell": "1 hat-trick",
+        "Andrei Kanchelskis": "1 hat-trick",
+        "Gary Speed": "1 hat-trick",
+        "Duncan Ferguson": "1 hat-trick",
+        "Nick Barmby": "1 hat-trick",
+        "Steve Watson": "1 hat-trick",
+        "Yakubu": "1 hat-trick",
+        "Wayne Rooney": "1 hat-trick",
+        "Louis Saha": "1 hat-trick",
+        "Romelu Lukaku": "2 hat-tricks",
+        "Steven Naismith": "1 hat-trick",
+        "Arouna Koné": "1 hat-trick",
+        "Dominic Calvert-Lewin": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Leeds United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Eric Cantona": "1 hat-trick",
+        "Gordon Strachan": "1 hat-trick",
+        "Rod Wallace": "1 hat-trick",
+        "Robbie Fowler": "1 hat-trick",
+        "Anthony Yeboah": "2 hat-tricks",
+        "Gary McAllister": "1 hat-trick",
+        "Michael Bridges": "1 hat-trick",
+        "Mark Viduka": "2 hat-tricks",
+        "Patrick Bamford": "1 hat-trick",
+        "Jack Harrison": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Leicester City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ian Marshall": "1 hat-trick",
+        "Stan Collymore": "1 hat-trick",
+        "Riyad Mahrez": "1 hat-trick",
+        "Jamie Vardy": "3 hat-tricks",
+        "Ayoze Pérez": "1 hat-trick",
+        "Kelechi Iheanacho": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Liverpool?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Walters": "1 hat-trick",
+        "Robbie Fowler": "8 hat-tricks",
+        "Patrik Berger": "1 hat-trick",
+        "Michael Owen": "7 hat-tricks",
+        "Emile Heskey": "1 hat-trick",
+        "Milan Baros": "1 hat-trick",
+        "Peter Crouch": "1 hat-trick",
+        "Fernando Torres": "3 hat-tricks",
+        "Steven Gerrard": "2 hat-tricks",
+        "Yossi Benayoun": "1 hat-trick",
+        "Dirk Kuijt": "1 hat-trick",
+        "Maxi Rodríguez": "2 hat-tricks",
+        "Luis Suárez": "6 hat-tricks",
+        "Daniel Sturridge": "1 hat-trick",
+        "Mohamed Salah": "4 hat-tricks",
+        "Roberto Firmino": "2 hat-tricks"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Man City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Nicolas Anelka": "1 hat-trick",
+        "Paulo Wanchope": "1 hat-trick",
+        "Robinho": "1 hat-trick",
+        "Carlos Tevez": "4 hat-tricks",
+        "Mario Balotelli": "1 hat-trick",
+        "Edin Dzeko": "1 hat-trick",
+        "Sergio Agüero": "12 hat-tricks",
+        "Yaya Touré": "1 hat-trick",
+        "Raheem Sterling": "5 hat-tricks",
+        "Riyad Mahrez": "1 hat-trick",
+        "Bernardo Silva": "1 hat-trick",
+        "Ferran Torres": "1 hat-trick",
+        "Gabriel Jesus": "1 hat-trick",
+        "Kevin De Bruyne": "1 hat-trick",
+        "Erling Haaland": "8 hat-tricks",
+        "Phil Foden": "3 hat-tricks",
+        "Omar Marmoush": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Man United?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "1 hat-trick",
+        "Andrew Cole": "3 hat-tricks",
+        "Andrei Kanchelskis": "1 hat-trick",
+        "Dwight Yorke": "3 hat-tricks",
+        "Ole Gunnar Solskjær": "3 hat-tricks",
+        "Paul Scholes": "2 hat-tricks",
+        "Ruud van Nistelrooij": "5 hat-tricks",
+        "Wayne Rooney": "6 hat-tricks",
+        "Dimitar Berbatov": "4 hat-tricks",
+        "Cristiano Ronaldo": "3 hat-tricks",
+        "Robin van Persie": "2 hat-tricks",
+        "Shinji Kagawa": "1 hat-trick",
+        "Anthony Martial": "1 hat-trick",
+        "Bruno Fernandes": "1 hat-trick",
+        "Amad Diallo": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Middlesbrough?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "John Hendrie": "1 hat-trick",
+        "Fabrizio Ravanelli": "2 hat-tricks",
+        "Jimmy Floyd Hasselbaink": "1 hat-trick",
+        "Afonso Alves": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Newcastle?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Les Ferdinand": "1 hat-trick",
+        "Alan Shearer": "2 hat-tricks",
+        "Peter Beardsley": "1 hat-trick",
+        "Andrew Cole": "2 hat-tricks",
+        "Michael Owen": "1 hat-trick",
+        "Andy Carroll": "1 hat-trick",
+        "Kevin Nolan": "1 hat-trick",
+        "Leon Best": "1 hat-trick",
+        "Demba Ba": "2 hat-tricks",
+        "Georginio Wijnaldum": "1 hat-trick",
+        "Ayoze Pérez": "1 hat-trick",
+        "Alexander Isak": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Norwich City?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Mark Robins": "1 hat-trick",
+        "Chris Sutton": "1 hat-trick",
+        "Efan Ekoku": "1 hat-trick",
+        "Teemu Pukki": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Portsmouth?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "1 hat-trick",
+        "Yakubu": "2 hat-tricks",
+        "Benjani": "2 hat-tricks",
+        "Aruna Dindane": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for QPR?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andy Sinton": "1 hat-trick",
+        "Les Ferdinand": "2 hat-tricks",
+        "Bradley Allen": "1 hat-trick",
+        "Charlie Austin": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Sunderland?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Kevin Phillips": "2 hat-tricks",
+        "Jermain Defoe": "1 hat-trick",
+        "Darren Bent": "1 hat-trick",
+        "Adam Johnson": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for Spurs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "2 hat-tricks",
+        "Les Ferdinand": "1 hat-trick",
+        "Steffen Iversen": "2 hat-tricks",
+        "Jürgen Klinsmann": "1 hat-trick",
+        "Chris Armstrong": "1 hat-trick",
+        "Robbie Keane": "3 hat-tricks",
+        "Jermain Defoe": "3 hat-tricks",
+        "Dimitar Berbatov": "1 hat-trick",
+        "Gareth Bale": "2 hat-tricks",
+        "Harry Kane": "8 hat-tricks",
+        "Lucas Moura": "1 hat-trick",
+        "Son Heung-Min": "4 hat-tricks"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for West Brom?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Robert Earnshaw": "1 hat-trick",
+        "Somen Tchoyi": "1 hat-trick",
+        "Peter Odemwingie": "1 hat-trick",
+        "Romelu Lukaku": "1 hat-trick",
+        "Salomón Rondón": "1 hat-trick"
+      }
+    },
+    {
+      "question": "Who scored a hat-trick for West Ham?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Tony Cottee": "1 hat-trick",
+        "Paul Kitson": "2 hat-tricks",
+        "Marlon Harewood": "1 hat-trick",
+        "Andy Carroll": "1 hat-trick",
+        "Kevin Nolan": "1 hat-trick",
+        "Michail Antonio": "1 hat-trick",
+        "Jarrod Bowen": "1 hat-trick"
+      }
+    }
+  ],
+  "Century club": [
+    {
+      "question": "Which 100-goal player appeared for Arsenal?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Ian Wright": "113 career goals",
+        "Nicolas Anelka": "125 career goals",
+        "Thierry Henry": "175 career goals",
+        "Robin van Persie": "144 career goals",
+        "Raheem Sterling": "123 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Aston Villa?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Dion Dublin": "111 career goals",
+        "Dwight Yorke": "123 career goals",
+        "Emile Heskey": "110 career goals",
+        "Robbie Keane": "126 career goals",
+        "Peter Crouch": "108 career goals",
+        "Darren Bent": "106 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Blackburn Rovers?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 career goals",
+        "Dwight Yorke": "123 career goals",
+        "Andrew Cole": "187 career goals",
+        "Robbie Fowler": "163 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Chelsea?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Frank Lampard": "177 career goals",
+        "Jimmy Floyd Hasselbaink": "127 career goals",
+        "Nicolas Anelka": "125 career goals",
+        "Didier Drogba": "104 career goals",
+        "Romelu Lukaku": "121 career goals",
+        "Raheem Sterling": "123 career goals",
+        "Mohamed Salah": "193 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Leeds United?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Robbie Fowler": "163 career goals",
+        "Jimmy Floyd Hasselbaink": "127 career goals",
+        "Robbie Keane": "126 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Leicester City?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Les Ferdinand": "149 career goals",
+        "Emile Heskey": "110 career goals",
+        "Jamie Vardy": "145 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Liverpool?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Robbie Fowler": "163 career goals",
+        "Emile Heskey": "110 career goals",
+        "Michael Owen": "150 career goals",
+        "Nicolas Anelka": "125 career goals",
+        "Robbie Keane": "126 career goals",
+        "Steven Gerrard": "120 career goals",
+        "Peter Crouch": "108 career goals",
+        "Raheem Sterling": "123 career goals",
+        "Mohamed Salah": "193 career goals",
+        "Sadio Mané": "111 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Man City?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Andrew Cole": "187 career goals",
+        "Robbie Fowler": "163 career goals",
+        "Frank Lampard": "177 career goals",
+        "Nicolas Anelka": "125 career goals",
+        "Sergio Agüero": "184 career goals",
+        "Raheem Sterling": "123 career goals",
+        "Erling Haaland": "112 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Man United?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "146 career goals",
+        "Dion Dublin": "111 career goals",
+        "Ryan Giggs": "109 career goals",
+        "Dwight Yorke": "123 career goals",
+        "Andrew Cole": "187 career goals",
+        "Paul Scholes": "107 career goals",
+        "Michael Owen": "150 career goals",
+        "Wayne Rooney": "208 career goals",
+        "Cristiano Ronaldo": "103 career goals",
+        "Robin van Persie": "144 career goals",
+        "Romelu Lukaku": "121 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Newcastle?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 career goals",
+        "Les Ferdinand": "149 career goals",
+        "Andrew Cole": "187 career goals",
+        "Michael Owen": "150 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Portsmouth?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "146 career goals",
+        "Andrew Cole": "187 career goals",
+        "Jermain Defoe": "162 career goals",
+        "Peter Crouch": "108 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Southampton?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Matthew Le Tissier": "100 career goals",
+        "Peter Crouch": "108 career goals",
+        "Sadio Mané": "111 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Sunderland?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Dwight Yorke": "123 career goals",
+        "Andrew Cole": "187 career goals",
+        "Jermain Defoe": "162 career goals",
+        "Darren Bent": "106 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for Spurs?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "146 career goals",
+        "Les Ferdinand": "149 career goals",
+        "Robbie Keane": "126 career goals",
+        "Jermain Defoe": "162 career goals",
+        "Peter Crouch": "108 career goals",
+        "Darren Bent": "106 career goals",
+        "Harry Kane": "213 career goals",
+        "Son Heung-Min": "127 career goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player appeared for West Ham?",
+      "period": "100+ PL goals across all clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "146 career goals",
+        "Les Ferdinand": "149 career goals",
+        "Ian Wright": "113 career goals",
+        "Frank Lampard": "177 career goals",
+        "Robbie Keane": "126 career goals",
+        "Jermain Defoe": "162 career goals"
+      }
+    }
+  ],
+  "Season scorers": [
+    {
+      "question": "Who scored 10+ league goals in 1992–93?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mark Robins": "14 goals",
+        "Paul Wilkinson": "13 goals",
+        "Mark Bright": "12 goals",
+        "Alan Shearer": "16 goals",
+        "Dalian Atkinson": "11 goals",
+        "Lee Chapman": "15 goals",
+        "Brian Deane": "15 goals",
+        "Mark Hughes": "15 goals",
+        "Teddy Sheringham": "22 goals",
+        "David White": "16 goals",
+        "Mark Walters": "11 goals",
+        "Les Ferdinand": "20 goals",
+        "Matthew Le Tissier": "15 goals",
+        "David Hirst": "11 goals",
+        "Peter Beardsley": "10 goals",
+        "Mike Newell": "13 goals",
+        "Chris Kiwomya": "10 goals",
+        "Eric Cantona": "15 goals",
+        "Dean Holdsworth": "19 goals",
+        "Ian Wright": "15 goals",
+        "Nigel Clough": "10 goals",
+        "Ian Olney": "12 goals",
+        "Dean Saunders": "14 goals",
+        "Kevin Gallacher": "11 goals",
+        "Chris Armstrong": "15 goals",
+        "Tony Cottee": "12 goals",
+        "Iain Dowie": "11 goals",
+        "Bradley Allen": "10 goals",
+        "Ian Rush": "14 goals",
+        "Mike Sheron": "11 goals",
+        "Mick Quinn": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1992–93?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Alan Shearer": "16 goals",
+        "Lee Chapman": "15 goals",
+        "Brian Deane": "15 goals",
+        "Mark Hughes": "15 goals",
+        "Teddy Sheringham": "22 goals",
+        "David White": "16 goals",
+        "Les Ferdinand": "20 goals",
+        "Matthew Le Tissier": "15 goals",
+        "Eric Cantona": "15 goals",
+        "Dean Holdsworth": "19 goals",
+        "Ian Wright": "15 goals",
+        "Chris Armstrong": "15 goals",
+        "Mick Quinn": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1993–94?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dean Saunders": "10 goals",
+        "Les Ferdinand": "16 goals",
+        "Brian Deane": "11 goals",
+        "Teddy Sheringham": "13 goals",
+        "Ian Marshall": "10 goals",
+        "John Fashanu": "11 goals",
+        "Ryan Giggs": "13 goals",
+        "Ian Wright": "23 goals",
+        "Gary Speed": "10 goals",
+        "Chris Sutton": "25 goals",
+        "Peter Ndlovu": "11 goals",
+        "Ian Rush": "14 goals",
+        "Mark Hughes": "12 goals",
+        "Tony Cottee": "16 goals",
+        "Andrew Cole": "34 goals",
+        "Dean Holdsworth": "17 goals",
+        "Matthew Le Tissier": "25 goals",
+        "Mark Bright": "19 goals",
+        "Eric Cantona": "18 goals",
+        "Alan Shearer": "31 goals",
+        "Kevin Campbell": "15 goals",
+        "Efan Ekoku": "12 goals",
+        "Trevor Morley": "13 goals",
+        "Rod Wallace": "17 goals",
+        "Robbie Fowler": "12 goals",
+        "Peter Beardsley": "21 goals",
+        "Gordon Watson": "12 goals",
+        "Mark Stein": "13 goals",
+        "Jan Åge Fjørtoft": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1993–94?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Les Ferdinand": "16 goals",
+        "Ian Wright": "23 goals",
+        "Chris Sutton": "25 goals",
+        "Tony Cottee": "16 goals",
+        "Andrew Cole": "34 goals",
+        "Dean Holdsworth": "17 goals",
+        "Matthew Le Tissier": "25 goals",
+        "Mark Bright": "19 goals",
+        "Eric Cantona": "18 goals",
+        "Alan Shearer": "31 goals",
+        "Kevin Campbell": "15 goals",
+        "Rod Wallace": "17 goals",
+        "Peter Beardsley": "21 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1994–95?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Ian Wright": "18 goals",
+        "Paul Furlong": "10 goals",
+        "Ian Rush": "12 goals",
+        "Robbie Fowler": "25 goals",
+        "Paul Rideout": "14 goals",
+        "Dean Saunders": "15 goals",
+        "Bryan Roy": "13 goals",
+        "Teddy Sheringham": "18 goals",
+        "Jürgen Klinsmann": "20 goals",
+        "Alan Shearer": "34 goals",
+        "Andrew Cole": "21 goals",
+        "Peter Beardsley": "12 goals",
+        "Stan Collymore": "22 goals",
+        "Andrei Kanchelskis": "14 goals",
+        "Chris Sutton": "15 goals",
+        "Matthew Le Tissier": "19 goals",
+        "Uwe Rösler": "15 goals",
+        "Paul Walsh": "12 goals",
+        "Kevin Gallen": "10 goals",
+        "Les Ferdinand": "24 goals",
+        "John Spencer": "11 goals",
+        "Eric Cantona": "12 goals",
+        "Ruel Fox": "10 goals",
+        "Dion Dublin": "13 goals",
+        "Tony Cottee": "13 goals",
+        "Mark Bright": "11 goals",
+        "Guy Whittingham": "11 goals",
+        "Peter Ndlovu": "11 goals",
+        "Anthony Yeboah": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1994–95?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Ian Wright": "18 goals",
+        "Robbie Fowler": "25 goals",
+        "Dean Saunders": "15 goals",
+        "Teddy Sheringham": "18 goals",
+        "Jürgen Klinsmann": "20 goals",
+        "Alan Shearer": "34 goals",
+        "Andrew Cole": "21 goals",
+        "Stan Collymore": "22 goals",
+        "Chris Sutton": "15 goals",
+        "Matthew Le Tissier": "19 goals",
+        "Uwe Rösler": "15 goals",
+        "Les Ferdinand": "24 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1995–96?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dwight Yorke": "17 goals",
+        "Alan Shearer": "31 goals",
+        "Stan Collymore": "14 goals",
+        "Teddy Sheringham": "16 goals",
+        "Les Ferdinand": "25 goals",
+        "Anthony Yeboah": "12 goals",
+        "Dean Holdsworth": "10 goals",
+        "Robbie Earle": "11 goals",
+        "Ian Wright": "15 goals",
+        "Dion Dublin": "14 goals",
+        "Paul Scholes": "10 goals",
+        "Andrew Cole": "11 goals",
+        "Robbie Fowler": "28 goals",
+        "David Hirst": "13 goals",
+        "Savo Milosevic": "12 goals",
+        "Ryan Giggs": "11 goals",
+        "John Spencer": "13 goals",
+        "Danny Dichio": "10 goals",
+        "Dennis Bergkamp": "11 goals",
+        "Julian Dicks": "10 goals",
+        "Eric Cantona": "14 goals",
+        "Tony Cottee": "10 goals",
+        "Chris Armstrong": "15 goals",
+        "Andrei Kanchelskis": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1995–96?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dwight Yorke": "17 goals",
+        "Alan Shearer": "31 goals",
+        "Teddy Sheringham": "16 goals",
+        "Les Ferdinand": "25 goals",
+        "Ian Wright": "15 goals",
+        "Robbie Fowler": "28 goals",
+        "Chris Armstrong": "15 goals",
+        "Andrei Kanchelskis": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1996–97?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dennis Bergkamp": "12 goals",
+        "Dean Sturridge": "11 goals",
+        "Fabrizio Ravanelli": "16 goals",
+        "Robbie Fowler": "18 goals",
+        "Eric Cantona": "11 goals",
+        "Andy Booth": "10 goals",
+        "Emile Heskey": "10 goals",
+        "Matthew Le Tissier": "13 goals",
+        "Alan Shearer": "25 goals",
+        "Duncan Ferguson": "10 goals",
+        "Ian Wright": "23 goals",
+        "Juninho Paulista": "12 goals",
+        "Ole Gunnar Solskjær": "18 goals",
+        "Steve Claridge": "11 goals",
+        "Les Ferdinand": "16 goals",
+        "Savo Milosevic": "10 goals",
+        "Stan Collymore": "12 goals",
+        "Efan Ekoku": "11 goals",
+        "Chris Sutton": "11 goals",
+        "Dwight Yorke": "17 goals",
+        "Dion Dublin": "13 goals",
+        "Kevin Gallacher": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1996–97?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Fabrizio Ravanelli": "16 goals",
+        "Robbie Fowler": "18 goals",
+        "Alan Shearer": "25 goals",
+        "Ian Wright": "23 goals",
+        "Ole Gunnar Solskjær": "18 goals",
+        "Les Ferdinand": "16 goals",
+        "Dwight Yorke": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1997–98?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Neil Redfearn": "10 goals",
+        "John Hartson": "15 goals",
+        "Kevin Gallacher": "16 goals",
+        "Dion Dublin": "18 goals",
+        "Tore Andre Flo": "11 goals",
+        "Duncan Ferguson": "11 goals",
+        "Jimmy Floyd Hasselbaink": "16 goals",
+        "Ian Wright": "10 goals",
+        "Nathan Blake": "12 goals",
+        "Michael Owen": "18 goals",
+        "Chris Sutton": "18 goals",
+        "Rod Wallace": "10 goals",
+        "Darren Huckerby": "14 goals",
+        "Marc Overmars": "12 goals",
+        "Dennis Bergkamp": "16 goals",
+        "Paolo Di Canio": "12 goals",
+        "Gianluca Vialli": "11 goals",
+        "Steve McManaman": "11 goals",
+        "Emile Heskey": "10 goals",
+        "Dwight Yorke": "12 goals",
+        "Andrew Cole": "15 goals",
+        "Francesco Baiano": "12 goals",
+        "Paulo Wanchope": "13 goals",
+        "Egil Ostenstad": "11 goals",
+        "Matthew Le Tissier": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1997–98?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "John Hartson": "15 goals",
+        "Kevin Gallacher": "16 goals",
+        "Dion Dublin": "18 goals",
+        "Jimmy Floyd Hasselbaink": "16 goals",
+        "Michael Owen": "18 goals",
+        "Chris Sutton": "18 goals",
+        "Dennis Bergkamp": "16 goals",
+        "Andrew Cole": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1998–99?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dion Dublin": "14 goals",
+        "Gustavo Poyet": "11 goals",
+        "Tony Cottee": "10 goals",
+        "Michael Owen": "18 goals",
+        "Julian Joachim": "14 goals",
+        "Jimmy Floyd Hasselbaink": "18 goals",
+        "Hamilton Ricard": "15 goals",
+        "Marcus Gayle": "10 goals",
+        "Jason Euell": "10 goals",
+        "Dwight Yorke": "18 goals",
+        "Ole Gunnar Solskjær": "12 goals",
+        "Gianfranco Zola": "13 goals",
+        "Alan Shearer": "14 goals",
+        "Noel Whelan": "10 goals",
+        "Robbie Fowler": "14 goals",
+        "Nicolas Anelka": "17 goals",
+        "Tore Andre Flo": "10 goals",
+        "Andrew Cole": "17 goals",
+        "Dennis Bergkamp": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1998–99?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Michael Owen": "18 goals",
+        "Jimmy Floyd Hasselbaink": "18 goals",
+        "Hamilton Ricard": "15 goals",
+        "Dwight Yorke": "18 goals",
+        "Nicolas Anelka": "17 goals",
+        "Andrew Cole": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 1999–2000?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Tony Cottee": "13 goals",
+        "Gustavo Poyet": "10 goals",
+        "Tore Andre Flo": "10 goals",
+        "Dwight Yorke": "20 goals",
+        "Steffen Iversen": "14 goals",
+        "Kevin Phillips": "30 goals",
+        "Hamilton Ricard": "12 goals",
+        "Dion Dublin": "12 goals",
+        "Michael Bridges": "19 goals",
+        "Andrew Cole": "19 goals",
+        "Ole Gunnar Solskjær": "12 goals",
+        "Emile Heskey": "10 goals",
+        "Gary McAllister": "11 goals",
+        "Marian Pahars": "13 goals",
+        "Alan Shearer": "23 goals",
+        "Robbie Keane": "12 goals",
+        "Kevin Campbell": "12 goals",
+        "Paolo Di Canio": "16 goals",
+        "Paulo Wanchope": "12 goals",
+        "Kanu": "12 goals",
+        "Niall Quinn": "14 goals",
+        "Michael Owen": "11 goals",
+        "Thierry Henry": "17 goals",
+        "Chris Armstrong": "14 goals",
+        "Harry Kewell": "10 goals",
+        "Gilles De Bilde": "10 goals",
+        "Dean Windass": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 1999–2000?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Dwight Yorke": "20 goals",
+        "Kevin Phillips": "30 goals",
+        "Michael Bridges": "19 goals",
+        "Andrew Cole": "19 goals",
+        "Alan Shearer": "23 goals",
+        "Paolo Di Canio": "16 goals",
+        "Thierry Henry": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2000–01?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jimmy Floyd Hasselbaink": "23 goals",
+        "Frederic Kanoute": "11 goals",
+        "Alen Boksic": "12 goals",
+        "Alan Smith": "11 goals",
+        "Emile Heskey": "14 goals",
+        "Les Ferdinand": "10 goals",
+        "Thierry Henry": "17 goals",
+        "Kevin Phillips": "14 goals",
+        "Michael Owen": "16 goals",
+        "Teddy Sheringham": "15 goals",
+        "Jonatan Johansson": "11 goals",
+        "Marcus Stewart": "19 goals",
+        "Ole Gunnar Solskjær": "10 goals",
+        "Mark Viduka": "17 goals",
+        "Eidur Gudjohnsen": "10 goals",
+        "James Beattie": "11 goals",
+        "Gustavo Poyet": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2000–01?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jimmy Floyd Hasselbaink": "23 goals",
+        "Thierry Henry": "17 goals",
+        "Michael Owen": "16 goals",
+        "Teddy Sheringham": "15 goals",
+        "Marcus Stewart": "19 goals",
+        "Mark Viduka": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2001–02?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Michael Ricketts": "12 goals",
+        "Michael Owen": "19 goals",
+        "Thierry Henry": "24 goals",
+        "Kevin Phillips": "11 goals",
+        "Ruud van Nistelrooij": "23 goals",
+        "David Beckham": "11 goals",
+        "Sylvain Wiltord": "10 goals",
+        "Mark Viduka": "11 goals",
+        "Freddie Ljungberg": "12 goals",
+        "Jimmy Floyd Hasselbaink": "23 goals",
+        "Darius Vassell": "12 goals",
+        "Craig Bellamy": "10 goals",
+        "Andrew Cole": "13 goals",
+        "Alan Shearer": "23 goals",
+        "Marian Pahars": "14 goals",
+        "Teddy Sheringham": "10 goals",
+        "Matt Jansen": "10 goals",
+        "Ole Gunnar Solskjær": "17 goals",
+        "Frederic Kanoute": "11 goals",
+        "Juan Pablo Ángel": "12 goals",
+        "James Beattie": "12 goals",
+        "Eidur Gudjohnsen": "14 goals",
+        "Gustavo Poyet": "10 goals",
+        "Jason Euell": "11 goals",
+        "Robbie Fowler": "15 goals",
+        "Jermain Defoe": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2001–02?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Michael Owen": "19 goals",
+        "Thierry Henry": "24 goals",
+        "Ruud van Nistelrooij": "23 goals",
+        "Jimmy Floyd Hasselbaink": "23 goals",
+        "Alan Shearer": "23 goals",
+        "Ole Gunnar Solskjær": "17 goals",
+        "Robbie Fowler": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2002–03?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Gianfranco Zola": "14 goals",
+        "Tomasz Radzinski": "11 goals",
+        "Mark Viduka": "20 goals",
+        "Robbie Keane": "14 goals",
+        "Thierry Henry": "24 goals",
+        "Sylvain Wiltord": "10 goals",
+        "Alan Shearer": "17 goals",
+        "Jason Euell": "10 goals",
+        "Kevin Campbell": "10 goals",
+        "Harry Kewell": "14 goals",
+        "Nicolas Anelka": "14 goals",
+        "Teddy Sheringham": "12 goals",
+        "Michael Owen": "19 goals",
+        "Ruud van Nistelrooij": "25 goals",
+        "Eidur Gudjohnsen": "10 goals",
+        "Dion Dublin": "10 goals",
+        "Paul Scholes": "14 goals",
+        "Jimmy Floyd Hasselbaink": "11 goals",
+        "James Beattie": "23 goals",
+        "Robert Pirès": "14 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2002–03?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mark Viduka": "20 goals",
+        "Thierry Henry": "24 goals",
+        "Alan Shearer": "17 goals",
+        "Michael Owen": "19 goals",
+        "Ruud van Nistelrooij": "25 goals",
+        "James Beattie": "23 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2003–04?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Louis Saha": "20 goals",
+        "Andrew Cole": "11 goals",
+        "Robert Pirès": "14 goals",
+        "Thierry Henry": "30 goals",
+        "Ruud van Nistelrooij": "20 goals",
+        "Les Ferdinand": "12 goals",
+        "Paul Dickov": "11 goals",
+        "James Beattie": "14 goals",
+        "Kevin Phillips": "12 goals",
+        "Mark Viduka": "11 goals",
+        "Alan Shearer": "22 goals",
+        "Nicolas Anelka": "16 goals",
+        "Michael Owen": "16 goals",
+        "Jimmy Floyd Hasselbaink": "12 goals",
+        "Jason Euell": "10 goals",
+        "Yakubu": "16 goals",
+        "Juan Pablo Ángel": "16 goals",
+        "Frank Lampard": "10 goals",
+        "Mikael Forssell": "17 goals",
+        "Hernán Crespo": "10 goals",
+        "Robbie Keane": "14 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2003–04?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Louis Saha": "20 goals",
+        "Thierry Henry": "30 goals",
+        "Ruud van Nistelrooij": "20 goals",
+        "Alan Shearer": "22 goals",
+        "Nicolas Anelka": "16 goals",
+        "Michael Owen": "16 goals",
+        "Yakubu": "16 goals",
+        "Juan Pablo Ángel": "16 goals",
+        "Mikael Forssell": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2004–05?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jermain Defoe": "13 goals",
+        "Robbie Fowler": "11 goals",
+        "Andrew Johnson": "21 goals",
+        "Jimmy Floyd Hasselbaink": "13 goals",
+        "Freddie Ljungberg": "10 goals",
+        "Robert Pirès": "14 goals",
+        "Eidur Gudjohnsen": "12 goals",
+        "Kevin Phillips": "10 goals",
+        "Andrew Cole": "12 goals",
+        "Thierry Henry": "25 goals",
+        "Emile Heskey": "10 goals",
+        "Didier Drogba": "10 goals",
+        "Peter Crouch": "12 goals",
+        "Frank Lampard": "13 goals",
+        "Shaun Wright-Phillips": "10 goals",
+        "Yakubu": "12 goals",
+        "Tim Cahill": "11 goals",
+        "Robbie Keane": "11 goals",
+        "Wayne Rooney": "11 goals",
+        "Robert Earnshaw": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2005–06?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Wayne Rooney": "16 goals",
+        "Ruud van Nistelrooij": "21 goals",
+        "Darren Bent": "18 goals",
+        "Thierry Henry": "27 goals",
+        "Hernán Crespo": "10 goals",
+        "Mido": "11 goals",
+        "Didier Drogba": "12 goals",
+        "Frank Lampard": "16 goals",
+        "Yakubu": "13 goals",
+        "Marlon Harewood": "14 goals",
+        "Robbie Keane": "16 goals",
+        "Alan Shearer": "10 goals",
+        "Henri Camara": "12 goals",
+        "Collins John": "11 goals",
+        "Steven Gerrard": "10 goals",
+        "Craig Bellamy": "13 goals",
+        "James Beattie": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2005–06?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Wayne Rooney": "16 goals",
+        "Ruud van Nistelrooij": "21 goals",
+        "Darren Bent": "18 goals",
+        "Thierry Henry": "27 goals",
+        "Frank Lampard": "16 goals",
+        "Robbie Keane": "16 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2006–07?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Gilberto Silva": "10 goals",
+        "Andrew Johnson": "11 goals",
+        "Kanu": "10 goals",
+        "Yakubu": "12 goals",
+        "Bobby Zamora": "11 goals",
+        "Darren Bent": "13 goals",
+        "Wayne Rooney": "14 goals",
+        "Cristiano Ronaldo": "17 goals",
+        "Didier Drogba": "20 goals",
+        "Frank Lampard": "11 goals",
+        "Dimitar Berbatov": "12 goals",
+        "Kevin Doyle": "13 goals",
+        "Benni McCarthy": "18 goals",
+        "Mark Viduka": "14 goals",
+        "Thierry Henry": "10 goals",
+        "Obafemi Martins": "11 goals",
+        "Dirk Kuijt": "12 goals",
+        "Robin van Persie": "11 goals",
+        "Jermain Defoe": "10 goals",
+        "Robbie Keane": "11 goals",
+        "Nicolas Anelka": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2007–08?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Nicolas Anelka": "11 goals",
+        "Benjani": "15 goals",
+        "Roque Santa Cruz": "19 goals",
+        "Steven Gerrard": "11 goals",
+        "Frank Lampard": "10 goals",
+        "Fernando Torres": "24 goals",
+        "Yakubu": "15 goals",
+        "Dimitar Berbatov": "15 goals",
+        "Michael Owen": "11 goals",
+        "Emmanuel Adebayor": "24 goals",
+        "Gabriel Agbonlahor": "11 goals",
+        "Dave Kitson": "10 goals",
+        "Dean Ashton": "10 goals",
+        "John Carew": "13 goals",
+        "Robbie Keane": "15 goals",
+        "Carlos Tevez": "14 goals",
+        "Cristiano Ronaldo": "31 goals",
+        "Wayne Rooney": "12 goals",
+        "Jermain Defoe": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2007–08?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Benjani": "15 goals",
+        "Roque Santa Cruz": "19 goals",
+        "Fernando Torres": "24 goals",
+        "Yakubu": "15 goals",
+        "Dimitar Berbatov": "15 goals",
+        "Emmanuel Adebayor": "24 goals",
+        "Robbie Keane": "15 goals",
+        "Cristiano Ronaldo": "31 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2008–09?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Kevin Davies": "12 goals",
+        "Ricardo Fuller": "11 goals",
+        "Amr Zaki": "10 goals",
+        "Fernando Torres": "14 goals",
+        "Nicolas Anelka": "19 goals",
+        "Frank Lampard": "12 goals",
+        "Gabriel Agbonlahor": "12 goals",
+        "John Carew": "11 goals",
+        "Steven Gerrard": "16 goals",
+        "Djibril Cissé": "10 goals",
+        "Peter Crouch": "11 goals",
+        "Jermain Defoe": "10 goals",
+        "Carlton Cole": "10 goals",
+        "Robin van Persie": "11 goals",
+        "Darren Bent": "12 goals",
+        "Emmanuel Adebayor": "10 goals",
+        "Robinho": "14 goals",
+        "Cristiano Ronaldo": "18 goals",
+        "Wayne Rooney": "12 goals",
+        "Matthew Taylor": "10 goals",
+        "Dirk Kuijt": "12 goals",
+        "Benni McCarthy": "10 goals",
+        "Robbie Keane": "10 goals",
+        "Kenwyne Jones": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2009–10?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Didier Drogba": "29 goals",
+        "Hugo Rodallega": "10 goals",
+        "Emmanuel Adebayor": "14 goals",
+        "Darren Bent": "24 goals",
+        "Louis Saha": "13 goals",
+        "Cesc Fàbregas": "15 goals",
+        "Wayne Rooney": "26 goals",
+        "Frank Lampard": "22 goals",
+        "Jermain Defoe": "18 goals",
+        "Fernando Torres": "18 goals",
+        "Dimitar Berbatov": "12 goals",
+        "Carlton Cole": "10 goals",
+        "Nicolas Anelka": "11 goals",
+        "Andrey Arshavin": "10 goals",
+        "Gabriel Agbonlahor": "13 goals",
+        "Craig Bellamy": "10 goals",
+        "Florent Malouda": "12 goals",
+        "Carlos Tevez": "23 goals",
+        "John Carew": "10 goals",
+        "Cameron Jerome": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2009–10?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Didier Drogba": "29 goals",
+        "Darren Bent": "24 goals",
+        "Cesc Fàbregas": "15 goals",
+        "Wayne Rooney": "26 goals",
+        "Frank Lampard": "22 goals",
+        "Jermain Defoe": "18 goals",
+        "Fernando Torres": "18 goals",
+        "Carlos Tevez": "23 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2010–11?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Darren Bent": "17 goals",
+        "Steven Fletcher": "10 goals",
+        "Frank Lampard": "10 goals",
+        "Didier Drogba": "11 goals",
+        "Florent Malouda": "13 goals",
+        "Dimitar Berbatov": "20 goals",
+        "Peter Odemwingie": "15 goals",
+        "Johan Elmander": "10 goals",
+        "Salomon Kalou": "10 goals",
+        "Kevin Nolan": "12 goals",
+        "Andy Carroll": "13 goals",
+        "Carlos Tevez": "20 goals",
+        "Wayne Rooney": "11 goals",
+        "Fernando Torres": "10 goals",
+        "Charlie Adam": "12 goals",
+        "DJ Campbell": "13 goals",
+        "Asamoah Gyan": "10 goals",
+        "Clint Dempsey": "12 goals",
+        "Rafael van der Vaart": "13 goals",
+        "Samir Nasri": "10 goals",
+        "Dirk Kuijt": "13 goals",
+        "Chicharito": "13 goals",
+        "Maxi Rodríguez": "10 goals",
+        "Robin van Persie": "18 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2010–11?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Darren Bent": "17 goals",
+        "Dimitar Berbatov": "20 goals",
+        "Peter Odemwingie": "15 goals",
+        "Carlos Tevez": "20 goals",
+        "Robin van Persie": "18 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2011–12?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Steven Fletcher": "12 goals",
+        "Luis Suárez": "11 goals",
+        "Wayne Rooney": "27 goals",
+        "Edin Dzeko": "14 goals",
+        "Sergio Agüero": "23 goals",
+        "Frank Lampard": "11 goals",
+        "Grant Holt": "15 goals",
+        "Clint Dempsey": "17 goals",
+        "Robin van Persie": "30 goals",
+        "Daniel Sturridge": "11 goals",
+        "Jermain Defoe": "11 goals",
+        "Emmanuel Adebayor": "17 goals",
+        "Chicharito": "10 goals",
+        "Peter Odemwingie": "10 goals",
+        "Yakubu": "17 goals",
+        "Mario Balotelli": "13 goals",
+        "Demba Ba": "16 goals",
+        "Rafael van der Vaart": "11 goals",
+        "Peter Crouch": "10 goals",
+        "Danny Graham": "12 goals",
+        "Papiss Cissé": "13 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2011–12?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Wayne Rooney": "27 goals",
+        "Sergio Agüero": "23 goals",
+        "Grant Holt": "15 goals",
+        "Clint Dempsey": "17 goals",
+        "Robin van Persie": "30 goals",
+        "Emmanuel Adebayor": "17 goals",
+        "Yakubu": "17 goals",
+        "Demba Ba": "16 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2012–13?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Michu": "18 goals",
+        "Adam Le Fondre": "12 goals",
+        "Romelu Lukaku": "17 goals",
+        "Kevin Nolan": "10 goals",
+        "Demba Ba": "15 goals",
+        "Jermain Defoe": "11 goals",
+        "Frank Lampard": "15 goals",
+        "Carlos Tevez": "11 goals",
+        "Edin Dzeko": "14 goals",
+        "Rickie Lambert": "15 goals",
+        "Marouane Fellaini": "11 goals",
+        "Robin van Persie": "26 goals",
+        "Arouna Koné": "11 goals",
+        "Luis Suárez": "23 goals",
+        "Steven Fletcher": "11 goals",
+        "Lukas Podolski": "11 goals",
+        "Santi Cazorla": "12 goals",
+        "Theo Walcott": "14 goals",
+        "Christian Benteke": "19 goals",
+        "Dimitar Berbatov": "15 goals",
+        "Chicharito": "10 goals",
+        "Gareth Bale": "21 goals",
+        "Juan Mata": "12 goals",
+        "Sergio Agüero": "12 goals",
+        "Olivier Giroud": "11 goals",
+        "Daniel Sturridge": "11 goals",
+        "Wayne Rooney": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2012–13?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Michu": "18 goals",
+        "Romelu Lukaku": "17 goals",
+        "Demba Ba": "15 goals",
+        "Frank Lampard": "15 goals",
+        "Rickie Lambert": "15 goals",
+        "Robin van Persie": "26 goals",
+        "Luis Suárez": "23 goals",
+        "Christian Benteke": "19 goals",
+        "Dimitar Berbatov": "15 goals",
+        "Gareth Bale": "21 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2013–14?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Daniel Sturridge": "21 goals",
+        "Olivier Giroud": "16 goals",
+        "Christian Benteke": "10 goals",
+        "Rickie Lambert": "13 goals",
+        "Wilfried Bony": "16 goals",
+        "Robin van Persie": "12 goals",
+        "Sergio Agüero": "17 goals",
+        "Yaya Touré": "20 goals",
+        "Edin Dzeko": "16 goals",
+        "Wayne Rooney": "17 goals",
+        "Aaron Ramsey": "10 goals",
+        "Loïc Rémy": "14 goals",
+        "Romelu Lukaku": "15 goals",
+        "Luis Suárez": "31 goals",
+        "Steven Gerrard": "13 goals",
+        "Eden Hazard": "14 goals",
+        "Jay Rodriguez": "15 goals",
+        "Emmanuel Adebayor": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2013–14?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Daniel Sturridge": "21 goals",
+        "Olivier Giroud": "16 goals",
+        "Wilfried Bony": "16 goals",
+        "Sergio Agüero": "17 goals",
+        "Yaya Touré": "20 goals",
+        "Edin Dzeko": "16 goals",
+        "Wayne Rooney": "17 goals",
+        "Romelu Lukaku": "15 goals",
+        "Luis Suárez": "31 goals",
+        "Jay Rodriguez": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2014–15?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Wayne Rooney": "12 goals",
+        "Leonardo Ulloa": "11 goals",
+        "Saido Berahino": "14 goals",
+        "David Silva": "12 goals",
+        "Sergio Agüero": "26 goals",
+        "Diego Costa": "20 goals",
+        "Eden Hazard": "14 goals",
+        "Olivier Giroud": "14 goals",
+        "Nacer Chadli": "11 goals",
+        "Mame Diouf": "11 goals",
+        "Charlie Austin": "18 goals",
+        "Graziano Pellè": "12 goals",
+        "Alexis Sánchez": "16 goals",
+        "Christian Eriksen": "10 goals",
+        "Romelu Lukaku": "10 goals",
+        "Diafra Sakho": "10 goals",
+        "Papiss Cissé": "11 goals",
+        "Robin van Persie": "10 goals",
+        "Wilfried Bony": "11 goals",
+        "Yaya Touré": "10 goals",
+        "Sadio Mané": "10 goals",
+        "Danny Ings": "11 goals",
+        "Harry Kane": "21 goals",
+        "Christian Benteke": "13 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2014–15?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Sergio Agüero": "26 goals",
+        "Diego Costa": "20 goals",
+        "Charlie Austin": "18 goals",
+        "Alexis Sánchez": "16 goals",
+        "Harry Kane": "21 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2015–16?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Odion Ighalo": "15 goals",
+        "Riyad Mahrez": "17 goals",
+        "Jamie Vardy": "24 goals",
+        "Jermain Defoe": "15 goals",
+        "André Ayew": "12 goals",
+        "Georginio Wijnaldum": "11 goals",
+        "Graziano Pellè": "11 goals",
+        "Shane Long": "10 goals",
+        "Romelu Lukaku": "18 goals",
+        "Marko Arnautovic": "11 goals",
+        "Olivier Giroud": "16 goals",
+        "Sergio Agüero": "24 goals",
+        "Dele Alli": "10 goals",
+        "Diego Costa": "12 goals",
+        "Anthony Martial": "11 goals",
+        "Harry Kane": "25 goals",
+        "Alexis Sánchez": "13 goals",
+        "Sadio Mané": "11 goals",
+        "Gylfi Sigurdsson": "11 goals",
+        "Troy Deeney": "13 goals",
+        "Roberto Firmino": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2015–16?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Odion Ighalo": "15 goals",
+        "Riyad Mahrez": "17 goals",
+        "Jamie Vardy": "24 goals",
+        "Jermain Defoe": "15 goals",
+        "Romelu Lukaku": "18 goals",
+        "Olivier Giroud": "16 goals",
+        "Sergio Agüero": "24 goals",
+        "Harry Kane": "25 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2016–17?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Sergio Agüero": "20 goals",
+        "Jermain Defoe": "15 goals",
+        "Zlatan Ibrahimovic": "17 goals",
+        "Theo Walcott": "10 goals",
+        "Sadio Mané": "13 goals",
+        "Philippe Coutinho": "13 goals",
+        "Diego Costa": "20 goals",
+        "Eden Hazard": "16 goals",
+        "Sam Vokes": "10 goals",
+        "Joshua King": "16 goals",
+        "Jamie Vardy": "13 goals",
+        "Alexis Sánchez": "24 goals",
+        "Christian Benteke": "15 goals",
+        "Harry Kane": "29 goals",
+        "Dele Alli": "18 goals",
+        "Son Heung-Min": "14 goals",
+        "Troy Deeney": "10 goals",
+        "Roberto Firmino": "11 goals",
+        "Romelu Lukaku": "25 goals",
+        "Fernando Llorente": "15 goals",
+        "Olivier Giroud": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2016–17?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Sergio Agüero": "20 goals",
+        "Jermain Defoe": "15 goals",
+        "Zlatan Ibrahimovic": "17 goals",
+        "Diego Costa": "20 goals",
+        "Eden Hazard": "16 goals",
+        "Joshua King": "16 goals",
+        "Alexis Sánchez": "24 goals",
+        "Christian Benteke": "15 goals",
+        "Harry Kane": "29 goals",
+        "Dele Alli": "18 goals",
+        "Romelu Lukaku": "25 goals",
+        "Fernando Llorente": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2017–18?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Alexandre Lacazette": "14 goals",
+        "Jamie Vardy": "20 goals",
+        "Roberto Firmino": "15 goals",
+        "Sadio Mané": "10 goals",
+        "Mohamed Salah": "32 goals",
+        "Álvaro Morata": "11 goals",
+        "Wayne Rooney": "10 goals",
+        "Sergio Agüero": "21 goals",
+        "Romelu Lukaku": "16 goals",
+        "Raheem Sterling": "18 goals",
+        "Gabriel Jesus": "13 goals",
+        "Chris Wood": "10 goals",
+        "Leroy Sané": "10 goals",
+        "Harry Kane": "30 goals",
+        "Christian Eriksen": "10 goals",
+        "Riyad Mahrez": "12 goals",
+        "Glenn Murray": "12 goals",
+        "Son Heung-Min": "12 goals",
+        "Luka Milivojevic": "10 goals",
+        "Eden Hazard": "12 goals",
+        "Marko Arnautovic": "11 goals",
+        "Pierre-Emerick Aubameyang": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2017–18?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jamie Vardy": "20 goals",
+        "Roberto Firmino": "15 goals",
+        "Mohamed Salah": "32 goals",
+        "Sergio Agüero": "21 goals",
+        "Romelu Lukaku": "16 goals",
+        "Raheem Sterling": "18 goals",
+        "Harry Kane": "30 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2018–19?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Paul Pogba": "13 goals",
+        "Jamie Vardy": "18 goals",
+        "Callum Wilson": "14 goals",
+        "Wilfried Zaha": "10 goals",
+        "Raúl Jiménez": "13 goals",
+        "Richarlison": "13 goals",
+        "Sadio Mané": "22 goals",
+        "Mohamed Salah": "22 goals",
+        "Raheem Sterling": "17 goals",
+        "Harry Kane": "17 goals",
+        "Lucas Moura": "10 goals",
+        "Aleksandar Mitrovic": "11 goals",
+        "Marko Arnautovic": "10 goals",
+        "Sergio Agüero": "21 goals",
+        "Glenn Murray": "13 goals",
+        "Romelu Lukaku": "12 goals",
+        "Joshua King": "12 goals",
+        "Eden Hazard": "16 goals",
+        "Roberto Firmino": "12 goals",
+        "Pierre-Emerick Aubameyang": "22 goals",
+        "Alexandre Lacazette": "13 goals",
+        "Leroy Sané": "10 goals",
+        "Gylfi Sigurdsson": "13 goals",
+        "Ashley Barnes": "12 goals",
+        "Marcus Rashford": "10 goals",
+        "Anthony Martial": "10 goals",
+        "Gerard Deulofeu": "10 goals",
+        "Luka Milivojevic": "12 goals",
+        "Ayoze Pérez": "12 goals",
+        "Chris Wood": "10 goals",
+        "Salomón Rondón": "11 goals",
+        "Son Heung-Min": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2018–19?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jamie Vardy": "18 goals",
+        "Sadio Mané": "22 goals",
+        "Mohamed Salah": "22 goals",
+        "Raheem Sterling": "17 goals",
+        "Harry Kane": "17 goals",
+        "Sergio Agüero": "21 goals",
+        "Eden Hazard": "16 goals",
+        "Pierre-Emerick Aubameyang": "22 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2019–20?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mohamed Salah": "19 goals",
+        "Teemu Pukki": "11 goals",
+        "Gabriel Jesus": "14 goals",
+        "Raheem Sterling": "20 goals",
+        "Sergio Agüero": "16 goals",
+        "Neal Maupay": "10 goals",
+        "Harry Kane": "18 goals",
+        "Pierre-Emerick Aubameyang": "22 goals",
+        "Marcus Rashford": "17 goals",
+        "Anthony Martial": "17 goals",
+        "Alexandre Lacazette": "10 goals",
+        "Danny Ings": "22 goals",
+        "Sadio Mané": "18 goals",
+        "Tammy Abraham": "15 goals",
+        "Jamie Vardy": "23 goals",
+        "Raúl Jiménez": "17 goals",
+        "Kevin De Bruyne": "13 goals",
+        "Richarlison": "13 goals",
+        "Son Heung-Min": "11 goals",
+        "Dominic Calvert-Lewin": "13 goals",
+        "Chris Wood": "14 goals",
+        "Riyad Mahrez": "11 goals",
+        "Michail Antonio": "10 goals",
+        "Mason Greenwood": "10 goals",
+        "Troy Deeney": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2019–20?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mohamed Salah": "19 goals",
+        "Raheem Sterling": "20 goals",
+        "Sergio Agüero": "16 goals",
+        "Harry Kane": "18 goals",
+        "Pierre-Emerick Aubameyang": "22 goals",
+        "Marcus Rashford": "17 goals",
+        "Anthony Martial": "17 goals",
+        "Danny Ings": "22 goals",
+        "Sadio Mané": "18 goals",
+        "Tammy Abraham": "15 goals",
+        "Jamie Vardy": "23 goals",
+        "Raúl Jiménez": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2020–21?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Alexandre Lacazette": "13 goals",
+        "Pierre-Emerick Aubameyang": "10 goals",
+        "Wilfried Zaha": "11 goals",
+        "Mohamed Salah": "22 goals",
+        "Patrick Bamford": "17 goals",
+        "Callum Wilson": "12 goals",
+        "Jamie Vardy": "15 goals",
+        "Dominic Calvert-Lewin": "16 goals",
+        "Matheus Pereira": "11 goals",
+        "Michail Antonio": "10 goals",
+        "Danny Ings": "12 goals",
+        "Harry Kane": "23 goals",
+        "Son Heung-Min": "17 goals",
+        "Sadio Mané": "11 goals",
+        "Chris Wood": "12 goals",
+        "Bruno Fernandes": "18 goals",
+        "Marcus Rashford": "11 goals",
+        "Raheem Sterling": "10 goals",
+        "Nicolas Pepe": "10 goals",
+        "Ollie Watkins": "14 goals",
+        "Gareth Bale": "11 goals",
+        "Edinson Cavani": "10 goals",
+        "Tomás Soucek": "10 goals",
+        "Christian Benteke": "10 goals",
+        "Anwar El Ghazi": "10 goals",
+        "Ilkay Gündogan": "13 goals",
+        "Kelechi Iheanacho": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2020–21?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mohamed Salah": "22 goals",
+        "Patrick Bamford": "17 goals",
+        "Jamie Vardy": "15 goals",
+        "Dominic Calvert-Lewin": "16 goals",
+        "Harry Kane": "23 goals",
+        "Son Heung-Min": "17 goals",
+        "Bruno Fernandes": "18 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2021–22?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Bruno Fernandes": "10 goals",
+        "Richarlison": "10 goals",
+        "Jamie Vardy": "15 goals",
+        "Emmanuel Dennis": "10 goals",
+        "Mohamed Salah": "23 goals",
+        "Diogo Jota": "15 goals",
+        "Michail Antonio": "10 goals",
+        "Son Heung-Min": "23 goals",
+        "Sadio Mané": "16 goals",
+        "Raphinha": "11 goals",
+        "Raheem Sterling": "13 goals",
+        "Riyad Mahrez": "11 goals",
+        "Ivan Toney": "12 goals",
+        "James Ward-Prowse": "10 goals",
+        "Teemu Pukki": "11 goals",
+        "Wilfried Zaha": "14 goals",
+        "Cristiano Ronaldo": "18 goals",
+        "Emile Smith Rowe": "10 goals",
+        "Bukayo Saka": "11 goals",
+        "Ollie Watkins": "11 goals",
+        "Jarrod Bowen": "12 goals",
+        "Kevin De Bruyne": "15 goals",
+        "Harry Kane": "17 goals",
+        "Mason Mount": "11 goals",
+        "James Maddison": "12 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2021–22?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Jamie Vardy": "15 goals",
+        "Mohamed Salah": "23 goals",
+        "Diogo Jota": "15 goals",
+        "Son Heung-Min": "23 goals",
+        "Sadio Mané": "16 goals",
+        "Cristiano Ronaldo": "18 goals",
+        "Kevin De Bruyne": "15 goals",
+        "Harry Kane": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2022–23?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Gabriel Martinelli": "15 goals",
+        "Aleksandar Mitrovic": "14 goals",
+        "Mohamed Salah": "19 goals",
+        "Rodrigo": "13 goals",
+        "Callum Wilson": "18 goals",
+        "Ivan Toney": "20 goals",
+        "Erling Haaland": "36 goals",
+        "Gabriel Jesus": "11 goals",
+        "James Maddison": "10 goals",
+        "Phil Foden": "11 goals",
+        "Taiwo Awoniyi": "10 goals",
+        "Harry Kane": "30 goals",
+        "Ollie Watkins": "15 goals",
+        "Martin Ødegaard": "15 goals",
+        "Alexis Mac Allister": "10 goals",
+        "Miguel Almirón": "11 goals",
+        "Marcus Rashford": "17 goals",
+        "Harvey Barnes": "13 goals",
+        "Roberto Firmino": "11 goals",
+        "Alexander Isak": "10 goals",
+        "Bukayo Saka": "14 goals",
+        "Son Heung-Min": "10 goals",
+        "Eberechi Eze": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2022–23?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Gabriel Martinelli": "15 goals",
+        "Mohamed Salah": "19 goals",
+        "Callum Wilson": "18 goals",
+        "Ivan Toney": "20 goals",
+        "Erling Haaland": "36 goals",
+        "Harry Kane": "30 goals",
+        "Ollie Watkins": "15 goals",
+        "Martin Ødegaard": "15 goals",
+        "Marcus Rashford": "17 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2023–24?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Erling Haaland": "27 goals",
+        "Bukayo Saka": "16 goals",
+        "Dominic Solanke": "19 goals",
+        "Jarrod Bowen": "16 goals",
+        "Carlton Morris": "11 goals",
+        "Alexander Isak": "21 goals",
+        "Yoane Wissa": "12 goals",
+        "Chris Wood": "14 goals",
+        "Mohamed Salah": "18 goals",
+        "Diogo Jota": "10 goals",
+        "Hwang Hee-Chan": "12 goals",
+        "Julián Alvarez": "11 goals",
+        "Leon Bailey": "10 goals",
+        "Nicolas Jackson": "14 goals",
+        "Bruno Fernandes": "10 goals",
+        "Anthony Gordon": "11 goals",
+        "Darwin Núñez": "11 goals",
+        "Son Heung-Min": "17 goals",
+        "Eberechi Eze": "11 goals",
+        "Matheus Cunha": "12 goals",
+        "Richarlison": "11 goals",
+        "Leandro Trossard": "12 goals",
+        "Phil Foden": "19 goals",
+        "Ollie Watkins": "19 goals",
+        "Kai Havertz": "13 goals",
+        "Elijah Adebayo": "10 goals",
+        "Cole Palmer": "22 goals",
+        "Michael Olise": "10 goals",
+        "Jean-Philippe Mateta": "16 goals",
+        "Rasmus Højlund": "10 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2023–24?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Erling Haaland": "27 goals",
+        "Bukayo Saka": "16 goals",
+        "Dominic Solanke": "19 goals",
+        "Jarrod Bowen": "16 goals",
+        "Alexander Isak": "21 goals",
+        "Mohamed Salah": "18 goals",
+        "Son Heung-Min": "17 goals",
+        "Phil Foden": "19 goals",
+        "Ollie Watkins": "19 goals",
+        "Cole Palmer": "22 goals",
+        "Jean-Philippe Mateta": "16 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2024–25?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mohamed Salah": "29 goals",
+        "Danny Welbeck": "10 goals",
+        "Kaoru Mitoma": "10 goals",
+        "Chris Wood": "20 goals",
+        "Antoine Semenyo": "11 goals",
+        "Bryan Mbeumo": "20 goals",
+        "Yoane Wissa": "19 goals",
+        "Erling Haaland": "22 goals",
+        "João Pedro": "10 goals",
+        "Jarrod Bowen": "13 goals",
+        "Matheus Cunha": "15 goals",
+        "Jørgen Strand Larsen": "14 goals",
+        "Nicolas Jackson": "10 goals",
+        "Cole Palmer": "15 goals",
+        "Luis Díaz": "13 goals",
+        "Liam Delap": "12 goals",
+        "Alexander Isak": "23 goals",
+        "Jean-Philippe Mateta": "14 goals",
+        "Raúl Jiménez": "12 goals",
+        "Ollie Watkins": "16 goals",
+        "Brennan Johnson": "11 goals",
+        "Evanilson": "10 goals",
+        "Justin Kluivert": "12 goals",
+        "Cody Gakpo": "10 goals",
+        "Kevin Schade": "11 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2024–25?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Mohamed Salah": "29 goals",
+        "Chris Wood": "20 goals",
+        "Bryan Mbeumo": "20 goals",
+        "Yoane Wissa": "19 goals",
+        "Erling Haaland": "22 goals",
+        "Matheus Cunha": "15 goals",
+        "Cole Palmer": "15 goals",
+        "Alexander Isak": "23 goals",
+        "Ollie Watkins": "16 goals"
+      }
+    },
+    {
+      "question": "Who scored 10+ league goals in 2025–26?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Hugo Ekitiké": "11 goals",
+        "Antoine Semenyo": "17 goals",
+        "Richarlison": "11 goals",
+        "Erling Haaland": "27 goals",
+        "Igor Thiago": "22 goals",
+        "Enzo Fernández": "10 goals",
+        "João Pedro": "15 goals",
+        "Viktor Gyökeres": "14 goals",
+        "Bryan Mbeumo": "11 goals",
+        "Jean-Philippe Mateta": "12 goals",
+        "Cole Palmer": "10 goals",
+        "Dominic Calvert-Lewin": "14 goals",
+        "Harry Wilson": "10 goals",
+        "Benjamin Sesko": "11 goals",
+        "Danny Welbeck": "13 goals",
+        "Junior Kroupi": "13 goals",
+        "Ollie Watkins": "16 goals",
+        "Morgan Rogers": "10 goals",
+        "Matheus Cunha": "10 goals",
+        "Zian Flemming": "11 goals",
+        "Morgan Gibbs-White": "15 goals"
+      }
+    },
+    {
+      "question": "Who scored 15+ league goals in 2025–26?",
+      "period": "One season   •   All Premier League clubs",
+      "answers": {
+        "Antoine Semenyo": "17 goals",
+        "Erling Haaland": "27 goals",
+        "Igor Thiago": "22 goals",
+        "João Pedro": "15 goals",
+        "Ollie Watkins": "16 goals",
+        "Morgan Gibbs-White": "15 goals"
+      }
+    }
+  ],
+  "Career records": [
+    {
+      "question": "Who made over 400 Premier League appearances?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gareth Southgate": "426 appearances",
+        "Alan Shearer": "441 appearances",
+        "Gary Speed": "535 appearances",
+        "Ryan Giggs": "632 appearances",
+        "Teddy Sheringham": "418 appearances",
+        "David James": "572 appearances",
+        "Nicky Butt": "411 appearances",
+        "Sol Campbell": "503 appearances",
+        "Andrew Cole": "414 appearances",
+        "Paul Scholes": "499 appearances",
+        "Phil Neville": "505 appearances",
+        "Emile Heskey": "516 appearances",
+        "Frank Lampard": "609 appearances",
+        "Rio Ferdinand": "504 appearances",
+        "Shay Given": "451 appearances",
+        "Jamie Carragher": "508 appearances",
+        "Richard Dunne": "431 appearances",
+        "Mark Schwarzer": "514 appearances",
+        "Kevin Davies": "444 appearances",
+        "Danny Murphy": "417 appearances",
+        "Aaron Hughes": "455 appearances",
+        "Brad Friedel": "450 appearances",
+        "Gareth Barry": "653 appearances",
+        "Steven Gerrard": "504 appearances",
+        "John Terry": "492 appearances",
+        "Michael Carrick": "481 appearances",
+        "Jermain Defoe": "496 appearances",
+        "Jussi Jääskeläinen": "436 appearances",
+        "Kevin Nolan": "401 appearances",
+        "Sylvain Distin": "469 appearances",
+        "John O'Shea": "445 appearances",
+        "Peter Crouch": "468 appearances",
+        "Stewart Downing": "408 appearances",
+        "Wayne Rooney": "491 appearances",
+        "James Milner": "658 appearances",
+        "Aaron Lennon": "416 appearances",
+        "Petr Cech": "443 appearances",
+        "Mark Noble": "414 appearances",
+        "Leighton Baines": "420 appearances",
+        "Ashley Young": "485 appearances",
+        "Jordan Henderson": "463 appearances",
+        "Kyle Walker": "446 appearances",
+        "David de Gea": "415 appearances",
+        "James Ward-Prowse": "422 appearances"
+      }
+    },
+    {
+      "question": "Who made over 450 Premier League appearances?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gary Speed": "535 appearances",
+        "Ryan Giggs": "632 appearances",
+        "David James": "572 appearances",
+        "Sol Campbell": "503 appearances",
+        "Paul Scholes": "499 appearances",
+        "Phil Neville": "505 appearances",
+        "Emile Heskey": "516 appearances",
+        "Frank Lampard": "609 appearances",
+        "Rio Ferdinand": "504 appearances",
+        "Shay Given": "451 appearances",
+        "Jamie Carragher": "508 appearances",
+        "Mark Schwarzer": "514 appearances",
+        "Aaron Hughes": "455 appearances",
+        "Gareth Barry": "653 appearances",
+        "Steven Gerrard": "504 appearances",
+        "John Terry": "492 appearances",
+        "Michael Carrick": "481 appearances",
+        "Jermain Defoe": "496 appearances",
+        "Sylvain Distin": "469 appearances",
+        "Peter Crouch": "468 appearances",
+        "Wayne Rooney": "491 appearances",
+        "James Milner": "658 appearances",
+        "Ashley Young": "485 appearances",
+        "Jordan Henderson": "463 appearances"
+      }
+    },
+    {
+      "question": "Who made over 500 Premier League appearances?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Gary Speed": "535 appearances",
+        "Ryan Giggs": "632 appearances",
+        "David James": "572 appearances",
+        "Sol Campbell": "503 appearances",
+        "Phil Neville": "505 appearances",
+        "Emile Heskey": "516 appearances",
+        "Frank Lampard": "609 appearances",
+        "Rio Ferdinand": "504 appearances",
+        "Jamie Carragher": "508 appearances",
+        "Mark Schwarzer": "514 appearances",
+        "Gareth Barry": "653 appearances",
+        "Steven Gerrard": "504 appearances",
+        "James Milner": "658 appearances"
+      }
+    },
+    {
+      "question": "Who made over 550 Premier League appearances?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "632 appearances",
+        "David James": "572 appearances",
+        "Frank Lampard": "609 appearances",
+        "Gareth Barry": "653 appearances",
+        "James Milner": "658 appearances"
+      }
+    },
+    {
+      "question": "Who made over 600 Premier League appearances?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "632 appearances",
+        "Frank Lampard": "609 appearances",
+        "Gareth Barry": "653 appearances",
+        "James Milner": "658 appearances"
+      }
+    },
+    {
+      "question": "Who scored over 100 Premier League goals?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 goals",
+        "Teddy Sheringham": "146 goals",
+        "Les Ferdinand": "149 goals",
+        "Ian Wright": "113 goals",
+        "Dion Dublin": "111 goals",
+        "Ryan Giggs": "109 goals",
+        "Dwight Yorke": "123 goals",
+        "Andrew Cole": "187 goals",
+        "Robbie Fowler": "163 goals",
+        "Paul Scholes": "107 goals",
+        "Emile Heskey": "110 goals",
+        "Michael Owen": "150 goals",
+        "Frank Lampard": "177 goals",
+        "Jimmy Floyd Hasselbaink": "127 goals",
+        "Nicolas Anelka": "125 goals",
+        "Robbie Keane": "126 goals",
+        "Thierry Henry": "175 goals",
+        "Steven Gerrard": "120 goals",
+        "Jermain Defoe": "162 goals",
+        "Peter Crouch": "108 goals",
+        "Darren Bent": "106 goals",
+        "Wayne Rooney": "208 goals",
+        "Cristiano Ronaldo": "103 goals",
+        "Didier Drogba": "104 goals",
+        "Robin van Persie": "144 goals",
+        "Sergio Agüero": "184 goals",
+        "Romelu Lukaku": "121 goals",
+        "Raheem Sterling": "123 goals",
+        "Mohamed Salah": "193 goals",
+        "Harry Kane": "213 goals",
+        "Jamie Vardy": "145 goals",
+        "Sadio Mané": "111 goals",
+        "Son Heung-Min": "127 goals",
+        "Erling Haaland": "112 goals"
+      }
+    },
+    {
+      "question": "Who scored over 120 Premier League goals?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 goals",
+        "Teddy Sheringham": "146 goals",
+        "Les Ferdinand": "149 goals",
+        "Dwight Yorke": "123 goals",
+        "Andrew Cole": "187 goals",
+        "Robbie Fowler": "163 goals",
+        "Michael Owen": "150 goals",
+        "Frank Lampard": "177 goals",
+        "Jimmy Floyd Hasselbaink": "127 goals",
+        "Nicolas Anelka": "125 goals",
+        "Robbie Keane": "126 goals",
+        "Thierry Henry": "175 goals",
+        "Jermain Defoe": "162 goals",
+        "Wayne Rooney": "208 goals",
+        "Robin van Persie": "144 goals",
+        "Sergio Agüero": "184 goals",
+        "Romelu Lukaku": "121 goals",
+        "Raheem Sterling": "123 goals",
+        "Mohamed Salah": "193 goals",
+        "Harry Kane": "213 goals",
+        "Jamie Vardy": "145 goals",
+        "Son Heung-Min": "127 goals"
+      }
+    },
+    {
+      "question": "Who scored over 150 Premier League goals?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 goals",
+        "Andrew Cole": "187 goals",
+        "Robbie Fowler": "163 goals",
+        "Frank Lampard": "177 goals",
+        "Thierry Henry": "175 goals",
+        "Jermain Defoe": "162 goals",
+        "Wayne Rooney": "208 goals",
+        "Sergio Agüero": "184 goals",
+        "Mohamed Salah": "193 goals",
+        "Harry Kane": "213 goals"
+      }
+    },
+    {
+      "question": "Who provided over 70 Premier League assists?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "162 assists",
+        "Teddy Sheringham": "76 assists",
+        "Andrew Cole": "73 assists",
+        "Dennis Bergkamp": "94 assists",
+        "David Beckham": "80 assists",
+        "Frank Lampard": "102 assists",
+        "Thierry Henry": "74 assists",
+        "Steven Gerrard": "92 assists",
+        "Wayne Rooney": "102 assists",
+        "Cesc Fàbregas": "111 assists",
+        "James Milner": "90 assists",
+        "Ashley Young": "74 assists",
+        "David Silva": "93 assists",
+        "Kevin De Bruyne": "119 assists",
+        "Christian Eriksen": "78 assists",
+        "Mohamed Salah": "94 assists",
+        "Son Heung-Min": "71 assists",
+        "Bruno Fernandes": "72 assists"
+      }
+    },
+    {
+      "question": "Who provided over 80 Premier League assists?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "162 assists",
+        "Dennis Bergkamp": "94 assists",
+        "Frank Lampard": "102 assists",
+        "Steven Gerrard": "92 assists",
+        "Wayne Rooney": "102 assists",
+        "Cesc Fàbregas": "111 assists",
+        "James Milner": "90 assists",
+        "David Silva": "93 assists",
+        "Kevin De Bruyne": "119 assists",
+        "Mohamed Salah": "94 assists"
+      }
+    },
+    {
+      "question": "Who provided over 90 Premier League assists?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "162 assists",
+        "Dennis Bergkamp": "94 assists",
+        "Frank Lampard": "102 assists",
+        "Steven Gerrard": "92 assists",
+        "Wayne Rooney": "102 assists",
+        "Cesc Fàbregas": "111 assists",
+        "David Silva": "93 assists",
+        "Kevin De Bruyne": "119 assists",
+        "Mohamed Salah": "94 assists"
+      }
+    },
+    {
+      "question": "Who provided over 100 Premier League assists?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Ryan Giggs": "162 assists",
+        "Frank Lampard": "102 assists",
+        "Wayne Rooney": "102 assists",
+        "Cesc Fàbregas": "111 assists",
+        "Kevin De Bruyne": "119 assists"
+      }
+    }
+  ],
+  "Journeymen": [
+    {
+      "question": "Who appeared for 5+ Premier League clubs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Chris Sutton": "5 clubs",
+        "Carlton Palmer": "5 clubs",
+        "Mark Hughes": "5 clubs",
+        "Teddy Sheringham": "5 clubs",
+        "David James": "5 clubs",
+        "Les Ferdinand": "6 clubs",
+        "Dwight Yorke": "5 clubs",
+        "Stan Collymore": "6 clubs",
+        "David Unsworth": "5 clubs",
+        "Nick Barmby": "6 clubs",
+        "Andrew Cole": "7 clubs",
+        "Keith Gillespie": "5 clubs",
+        "Ashley Ward": "5 clubs",
+        "Emile Heskey": "5 clubs",
+        "Michael Brown": "5 clubs",
+        "Nigel Quashie": "6 clubs",
+        "Darren Huckerby": "5 clubs",
+        "Ben Thatcher": "5 clubs",
+        "David Thompson": "6 clubs",
+        "Lee Carsley": "5 clubs",
+        "James Beattie": "5 clubs",
+        "Benito Carbone": "5 clubs",
+        "Shay Given": "5 clubs",
+        "Nicolas Anelka": "6 clubs",
+        "Hermann Hreidarsson": "5 clubs",
+        "Marcus Bent": "8 clubs",
+        "Matt Upson": "5 clubs",
+        "Danny Higginbotham": "5 clubs",
+        "Danny Mills": "5 clubs",
+        "Wayne Bridge": "6 clubs",
+        "Jonathan Woodgate": "5 clubs",
+        "Luke Young": "5 clubs",
+        "Scott Parker": "6 clubs",
+        "Louis Saha": "6 clubs",
+        "Paul Konchesky": "6 clubs",
+        "Kevin Phillips": "5 clubs",
+        "Robbie Keane": "6 clubs",
+        "Craig Bellamy": "7 clubs",
+        "Steven Caldwell": "5 clubs",
+        "Calum Davenport": "5 clubs",
+        "Jermain Defoe": "5 clubs",
+        "Sylvain Distin": "5 clubs",
+        "Darren Bent": "6 clubs",
+        "Peter Crouch": "7 clubs",
+        "Jason Roberts": "5 clubs",
+        "Jermaine Pennant": "6 clubs",
+        "James Milner": "6 clubs",
+        "Kieran Richardson": "5 clubs",
+        "Glen Johnson": "5 clubs",
+        "Henri Camara": "5 clubs",
+        "Stephen Kelly": "5 clubs",
+        "Scott Carson": "6 clubs",
+        "David Bentley": "5 clubs",
+        "Tal Ben Haim": "7 clubs",
+        "Wayne Routledge": "7 clubs",
+        "Phil Bardsley": "5 clubs",
+        "Joleon Lescott": "5 clubs",
+        "Steve Sidwell": "5 clubs",
+        "Daniel Sturridge": "5 clubs",
+        "Scott Sinclair": "6 clubs",
+        "Fraizer Campbell": "5 clubs",
+        "Danny Simpson": "5 clubs",
+        "Danny Welbeck": "5 clubs",
+        "Chris Wood": "5 clubs",
+        "Asmir Begovic": "5 clubs",
+        "Victor Moses": "5 clubs",
+        "Tom Cleverley": "5 clubs",
+        "Jason Puncheon": "5 clubs",
+        "Steven Caulker": "6 clubs",
+        "Andros Townsend": "6 clubs",
+        "Calum Chambers": "5 clubs",
+        "Danny Ings": "5 clubs",
+        "Patrick Bamford": "5 clubs",
+        "Adama Traoré": "5 clubs",
+        "Aaron Ramsdale": "5 clubs",
+        "Armando Broja": "5 clubs"
+      }
+    },
+    {
+      "question": "Who appeared for 6+ Premier League clubs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Les Ferdinand": "6 clubs",
+        "Stan Collymore": "6 clubs",
+        "Nick Barmby": "6 clubs",
+        "Andrew Cole": "7 clubs",
+        "Nigel Quashie": "6 clubs",
+        "David Thompson": "6 clubs",
+        "Nicolas Anelka": "6 clubs",
+        "Marcus Bent": "8 clubs",
+        "Wayne Bridge": "6 clubs",
+        "Scott Parker": "6 clubs",
+        "Louis Saha": "6 clubs",
+        "Paul Konchesky": "6 clubs",
+        "Robbie Keane": "6 clubs",
+        "Craig Bellamy": "7 clubs",
+        "Darren Bent": "6 clubs",
+        "Peter Crouch": "7 clubs",
+        "Jermaine Pennant": "6 clubs",
+        "James Milner": "6 clubs",
+        "Scott Carson": "6 clubs",
+        "Tal Ben Haim": "7 clubs",
+        "Wayne Routledge": "7 clubs",
+        "Scott Sinclair": "6 clubs",
+        "Steven Caulker": "6 clubs",
+        "Andros Townsend": "6 clubs"
+      }
+    },
+    {
+      "question": "Who appeared for 7+ Premier League clubs?",
+      "period": "1992/93 – 2025/26",
+      "answers": {
+        "Andrew Cole": "7 clubs",
+        "Marcus Bent": "8 clubs",
+        "Craig Bellamy": "7 clubs",
+        "Peter Crouch": "7 clubs",
+        "Tal Ben Haim": "7 clubs",
+        "Wayne Routledge": "7 clubs"
+      }
+    }
+  ],
+  "Career paths": [
+    {
+      "question": "Which 100-goal player represented 1 PL club?",
+      "period": "Exactly this many clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Matthew Le Tissier": "100 goals",
+        "Ryan Giggs": "109 goals",
+        "Paul Scholes": "107 goals",
+        "Thierry Henry": "175 goals",
+        "Steven Gerrard": "120 goals",
+        "Cristiano Ronaldo": "103 goals",
+        "Didier Drogba": "104 goals",
+        "Sergio Agüero": "184 goals",
+        "Jamie Vardy": "145 goals",
+        "Son Heung-Min": "127 goals",
+        "Erling Haaland": "112 goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player represented 2 PL clubs?",
+      "period": "Exactly this many clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Alan Shearer": "260 goals",
+        "Ian Wright": "113 goals",
+        "Wayne Rooney": "208 goals",
+        "Robin van Persie": "144 goals",
+        "Mohamed Salah": "193 goals",
+        "Harry Kane": "213 goals",
+        "Sadio Mané": "111 goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player represented 4 PL clubs?",
+      "period": "Exactly this many clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Robbie Fowler": "163 goals",
+        "Michael Owen": "150 goals",
+        "Jimmy Floyd Hasselbaink": "127 goals",
+        "Romelu Lukaku": "121 goals",
+        "Raheem Sterling": "123 goals"
+      }
+    },
+    {
+      "question": "Which 100-goal player represented 5 PL clubs?",
+      "period": "Exactly this many clubs   •   1992/93 – 2025/26",
+      "answers": {
+        "Teddy Sheringham": "146 goals",
+        "Dwight Yorke": "123 goals",
+        "Emile Heskey": "110 goals",
+        "Jermain Defoe": "162 goals"
+      }
+    }
+  ]
+}

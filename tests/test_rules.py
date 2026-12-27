@@ -7,17 +7,12 @@ import hashlib
 import json
 import random
 import sys
-import types
 import unittest
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-try:
-    import tkinter
-except ImportError:  # The rules can be tested on a Python without Tkinter.
-    sys.modules['tkinter'] = types.ModuleType('tkinter')
-import away_days as rules
+from awaydays import rules
 
 ALL = [q for group in rules.bank.values() for q in group]
 # SHA-256 of the question bank as decoded by the original single-file game,
@@ -49,6 +44,13 @@ class QuestionData(unittest.TestCase):
         for category, prompt, period, answers in ALL:
             with self.subTest(prompt=prompt, period=period):
                 self.assertTrue(category and prompt and period and answers)
+
+
+class History(unittest.TestCase):
+    def test_history_is_kept_beside_the_launcher(self):
+        folder = Path(__file__).resolve().parent.parent
+        self.assertEqual(rules.history_file, folder / '.away_days_history.json')
+        self.assertTrue((folder / 'away_days.py').is_file())
 
 
 class Match(unittest.TestCase):

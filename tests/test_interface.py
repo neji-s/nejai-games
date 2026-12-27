@@ -1,15 +1,23 @@
 """Interface logic that can be checked without opening a window."""
+import sys
+import types
 import unittest
+from pathlib import Path
 from unittest import mock
 
-from test_rules import rules
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+try:
+    import tkinter
+except ImportError:  # These checks also run on a Python without Tkinter.
+    sys.modules['tkinter'] = types.ModuleType('tkinter')
+from awaydays import interface
 
 
 class EnterKey(unittest.TestCase):
     def press(self, page, since_answer):
         game = mock.Mock(page=page, answered=100)
-        with mock.patch.object(rules, 'monotonic', return_value=100 + since_answer):
-            self.assertEqual(rules.Game.enter(game, None), 'break')
+        with mock.patch.object(interface, 'monotonic', return_value=100 + since_answer):
+            self.assertEqual(interface.Game.enter(game, None), 'break')
         return game
 
     def test_double_press_stays_on_the_answer_screen(self):

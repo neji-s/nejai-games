@@ -6,7 +6,7 @@ A five-round Premier League trivia game for the desktop. Type a player, manager 
 
 ### Run the game
 
-Download [away_days.py](away_days.py) or clone this repository. You need Python 3 with Tkinter. The questions and illustrations are built in, so you can play offline.
+Clone this repository, or select **Code** then **Download ZIP** on GitHub and unzip it. Downloading `away_days.py` alone is not enough, because it needs the `awaydays` folder beside it. You need Python 3 with Tkinter and nothing else. The questions, sounds and illustrations are included, so you can play offline.
 
 From the folder containing the game, run the following command on macOS or Linux.
 
@@ -14,7 +14,7 @@ From the folder containing the game, run the following command on macOS or Linux
 python3 away_days.py
 ```
 
-On Windows, use `py away_days.py`. In VS Code, open the file and select **Run Python File**.
+On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_days.py` and select **Run Python File**.
 
 ### Choose a mode
 
@@ -29,8 +29,27 @@ The game remembers recent questions in `.away_days_history.json` beside the scri
 
 A whistle starts the game and a double whistle ends it. Correct answers trigger a cheer, with a longer celebration for a hat-trick. A short sound marks a miss, pass or timeout.
 
-Click **Sound on** or **Sound off** on any screen to toggle effects for this session. The clips are embedded in the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
+Click **Sound on** or **Sound off** on any screen to toggle effects for this session. The clips are included with the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
 
 ### Football data
 
 The game uses [Premier League match records](https://github.com/ethankaufman/PL-History-Dashboard), [RSSSF historical tables](https://www.rsssf.org/tablese/engchamp.html) and [Premier League awards](https://www.premierleague.com/en/awards). Each clue displays the relevant period.
+
+### Files
+
+| Path | Contents |
+| --- | --- |
+| `away_days.py` | Starts the game |
+| `awaydays/interface.py` | Window, drawing and match flow |
+| `awaydays/rules.py` | Answer matching, points, question selection and history |
+| `awaydays/sounds.py`, `awaydays/sound_clips.py` | Sound playback and the clips |
+| `awaydays/question_data.py` | Loads the questions |
+| `awaydays/data/` | Questions, league tables and award winners as JSON |
+
+### Run the tests
+
+The tests don't open a window.
+
+```sh
+python3 -m unittest discover -s tests
+```
