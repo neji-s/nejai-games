@@ -16,6 +16,20 @@ python3 away_days.py
 
 On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_days.py` and select **Run Python File**.
 
+### Play in a browser
+
+The `docs` folder holds a web version with the same clues, points, goals and sounds. It works on phones and computers, and its Daily match is the same as the desktop game's. Results are saved in the player's browser and nothing is sent anywhere.
+
+To put it online, open **Settings** then **Pages** on GitHub. Under **Build and deployment**, choose **Deploy from a branch**, pick the branch and the `/docs` folder, then select **Save**. After a minute or two it appears at https://neji-s.github.io/nejai-games/.
+
+To try it on your own computer, run this and open http://localhost:8000. Opening `index.html` directly doesn't work.
+
+```sh
+python3 -m http.server --directory docs
+```
+
+After changing the questions, points, club colours or sounds, run `python3 tools/build_web.py` to update it. The animations in `docs/js` are separate copies of the Python ones, so change both.
+
 ### Choose a match
 
 - **Daily** has the same five clues for everyone that day. You get one go, and the result can be compared with friends.
@@ -73,6 +87,8 @@ python3 tools/build_players.py PL-History-Dashboard
 | `awaydays/data/` | Players, managers, clubs and award winners as JSON |
 | `tools/build_players.py` | Rebuilds the facts and compares them with the game |
 | `tools/make_sounds.py` | Generates the clips |
+| `docs/` | The web version |
+| `tools/build_web.py` | Exports the clues and sounds to the web version |
 
 ### Run the tests
 
