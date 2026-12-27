@@ -1,6 +1,5 @@
 """Interface logic that can be checked without opening a window."""
 import sys
-import types
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -9,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 try:
     import tkinter
 except ImportError:  # These checks also run on a Python without Tkinter.
-    sys.modules['tkinter'] = types.ModuleType('tkinter')
+    sys.modules['tkinter'] = mock.MagicMock()
 from awaydays import flight, interface, rules, style
 
 
