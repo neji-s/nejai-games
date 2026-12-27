@@ -2,7 +2,7 @@
 
 ## Away Days
 
-A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 2003/04**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 1998/99**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, and accents are optional.
 
 ### Run the game
 
@@ -19,12 +19,11 @@ On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_
 ### Choose a match
 
 - **Daily** has the same five clues for everyone that day. You get one go, and the result can be compared with friends.
-- **Mixed** draws from more than 600 clues about players and managers: seasons, countries, career totals, first names, red cards and more.
-- **Two clubs** asks for someone who played or scored for both clubs in every clue.
+- **Mixed** draws from more than 350 clues about players and managers: squads, seasons, countries, first names, red cards and more.
 
-Any club named in a clue is one of the Big Six: Arsenal, Chelsea, Liverpool, Man City, Man United or Spurs. Other clues cover the whole league, so any player can be an answer.
+Any club named in a clue is one of the Big Six: Arsenal, Chelsea, Liverpool, Man City, Man United or Spurs. Other clues cover the whole league, so any player can be an answer. Every clue has at least one answer in each tier below.
 
-You get 20 seconds a clue. Mixed and Two clubs can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
+You get 20 seconds a clue. Mixed can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
 
 | Points | Tier |
 | --- | --- |

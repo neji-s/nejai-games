@@ -13,7 +13,7 @@ from .style import GOAL, INK, LINE, MISS, RAISED, SCARVES, SOFT, SURFACE, WHITE,
 W, H, M = 960, 640, 48
 SECONDS = 20
 FONTS = ('Avenir Next', 'Helvetica Neue', 'Segoe UI', 'Inter', 'Arial')
-MODES = [('daily','Daily'),('mixed','Mixed'),('pairs','Two clubs')]
+MODES = [('daily','Daily'),('mixed','Mixed')]
 MARKS = {'Only the away end knows':'⭐','Puskas worthy':'🏆','Worldie':'⚡','Solid finish':'⚽','Tap-in':'✅'}
 
 
@@ -234,7 +234,7 @@ class Game:
         self.rect(M,342,420,52,SURFACE,26)
         for i,(mode,title) in enumerate(MODES):
             chosen=mode==self.mode
-            item=self.button(M+5+137*i,347,136,42,title,lambda mode=mode:self.choose_mode(mode),
+            item=self.button(M+5+206*i,347,204,42,title,lambda mode=mode:self.choose_mode(mode),
                              RAISED if chosen else SURFACE,16)
             if not chosen:
                 self.c.itemconfigure(item,fill=SOFT)
@@ -247,8 +247,7 @@ class Game:
         else:
             self.button(M,412,240,60,'Kick off',self.kick_off,WHITE,20)
             self.button(M+252,412,168,60,'Play untimed',lambda:self.start(False),RAISED,16)
-            note=('Every clue pairs two of the Big Six. Find the link.' if self.mode=='pairs'
-                  else 'Players, managers and the Big Six. 20 seconds a clue.')
+            note='Players, managers and the Big Six. 20 seconds a clue.'
         self.label(M,498,note,15,SOFT,bold=False,width=420)
         if self.best:
             self.label(M+116,590,f'Session best {self.best} pts',15)

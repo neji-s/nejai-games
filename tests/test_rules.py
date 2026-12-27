@@ -15,7 +15,9 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from awaydays import question_data, rules
 
-ALL = [q for group in rules.bank.values() for q in group]
+# Every question that can be built, including those the game leaves out.
+ALL = [q for group in question_data.bank.values() for q in group]
+ASKED = [q for group in rules.bank.values() for q in group]
 
 
 def question(prompt):
@@ -40,7 +42,14 @@ class QuestionData(unittest.TestCase):
             self.assertTrue(all(q.answers.values()), q.prompt)
 
     def test_every_drawn_category_exists(self):
-        self.assertEqual({*rules.PAIRINGS, *rules.WEIGHTS}, set(rules.bank))
+        self.assertEqual(set(rules.WEIGHTS), set(question_data.bank))
+
+    def test_every_question_asked_has_an_answer_in_every_tier(self):
+        self.assertGreater(len(ASKED), 300)
+        for q in ASKED:
+            self.assertEqual({rules.points(n, q.kind) for n in q.answers}, {10, 30, 60, 85, 100}, q.prompt)
+        self.assertNotIn('Name anyone who scored 100 or more goals.', [q.prompt for q in ASKED])
+        self.assertTrue(any(q.kind == 'manager' for q in ASKED))
 
     def test_clues_name_only_big_six_clubs(self):
         big_six = {rules.names[c] for c in question_data.BIG_SIX}
@@ -188,13 +197,7 @@ class Questions(unittest.TestCase):
         for _ in range(100):
             drawn = rules.questions('mixed')
             self.assertEqual(len({q.category for q in drawn}), 5)
-            self.assertEqual(sum(q.category in rules.PAIRINGS for q in drawn), 1)
-
-    def test_two_clubs_match(self):
-        for _ in range(100):
-            drawn = rules.questions('pairs')
-            self.assertLessEqual({q.category for q in drawn}, set(rules.PAIRINGS))
-            self.assertEqual(len({q.clubs for q in drawn}), 5)
+            self.assertTrue(all(q in ASKED for q in drawn))
 
     def test_unseen_questions_come_first(self):
         managers = rules.bank['In the dugout']

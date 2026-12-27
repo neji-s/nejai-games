@@ -6,14 +6,13 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-from .question_data import bank, clubs, managers, names, players
+from .question_data import bank as every_question, clubs, managers, names, players
 
 TIERS = [(100,'Only the away end knows'),(85,'Puskas worthy'),(60,'Worldie'),(30,'Solid finish'),(0,'Tap-in')]
 # How often each kind of question comes up in a mixed match.
 WEIGHTS = {'In the dugout':6,'Time machine':5,'Around the world':5,'Wore the shirt':4,'Season scorers':3,'Career totals':3,
            'New signing':3,'On the scoresheet':3,'Blink and you missed it':3,'Seeing red':3,'First names':3,'Safe hands':2,
-           'Wrong end':2,'Hat-trick heroes':2,'A to Z':2,'Well travelled':2,'Clubs':1,'Silverware':1,'One-club players':1}
-PAIRINGS = ('Played for both','Scored for both')
+           'Played for both':3,'Scored for both':2,'Wrong end':1,'Hat-trick heroes':2,'A to Z':2,'Well travelled':2,'Clubs':1,'Silverware':1,'One-club players':1}
 FIRST_DAILY = datetime.date(2026,12,27)
 
 
@@ -116,6 +115,15 @@ def tier(value):
     return next(name for least,name in TIERS if value>=least)
 
 
+def full_scale(q):
+    """Say whether a question has at least one answer in every tier."""
+    return {tier(points(n,q.kind)) for n in q.answers}=={name for _,name in TIERS}
+
+
+# Only questions where every tier can be reached are asked. Some categories have none.
+bank = {category:kept for category,group in every_question.items() if (kept:=[q for q in group if full_scale(q)])}
+
+
 folder=Path(__file__).resolve().parent.parent  # Beside away_days.py.
 history_file=folder/'.away_days_history.json'
 daily_file=folder/'.away_days_daily.json'
@@ -136,9 +144,7 @@ def draw(categories, rng, seen):
     rank={k:i for i,k in enumerate(seen)}
     out,worn=[],set()
     for category in categories:
-        # Two clubs can meet only once in a match, whether for games or goals.
-        pool=[q for q in bank[category] if q not in out and (len(q.clubs)<2 or q.clubs not in [o.clubs for o in out])]
-        fresh=[q for q in pool if not worn&set(q.clubs)] or pool
+        fresh=[q for q in bank[category] if not worn&set(q.clubs)] or bank[category]
         oldest=min(rank.get(q.prompt,-1) for q in fresh)
         q=pick([q for q in fresh if rank.get(q.prompt,-1)==oldest],rng)
         out.append(q)
@@ -147,12 +153,12 @@ def draw(categories, rng, seen):
 
 
 def mixture(rng):
-    """Return a pairing and four other kinds of question, in random order."""
-    chosen=[pick([*PAIRINGS,PAIRINGS[0]],rng)]
+    """Return five different kinds of question."""
+    chosen=[]
     while len(chosen)<5:
-        choices=[c for c in WEIGHTS if c not in chosen]
+        choices=[c for c in WEIGHTS if c in bank and c not in chosen]
         chosen.append(pick([c for c in choices for _ in range(WEIGHTS[c])],rng))
-    return sorted(chosen,key=lambda c:rng.random())
+    return chosen
 
 
 def questions(mode='mixed', today=None):
@@ -160,8 +166,7 @@ def questions(mode='mixed', today=None):
     if mode=='daily':
         rng=random.Random(f'Away Days {daily_number(today)}')
         return draw(mixture(rng),rng,[])
-    categories=[random.choice(PAIRINGS) for _ in range(5)] if mode=='pairs' else mixture(random)
-    return draw(categories,random,history)
+    return draw(mixture(random),random,history)
 
 
 def remember(q):
