@@ -1166,7 +1166,9 @@ class Game:
         if self.page=='quiz':
             self.submit()
         elif self.page=='answer':
-            self.advance()
+            # A double press must not skip the answer screen.
+            if monotonic()-self.answered>=.5:
+                self.advance()
         elif self.page=='home':
             self.start(True)
         else:
@@ -1448,6 +1450,7 @@ class Game:
         self.button(200,562,400,53,'Next round   →' if self.schedule else 'See results   →',self.advance)
         if correct:
             self.burst(682,351)
+        self.answered=monotonic()
 
     def finish(self):
         self.clear('finish')
