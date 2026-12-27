@@ -210,6 +210,7 @@ class Player:
         for key,(f,r,u) in turned.items():
             f,r=f*SIZE,r*SIZE
             flat[key]=stage.project(x+f*sh+r*ch,(u+ground)*SIZE,z-f*ch+r*sh)
+        self.flat=flat
         self.depth=stage.depth(x,z)
         c=stage.c
         if self.depth<NEAR+.6:

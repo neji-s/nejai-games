@@ -2,6 +2,7 @@
 import random
 import sys
 import unittest
+import wave
 from pathlib import Path
 from unittest import mock
 
@@ -10,7 +11,7 @@ try:
     import tkinter
 except ImportError:  # These checks also run on a Python without Tkinter.
     sys.modules['tkinter'] = mock.MagicMock()
-from awaydays import goals, interface, rules, stage, style
+from awaydays import goals, interface, journey, rules, sounds, stage, style
 
 
 class EnterKey(unittest.TestCase):
@@ -87,6 +88,37 @@ class Goals(unittest.TestCase):
             for seed in range(20):
                 other = goals.opponents(shirt, random.Random(seed))
                 self.assertGreater(goals.distance(style.kits[other][0], shirt), 300)
+
+
+class Sounds(unittest.TestCase):
+    def length(self, name):
+        with wave.open(str(sounds.FOLDER / (name + '.wav'))) as clip:
+            return clip.getnframes() / clip.getframerate()
+
+    def test_every_sound_is_there(self):
+        for tier in goals.SCENES:
+            self.length('build-' + sounds.slug(tier))
+            self.length('goal-' + sounds.slug(tier) if tier else 'miss')
+        for name in ('kick-off', 'countdown', 'groan', 'hat-trick', 'full-time'):
+            self.length(name)
+
+    def test_the_journey_sound_fits_the_animation(self):
+        self.assertAlmostEqual(self.length('journey'), journey.LENGTH, places=1)
+
+    def test_a_shot_is_cheered_once(self):
+        game = mock.Mock(cheer='goal-worldie')
+        interface.Game.land(game)
+        interface.Game.land(game)
+        game.sound.play.assert_called_once_with('goal-worldie')
+
+
+class Journey(unittest.TestCase):
+    def test_the_fan_never_jumps_or_turns_back(self):
+        path = [journey.fan_at(i / 100) for i in range(int(journey.LENGTH * 100))]
+        steps = [b - a for a, b in zip(path, path[1:])]
+        self.assertGreaterEqual(min(steps), 0)
+        self.assertLess(max(steps), 15)
+        self.assertEqual(path[-1], journey.TERRACE + 82)
 
 
 if __name__ == '__main__':

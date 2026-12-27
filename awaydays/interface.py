@@ -6,8 +6,9 @@ from time import monotonic
 from tkinter import font as tkfont
 
 from .goals import Goal
+from .journey import BASE, Journey
 from .rules import (daily_number, daily_result, match, points, questions, remember, save_daily, tier)
-from .sounds import MatchSound
+from .sounds import MatchSound, slug
 from .style import GOAL, INK, LINE, MISS, RAISED, SCARVES, SOFT, SURFACE, WHITE, blend, kits, readable
 
 W, H, M = 960, 640, 48
@@ -53,7 +54,7 @@ class Game:
         self.home()
 
     def shutdown(self,root):
-        self.sound.close()
+        self.sound.stop()
         root.destroy()
 
     def enter(self,event):
@@ -226,37 +227,45 @@ class Game:
 
     def home(self):
         self.clear('home')
-        self.scarf(520,H,True)
-        self.label(M-5,100,'Away',108)
-        self.label(M-5,200,'Days',108)
-        self.label(M,280,'One clue. Thousands of answers.',19,width=450)
-        self.label(M,308,'The more obscure your answer, the better the goal.',16,SOFT,bold=False,width=440)
-        self.rect(M,342,420,52,SURFACE,26)
+        Journey(self)
+        self.c.create_rectangle(0,BASE,W,H,fill=INK,outline='')
+        self.label(M-4,78,'Away Days',92)
+        self.label(M,144,'The more obscure your answer, the better the goal.',19,width=600)
+        self.menu()
+
+    def menu(self):
+        """Draw the controls below the journey, replacing any that are there."""
+        self.c.delete('menu')
+        self.buttons.clear()
+        before=set(self.c.find_all())
+        self.rect(M,488,290,56,SURFACE,28)
         for i,(mode,title) in enumerate(MODES):
             chosen=mode==self.mode
-            item=self.button(M+5+206*i,347,204,42,title,lambda mode=mode:self.choose_mode(mode),
-                             RAISED if chosen else SURFACE,16)
+            item=self.button(M+5+141*i,493,139,46,title,lambda mode=mode:self.choose_mode(mode),
+                             RAISED if chosen else SURFACE,17)
             if not chosen:
                 self.c.itemconfigure(item,fill=SOFT)
         if self.mode=='daily':
             played=daily_result()
-            self.button(M,412,420,60,"See today's result" if played else f'Play match {daily_number()}',
+            self.button(M+306,488,W-2*M-306,56,"See today's result" if played else f'Play match {daily_number()}',
                         self.kick_off,WHITE,20)
             note=('Come back tomorrow for five new clues.' if played
                   else 'The same five clues for everyone today. One go.')
         else:
-            self.button(M,412,240,60,'Kick off',self.kick_off,WHITE,20)
-            self.button(M+252,412,168,60,'Play untimed',lambda:self.start(False),RAISED,16)
+            self.button(M+306,488,350,56,'Kick off',self.kick_off,WHITE,20)
+            self.button(M+672,488,W-2*M-672,56,'Play untimed',lambda:self.start(False),RAISED,17)
             note='Players, managers and the Big Six. 20 seconds a clue.'
-        self.label(M,498,note,15,SOFT,bold=False,width=420)
         if self.best:
-            self.label(M+116,590,f'Session best {self.best} pts',15)
-        self.sound_control(M,570)
+            note+=f'  Session best {self.best} pts.'
+        self.label(M,590,note,16,SOFT,bold=False,width=640)
+        self.sound_control(W-M-76,570)
+        for item in set(self.c.find_all())-before:
+            self.c.addtag_withtag('menu',item)
 
     def choose_mode(self,mode):
         if mode!=self.mode:
             self.mode=mode
-            self.home()
+            self.menu()
 
     def kick_off(self):
         played=daily_result() if self.mode=='daily' else None
@@ -272,7 +281,7 @@ class Game:
         self.score = self.streak = 0
         self.results = []
         self.number = daily_number()
-        self.sound.play("start")
+        self.sound.play('kick-off')
         self.schedule = questions(self.mode)
         self.advance()
 
@@ -287,6 +296,7 @@ class Game:
         if self.mode!='daily':
             remember(self.question)
         self.clear('quiz')
+        self.hurried=False
         self.hero(300)
         if self.timed:
             self.c.create_rectangle(0,300,W,306,fill=RAISED,outline='')
@@ -362,6 +372,9 @@ class Game:
             self.choose(None)
             return
         colour=MISS if remaining<5 else WHITE
+        if remaining<5 and not self.hurried:
+            self.hurried=True
+            self.sound.play('countdown')
         self.c.coords(self.bar,0,300,W*remaining/SECONDS,306)
         self.c.itemconfigure(self.bar,fill=colour)
         self.c.itemconfigure(self.clock,text=str(ceil(remaining)),fill=colour)
@@ -384,19 +397,27 @@ class Game:
         clubs = ' and '.join(self.question.clubs)
         self.results.append((clubs or self.question.title,reply,worth+bonus,worth))
         self.outcome=(name,reply,worth,bonus,bool(raw))
-        def land():
-            self.sound.play("streak" if bonus or worth==100 else "goal" if correct else "miss")
+        result=tier(worth) if correct else None
+        self.cheer='hat-trick' if bonus else 'goal-'+slug(result) if correct else 'miss' if raw else 'groan'
         if raw:
             # Points are settled by now. The goal only shows them.
             self.clear('goal')
             self.answered=monotonic()
             club=next(iter(self.question.clubs),None) or random.choice(SCARVES)
-            Goal(self,worth or None,kits[club],tier,land,self.answer)
+            self.sound.play('build-'+slug(result))
+            Goal(self,worth or None,kits[club],tier,self.land,self.answer)
         else:
-            land()
             self.answer()
 
+    def land(self):
+        """React to the shot, once."""
+        if self.cheer:
+            self.sound.play(self.cheer)
+            self.cheer=None
+
     def answer(self):
+        # The goal may have been skipped before the ball went in.
+        self.land()
         name,reply,worth,bonus,tried=self.outcome
         correct=worth>0
         gain=worth+bonus
@@ -434,7 +455,9 @@ class Game:
     def finish(self,fresh=True):
         self.clear('finish')
         if fresh:
-            self.sound.play('finish')
+            self.sound.play('full-time')
+        else:
+            self.sound.stop()
         record=fresh and self.score>self.best
         self.best=max(self.best,self.score)
         wins=sum(r[2]>0 for r in self.results)

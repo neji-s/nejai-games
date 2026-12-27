@@ -11,7 +11,7 @@ from .question_data import bank as every_question, clubs, managers, names, playe
 TIERS = [(100,'Only the away end knows'),(85,'Puskas worthy'),(60,'Worldie'),(30,'Solid finish'),(0,'Tap-in')]
 # How often each kind of question comes up in a mixed match.
 WEIGHTS = {'In the dugout':6,'Time machine':5,'Around the world':5,'Wore the shirt':4,'Season scorers':3,'Career totals':3,
-           'New signing':3,'On the scoresheet':3,'Blink and you missed it':3,'Seeing red':3,'First names':3,'Safe hands':2,
+           'On the scoresheet':3,'Blink and you missed it':3,'Seeing red':3,'First names':3,'Safe hands':2,
            'Played for both':3,'Scored for both':2,'Wrong end':1,'Hat-trick heroes':2,'A to Z':2,'Well travelled':2,'Clubs':1,'Silverware':1,'One-club players':1}
 FIRST_DAILY = datetime.date(2026,12,27)
 

@@ -96,7 +96,7 @@ class Bank(defaultdict):
 def player_questions(bank):
     tallies=games,goals,reds,own,hats=[defaultdict(dict) for _ in range(5)]
     totals=[{} for _ in range(5)]
-    squads,abroad,keepers,few,season_goals,debuts,countries,roles,first,letters=(defaultdict(dict) for _ in range(10))
+    squads,abroad,keepers,few,season_goals,countries,roles,first,letters=(defaultdict(dict) for _ in range(9))
     journeys,loyal,scoring_keepers,once,big_moves,shy={},{},{},{},{},{}
     # The least famous come first, so a shared name keeps the more famous player's details.
     for p in reversed(players):
@@ -120,9 +120,6 @@ def player_questions(bank):
         total=mine[0]
         every,scored=sum(total.values()),sum(mine[1].values())
         detail=places(total)
-        debut=min(by_year)
-        if debut>1992:
-            debuts[debut][name]=next(names[c] for c,y,*_ in p['seasons'] if y==debut)
         for club,number in total.items():
             if role=='Goalkeeper':
                 keepers[club][name]=plural(number,'game')
@@ -202,8 +199,6 @@ def player_questions(bank):
     bank.add('Safe hands','Name a goalkeeper who scored a goal.',scoring_keepers,'Keepers who scored',(),5)
     for year,found in season_goals.items():
         bank.add('Season scorers',f'Name anyone who scored 10 or more goals in {season(year)}.',found,f'{season(year)}')
-    for year,found in debuts.items():
-        bank.add('New signing',f'Name anyone whose first Premier League season was {season(year)}.',found,f'Class of {season(year)}')
     for country,found in countries.items():
         bank.add('Around the world',f'Name a player from {country_name(country)}.',found,country_name(country).removeprefix('the '))
     for (role,country),found in roles.items():

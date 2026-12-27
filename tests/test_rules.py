@@ -50,6 +50,7 @@ class QuestionData(unittest.TestCase):
             self.assertEqual({rules.points(n, q.kind) for n in q.answers}, {10, 30, 60, 85, 100}, q.prompt)
         self.assertNotIn('Name anyone who scored 100 or more goals.', [q.prompt for q in ASKED])
         self.assertTrue(any(q.kind == 'manager' for q in ASKED))
+        self.assertFalse([q for q in ALL if 'first Premier League season' in q.prompt])
 
     def test_clues_name_only_big_six_clubs(self):
         big_six = {rules.names[c] for c in question_data.BIG_SIX}
