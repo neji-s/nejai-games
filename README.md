@@ -35,6 +35,13 @@ Click **Sound on** or **Sound off** on any screen to toggle effects for this ses
 
 The game uses [Premier League match records](https://github.com/ethankaufman/PL-History-Dashboard), [RSSSF historical tables](https://www.rsssf.org/tablese/engchamp.html) and [Premier League awards](https://www.premierleague.com/en/awards). Each clue displays the relevant period.
 
+`tools/generate_questions.py` rebuilds `awaydays/data/questions.json` from a clone of the match records and lists any differences. It never changes the game data. The original generator wasn't kept, so this one was reconstructed from the questions. League tables and award winners were entered by hand and are not generated.
+
+```sh
+git clone https://github.com/ethankaufman/PL-History-Dashboard
+python3 tools/generate_questions.py PL-History-Dashboard
+```
+
 ### Files
 
 | Path | Contents |
@@ -45,6 +52,7 @@ The game uses [Premier League match records](https://github.com/ethankaufman/PL-
 | `awaydays/sounds.py`, `awaydays/sound_clips.py` | Sound playback and the clips |
 | `awaydays/question_data.py` | Loads the questions |
 | `awaydays/data/` | Questions, league tables and award winners as JSON |
+| `tools/generate_questions.py` | Rebuilds the questions and compares them with the game |
 
 ### Run the tests
 
