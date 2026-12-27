@@ -97,6 +97,23 @@ class Match(unittest.TestCase):
             self.assertEqual(hits, asked, typed)
             self.assertGreater(asked, 0)
 
+    def test_shared_surname_awards_the_highest_score(self):
+        answers = question('Who made 200+ appearances for Man City?')[3]
+        self.assertEqual(rules.match('Silva', answers), 'Bernardo Silva')
+        self.assertEqual(rules.match('David Silva', answers), 'David Silva')
+        self.assertEqual(rules.match('Bernardo Silva', answers), 'Bernardo Silva')
+        for q in ALL:
+            if q[0] == 'Clubs':
+                continue
+            for name in q[3]:
+                surname = name.split()[-1]
+                sharing = [n for n in q[3] if n.split()[-1] == surname]
+                if surname in q[3] or len(sharing) == 1:
+                    continue
+                with self.subTest(prompt=q[1], period=q[2], surname=surname):
+                    self.assertEqual(rules.points(rules.match(surname, q[3])),
+                                     max(map(rules.points, sharing)))
+
     def test_full_names_never_match_someone_else(self):
         people = {n for q in ALL for n in q[3]}
         same_person = [{'Alisson', 'Alisson Becker'}, {'Juninho', 'Juninho Paulista'},

@@ -483,13 +483,15 @@ def match(s, answers):
     for n in answers:
         if key==clean(n):
             return n
+    found=[]
     for n in answers:
         if n in names:
             if n==aliases.get(key) or (key.endswith('fc') and n==aliases.get(key[:-2])):
                 return n
         elif person==clean(aliases.get(clean(n),n)) or any(key==clean(''.join(n.split()[i:])) for i in range(1,len(n.split()))):
-            return n
-    return None
+            found.append(n)
+    # A surname can fit several answers. Award the one worth most.
+    return max(found,key=points,default=None)
 
 
 def points(n):
