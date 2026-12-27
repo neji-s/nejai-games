@@ -1,0 +1,30 @@
+# NejAI Games
+
+## Away Days
+
+A five-round Premier League trivia game for the desktop. Type a player, manager or club name and press Enter. Surnames work, and accents are optional.
+
+### Run the game
+
+Download [away_days.py](away_days.py) or clone this repository. You need Python 3 with Tkinter. The questions and illustrations are built in, so you can play offline.
+
+From the folder containing the game, run the following command on macOS or Linux.
+
+```sh
+python3 away_days.py
+```
+
+On Windows, use `py away_days.py`. In VS Code, open the file and select **Run Python File**.
+
+### Choose a mode
+
+- **Mixed quiz** combines Big Six club connections with questions about goals, assists, appearances, awards and league finishes.
+- **Played for both** challenges you to name players who appeared for both clubs in each of five Big Six pairings. Premier League loan appearances count.
+
+Play with 20 seconds per question or choose **Play untimed**. Correct answers earn 10–80 points based on how many questions accept that answer. Three correct answers in a row earn a 30-point bonus.
+
+The game remembers recent questions in `.away_days_history.json` beside the script. This local file is ignored by Git.
+
+### Football data
+
+The game uses [Premier League match records](https://github.com/ethankaufman/PL-History-Dashboard), [RSSSF historical tables](https://www.rsssf.org/tablese/engchamp.html) and [Premier League awards](https://www.premierleague.com/en/awards). Each clue displays the relevant period.
