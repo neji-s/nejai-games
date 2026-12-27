@@ -51,7 +51,7 @@ records = {"Golden Boot":[[1992,"Teddy Sheringham",22],[1993,"Andrew Cole",34],[
 "Golden Glove":[[2004,"Petr Cech",24],[2005,"Pepe Reina",20],[2006,"Pepe Reina",19],[2007,"Pepe Reina",18],[2008,"Edwin van der Sar",21],[2009,"Petr Cech",17],[2010,"Joe Hart",18],[2011,"Joe Hart",17],[2012,"Joe Hart",18],[2013,"Petr Cech",16],[2013,"Wojciech Szczesny",16],[2014,"Joe Hart",14],[2015,"Petr Cech",16],[2016,"Thibaut Courtois",16],[2017,"David De Gea",18],[2018,"Alisson",21],[2019,"Ederson",16],[2020,"Ederson",19],[2021,"Alisson",20],[2021,"Ederson",20],[2022,"David De Gea",17],[2023,"David Raya",16],[2024,"David Raya",13],[2024,"Matz Sels",13]]}
 
 def clean(s):
-    return ''.join(ch for ch in unicodedata.normalize('NFKD',s.casefold().translate(str.maketrans('øłđð','oldd'))) if ch.isalnum())
+    return ''.join(ch for ch in unicodedata.normalize('NFKD',s.casefold().translate(str.maketrans({'ø':'o','ł':'l','đ':'d','ð':'d','æ':'ae'}))) if ch.isalnum())
 
 
 freq = Counter(n for rows in records.values() for _,n,_ in rows)
@@ -476,7 +476,8 @@ def match(s, answers):
     key=clean(s)
     if not key:
         return None
-    alternate=clean(aliases.get(key,''))
+    # Some players are stored under two names, so resolve both sides.
+    person=clean(aliases.get(key,key))
     for n in answers:
         if key==clean(n):
             return n
@@ -484,7 +485,7 @@ def match(s, answers):
         if n in names:
             if n==aliases.get(key) or (key.endswith('fc') and n==aliases.get(key[:-2])):
                 return n
-        elif alternate==clean(n) or any(key==clean(''.join(n.split()[i:])) for i in range(1,len(n.split()))):
+        elif person==clean(aliases.get(clean(n),n)) or any(key==clean(''.join(n.split()[i:])) for i in range(1,len(n.split()))):
             return n
     return None
 

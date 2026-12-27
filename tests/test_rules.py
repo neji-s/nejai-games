@@ -2,6 +2,7 @@
 
 Run from the repository folder with: python3 -m unittest discover -s tests
 """
+import functools
 import hashlib
 import json
 import random
@@ -28,6 +29,12 @@ def question(prompt, period=None):
     found = [q for q in ALL if q[1] == prompt and period in (None, q[2])]
     assert len(found) == 1, (prompt, len(found))
     return found[0]
+
+
+def accepted(typed, *people):
+    """Return how many of the questions these people answer accept what was typed."""
+    asked = [q for q in ALL if any(p in q[3] for p in people)]
+    return sum(rules.match(typed, q[3]) in people for q in asked), len(asked)
 
 
 class QuestionData(unittest.TestCase):
@@ -69,6 +76,29 @@ class Match(unittest.TestCase):
                                 ('Arsenal FC', 'Arsenal'), ('Manchester', None), ('United', None),
                                 ('Man City', None)]:
             self.assertEqual(rules.match(typed, answers), expected, typed)
+
+    def test_ae_ligature(self):
+        for typed in ('Solskjaer', 'Solskjær', 'ole gunnar solskjaer'):
+            self.assertEqual(accepted(typed, 'Ole Gunnar Solskjær'), (12, 12), typed)
+
+    def test_players_stored_under_two_names(self):
+        for typed in ('Javier Hernandez', 'Javier Hernández', 'Chicharito'):
+            self.assertEqual(accepted(typed, 'Chicharito'), (5, 5), typed)
+        for typed in ('Juninho', 'Juninho Paulista'):
+            self.assertEqual(accepted(typed, 'Juninho', 'Juninho Paulista'), (5, 5), typed)
+        for typed in ('Alisson', 'Alisson Becker'):
+            self.assertEqual(accepted(typed, 'Alisson', 'Alisson Becker'), (2, 2), typed)
+
+    def test_full_names_never_match_someone_else(self):
+        people = {n for q in ALL for n in q[3]}
+        same_person = [{'Alisson', 'Alisson Becker'}, {'Juninho', 'Juninho Paulista'},
+                       {'Sergio Aguero', 'Sergio Agüero'}, {'David De Gea', 'David de Gea'},
+                       {'Son Heung-min', 'Son Heung-Min'}, {'Luis Suarez', 'Luis Suárez'},
+                       {'Sadio Mane', 'Sadio Mané'}]
+        with mock.patch.object(rules, 'clean', functools.lru_cache(None)(rules.clean)):
+            crossed = {frozenset((typed, n)) for typed in people for n in people
+                       if typed != n and rules.match(typed, {n: ''})}
+        self.assertEqual(crossed, {frozenset(pair) for pair in same_person})
 
 
 class Points(unittest.TestCase):
