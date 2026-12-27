@@ -1,0 +1,6 @@
+.away_days_history.json
+scores.csv
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
