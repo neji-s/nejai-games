@@ -2,11 +2,11 @@
 
 ## Away Days
 
-A five-round Premier League trivia game for the desktop. Type a player, manager or club name and press Enter. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 1998/99**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, accents are optional, and a misspelt name gets a **Did you mean** suggestion.
 
 ### Run the game
 
-Download [away_days.py](away_days.py) or clone this repository. You need Python 3 with Tkinter. The questions and illustrations are built in, so you can play offline.
+Clone this repository, or select **Code** then **Download ZIP** on GitHub and unzip it. Downloading `away_days.py` alone is not enough, because it needs the `awaydays` folder beside it. You need Python 3 with Tkinter and nothing else. The questions, sounds and illustrations are included, so you can play offline.
 
 From the folder containing the game, run the following command on macOS or Linux.
 
@@ -14,23 +14,88 @@ From the folder containing the game, run the following command on macOS or Linux
 python3 away_days.py
 ```
 
-On Windows, use `py away_days.py`. In VS Code, open the file and select **Run Python File**.
+On Windows, use `py away_days.py`. In VS Code, open the folder, then open `away_days.py` and select **Run Python File**.
 
-### Choose a mode
+### Play in a browser
 
-- **Mixed quiz** combines Big Six club connections with questions about goals, assists, appearances, awards and league finishes.
-- **Played for both** challenges you to name players who appeared for both clubs in each of five Big Six pairings. Premier League loan appearances count.
+The `docs` folder holds a web version with the same clues, points, goals and sounds. It works on phones and computers, and its Daily match is the same as the desktop game's. Results are saved in the player's browser and nothing is sent anywhere.
 
-Play with 20 seconds per question or choose **Play untimed**. Correct answers earn 10–80 points based on how many questions accept that answer. Three correct answers in a row earn a 30-point bonus.
+To put it online, open **Settings** then **Pages** on GitHub. Under **Build and deployment**, choose **Deploy from a branch**, pick the branch and the `/docs` folder, then select **Save**. After a minute or two it appears at https://neji-s.github.io/nejai-games/.
 
-The game remembers recent questions in `.away_days_history.json` beside the script. This local file is ignored by Git.
+To try it on your own computer, run this and open http://localhost:8000. Opening `index.html` directly doesn't work.
 
-### Match sounds
+```sh
+python3 -m http.server --directory docs
+```
 
-A whistle starts the game and a double whistle ends it. Correct answers trigger a cheer, with a longer celebration for a hat-trick. A short sound marks a miss, pass or timeout.
+After changing the questions, points, club colours or sounds, run `python3 tools/build_web.py` to update it. The animations in `docs/js` are separate copies of the Python ones, so change both.
 
-Click **Sound on** or **Sound off** on any screen to toggle effects for this session. The clips are embedded in the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
+### Choose a match
+
+- **Daily** has the same five clues for everyone that day. You get one go, and the result can be compared with friends.
+- **Mixed** draws from more than 330 clues about players and managers: squads, seasons, countries, first names, red cards and more.
+
+Any club named in a clue is one of the Big Six: Arsenal, Chelsea, Liverpool, Man City, Man United or Spurs. Other clues cover the whole league, so any player can be an answer. Every clue has at least one answer in each tier below.
+
+Suggestions come from every player, manager or club in the game, so they never hint at whether an answer is right. If you were nearly out of time, you get five seconds to choose.
+
+You get 20 seconds a clue. Mixed can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
+
+| Points | Tier |
+| --- | --- |
+| 100 | Only the away end knows |
+| 85 | Puskas worthy |
+| 60 | Worldie |
+| 30 | Solid finish |
+| 10 | Tap-in |
+
+Each tier plays its own goal. A worldie recreates Gerrard's equaliser in the 2006 FA Cup final, and Puskas worthy recreates Maradona's run against England in 1986. Both are approximate. Press Enter or click to skip a goal.
+
+Points estimate how hard a player is to think of, from their games, goals, assists, clubs and how recently they played. Managers are ranked by the games they took charge of. Points don't measure what other people answer. If a surname fits several valid answers, you get the least famous one.
+
+The game keeps recent clues in `.away_days_history.json` and today's daily result in `.away_days_daily.json`, both beside the script and ignored by Git.
+
+### Sounds
+
+The home screen follows a fan from the front door to the away end, with sound the first time round on each visit. In a match, every goal has its own build-up and cheer, and better goals get louder ones. The last five seconds of a clue tick down.
+
+Click **Sound on** or **Sound off** to toggle sound until you close the game. Playback uses `afplay` on macOS, `winsound` on Windows, or `paplay` or `aplay` on Linux. The quiz can run silently without a player.
+
+Every sound is generated by `tools/make_sounds.py`, so there are no recordings to license. That script needs NumPy, but the game doesn't.
 
 ### Football data
 
-The game uses [Premier League match records](https://github.com/ethankaufman/PL-History-Dashboard), [RSSSF historical tables](https://www.rsssf.org/tablese/engchamp.html) and [Premier League awards](https://www.premierleague.com/en/awards). Each clue displays the relevant period.
+Player, manager and club facts cover the Premier League from 1992/93 to 2025/26 and come from [PL-History-Dashboard](https://github.com/ethankaufman/PL-History-Dashboard). Four Big Six caretakers missing from that source were added by hand: Freddie Ljungberg, Graham Rix, Steve Holland and Darren Fletcher. Some short caretaker spells at other clubs are still missing. Award winners come from [Premier League awards](https://www.premierleague.com/en/awards), up to 2024/25.
+
+`tools/build_players.py` rebuilds the facts and points from a clone of the source and lists any differences. It only changes the game if you add `--write`.
+
+```sh
+git clone https://github.com/ethankaufman/PL-History-Dashboard
+python3 tools/build_players.py PL-History-Dashboard
+```
+
+### Files
+
+| Path | Contents |
+| --- | --- |
+| `away_days.py` | Starts the game |
+| `awaydays/interface.py`, `awaydays/style.py` | Screens, match flow and colours |
+| `awaydays/goals.py` | The goal played for each tier |
+| `awaydays/stage.py` | The 3D pitch, players, crowd and camera |
+| `awaydays/rules.py` | Answer matching, points, question selection and the daily match |
+| `awaydays/journey.py` | The away day on the home screen |
+| `awaydays/sounds.py`, `awaydays/data/sounds/` | Sound playback and the clips |
+| `awaydays/question_data.py` | Builds the clues from the facts |
+| `awaydays/data/` | Players, managers, clubs and award winners as JSON |
+| `tools/build_players.py` | Rebuilds the facts and compares them with the game |
+| `tools/make_sounds.py` | Generates the clips |
+| `docs/` | The web version |
+| `tools/build_web.py` | Exports the clues and sounds to the web version |
+
+### Run the tests
+
+The tests don't open a window.
+
+```sh
+python3 -m unittest discover -s tests
+```

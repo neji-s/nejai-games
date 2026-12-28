@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Away Days</title>
+<meta name="description" content="A Premier League quiz where the more obscure your answer, the better the goal.">
+<meta name="theme-color" content="#0f1215">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Away Days">
+<meta property="og:description" content="Five Premier League clues a day. The more obscure your answer, the better the goal.">
+<meta property="og:url" content="https://neji-s.github.io/nejai-games/">
+<meta property="og:image" content="https://neji-s.github.io/nejai-games/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
+<script type="module" src="js/game.js"></script>
+</head>
+<body>
+<main>
+  <section id="loading"><p>Loading</p><noscript>Away Days needs JavaScript.</noscript></section>
+
+  <section id="home" hidden>
+    <h1 class="unseen">Away Days</h1>
+    <p class="unseen">The more obscure your answer, the better the goal.</p>
+    <canvas id="journey" role="img" aria-label="A fan travels from home to the away end and sees their team score"></canvas>
+    <div class="panel">
+      <div class="modes" role="group" aria-label="Match type">
+        <button id="daily" type="button">Daily</button>
+        <button id="mixed" type="button">Mixed</button>
+      </div>
+      <button id="kick-off" class="main" type="button">Kick off</button>
+      <button id="untimed" type="button" hidden>Play untimed</button>
+      <p id="note"></p>
+    </div>
+  </section>
+
+  <section id="quiz" hidden>
+    <div id="hero"></div>
+    <div class="track"><div id="bar"></div></div>
+    <div class="wrap">
+      <div class="clue">
+        <div><h2 id="prompt"></h2><p id="scope" class="soft"></p></div>
+        <span id="clock" role="timer"></span>
+      </div>
+      <form id="guess">
+        <input id="answer-box" type="text" aria-labelledby="prompt" autocomplete="off" autocorrect="off" autocapitalize="words"
+               spellcheck="false" enterkeyhint="go" maxlength="60">
+        <button class="main" type="submit">Submit</button>
+      </form>
+      <div id="offer" role="group" aria-label="Did you mean" hidden><p role="status">Did you mean</p><div id="names"></div></div>
+      <div class="under"><p id="hint" class="soft"></p><button id="pass" type="button">Pass</button></div>
+    </div>
+  </section>
+
+  <section id="goal" hidden><canvas id="pitch" role="img" aria-label="Your answer, shown as a goal or a miss"></canvas></section>
+
+  <section id="answer" hidden>
+    <div id="verdict">
+      <div class="wrap">
+        <p id="so-far"></p>
+        <div class="split">
+          <div aria-live="polite"><p id="result"></p><h2 id="reply"></h2><p id="detail"></p></div>
+          <span id="gain"></span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <h3 id="asked"></h3>
+      <p class="soft">Three of the most obscure answers</p>
+      <ul id="best"></ul>
+      <button id="next" class="main" type="button">Next round</button>
+    </div>
+  </section>
+
+  <section id="finish" hidden>
+    <div class="wrap">
+      <p id="whistle"></p>
+      <h2 id="total"></h2>
+      <p id="summary"></p>
+      <ul id="rounds"></ul>
+      <div class="buttons">
+        <button id="again" class="main" type="button">Play again</button>
+        <button id="share" type="button">Share result</button>
+        <button id="menu" type="button">Main menu</button>
+      </div>
+    </div>
+  </section>
+
+  <button id="mute" type="button" hidden>Sound on</button>
+</main>
+<canvas id="confetti" hidden></canvas>
+</body>
+</html>
