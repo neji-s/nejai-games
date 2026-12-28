@@ -200,6 +200,19 @@ class Questions(unittest.TestCase):
             self.assertEqual(len({q.category for q in drawn}), 5)
             self.assertTrue(all(q in ASKED for q in drawn))
 
+    def test_typos_are_suggested(self):
+        for typed, kind, wanted in [('Drogbaa', 'player', 'Didier Drogba'), ('Thiery Henry', 'player', 'Thierry Henry'),
+                                    ('Rooni', 'player', 'Wayne Rooney'), ('Matt Letisier', 'player', 'Matthew Le Tissier'),
+                                    ('Smiht', 'player', 'Smith'), ('Mourihno', 'manager', 'José Mourinho'),
+                                    ('Totenham', 'club', 'Tottenham Hotspur')]:
+            self.assertIn(wanted, rules.suggest(typed, kind), typed)
+
+    def test_real_names_and_nonsense_have_no_suggestions(self):
+        for typed in ('Wright', 'Thierry Henry', 'Thierry', 'Drogba', 'mo salah', 'Matt Le Tissier', 'Zzzz', 'asdfgh', 'Roy', ''):
+            self.assertEqual(rules.suggest(typed), [], typed)
+        # A player is not a misspelt manager.
+        self.assertEqual(rules.suggest('Drogba', 'manager'), [])
+
     def test_unseen_questions_come_first(self):
         managers = rules.bank['In the dugout']
         rules.history.extend(q.prompt for q in managers[1:])

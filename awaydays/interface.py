@@ -7,12 +7,13 @@ from tkinter import font as tkfont
 
 from .goals import Goal
 from .journey import BASE, Journey
-from .rules import (daily_number, daily_result, match, points, questions, remember, save_daily, tier)
+from .rules import (daily_number, daily_result, match, points, questions, remember, save_daily, suggest, tier)
 from .sounds import MatchSound, slug
 from .style import GOAL, INK, LINE, MISS, RAISED, SCARVES, SOFT, SURFACE, WHITE, blend, kits, readable
 
 W, H, M = 960, 640, 48
 SECONDS = 20
+CHOOSING = 5  # Seconds you always get to pick a suggestion.
 FONTS = ('Avenir Next', 'Helvetica Neue', 'Segoe UI', 'Inter', 'Arial')
 MODES = [('daily','Daily'),('mixed','Mixed')]
 MARKS = {'Only the away end knows':'⭐','Puskas worthy':'🏆','Worldie':'⚡','Solid finish':'⚽','Tap-in':'✅'}
@@ -297,6 +298,8 @@ class Game:
             remember(self.question)
         self.clear('quiz')
         self.hurried=False
+        self.offered=[]
+        self.asked=set()
         self.hero(300)
         if self.timed:
             self.c.create_rectangle(0,300,W,306,fill=RAISED,outline='')
@@ -311,7 +314,7 @@ class Game:
         self.entry.focus_set()
         self.button(W-M-196,424,196,68,'Submit',self.submit,WHITE,20)
         kind='Club name' if self.question.category=='Clubs' else 'Full name or surname'
-        self.label(M,520,f'{kind}. One guess, so make it obscure.',15,SOFT,bold=False,width=620)
+        self.label(M,520,f'{kind}. One guess, so make it obscure.',15,SOFT,bold=False,width=620,tags='hint')
         self.sound_control(M,570)
         self.button(W-M-196,570,196,44,'Pass',lambda:self.choose(''),RAISED,16)
         if self.timed:
@@ -362,8 +365,54 @@ class Game:
             self.slide('left',-60)
 
     def submit(self):
-        if self.page=='quiz' and self.entry.get().strip():
-            self.choose(self.entry.get().strip())
+        raw=self.entry.get().strip()
+        if self.page!='quiz' or not raw:
+            return
+        if self.offered and raw==self.typed:
+            # Enter picks the first suggestion, but not by a double press.
+            if monotonic()-self.offered_at>=.5:
+                self.choose(self.offered[0])
+            return
+        self.withdraw()
+        kind=self.question.kind
+        # The same spelling twice is an answer, not a typo.
+        if raw not in self.asked and match(raw,self.answers,kind) is None:
+            names=suggest(raw,kind)
+            if names and not (self.timed and monotonic()>=self.end):
+                self.offer(raw,names)
+                return
+        self.choose(raw)
+
+    def offer(self,raw,names):
+        """Ask whether a misspelt answer was meant to be one of these names."""
+        self.typed,self.offered,self.offered_at=raw,names,monotonic()
+        if self.timed and not self.asked and self.end-monotonic()<CHOOSING:
+            # A typo at the last second shouldn't cost the round. This happens once a clue.
+            self.end=monotonic()+CHOOSING
+            self.hurried=False
+        self.asked.add(raw)
+        self.c.itemconfigure('hint',state='hidden')
+        before=set(self.c.find_all())
+        self.kept=len(self.buttons)
+        self.label(M,528,'Did you mean',17)
+        x=M+126
+        for name in names:
+            width=min(200,max(96,tkfont.Font(root=self.root,font=self.font(17)).measure(name)+36))
+            self.button(x,506,width,44,name,lambda name=name:self.choose(name),WHITE if name==names[0] else RAISED,17)
+            x+=width+8
+        self.button(x,506,130,44,'None of these',self.withdraw,INK,15)
+        for item in set(self.c.find_all())-before:
+            self.c.addtag_withtag('offer',item)
+
+    def withdraw(self):
+        """Take the suggestions away and let the player carry on typing."""
+        if self.offered:
+            self.offered=[]
+            self.c.delete('offer')
+            del self.buttons[self.kept:]
+            self.c.itemconfigure('hint',state='normal')
+            self.entry.focus_set()
+            self.entry.icursor('end')
 
     def tick(self):
         self.timer=None

@@ -6,6 +6,7 @@ import { Rules } from './rules.js';
 import { Sound } from './sound.js';
 
 const SECONDS = 20, ROUNDS = 5;
+const CHOOSING = 5;  // Seconds you always get to pick a suggestion.
 const MARKS = { 'Only the away end knows': '⭐', 'Puskas worthy': '🏆', 'Worldie': '⚡', 'Solid finish': '⚽', 'Tap-in': '✅' };
 const NAMES = { daily: 'Daily', mixed: 'Mixed' };
 const $ = id => document.getElementById(id);
@@ -126,15 +127,61 @@ function advance() {
   $('prompt').textContent = q.prompt;
   $('scope').textContent = `Premier League, 1992/93 to 2025/26. ${q.answers.length} possible answers.`;
   $('answer-box').value = '';
+  game.asked = new Set();
+  withdraw();
   $('answer-box').focus({ preventScroll: true });
   $('quiz').classList.toggle('timed', game.timed);
-  $('hint').textContent = q.category === 'Clubs' ? 'Club name. One guess, so make it obscure.' : 'Full name or surname. One guess, so make it obscure.';
   if (!game.timed) return;
   game.hurried = false;
   // Clock time, so the countdown keeps going if the player leaves the page.
   game.end = Date.now() + SECONDS * 1000;
   tick();
   timer = setInterval(tick, 50);
+}
+
+function submit() {
+  const raw = $('answer-box').value.trim(), q = game.question;
+  if (page !== 'quiz' || !raw) return;
+  if (game.offered.length && raw === game.typed) {
+    // Enter picks the first suggestion, but not by a double press.
+    if (performance.now() - game.offeredAt >= 500) choose(game.offered[0]);
+    return;
+  }
+  withdraw();
+  // The same spelling twice is an answer, not a typo.
+  if (!game.asked.has(raw) && !rules.match(raw, q)) {
+    const names = rules.suggest(raw, q.kind);
+    if (names.length && !(game.timed && Date.now() >= game.end)) return offer(raw, names);
+  }
+  choose(raw);
+}
+
+/** Ask whether a misspelt answer was meant to be one of these names. */
+function offer(raw, names) {
+  Object.assign(game, { typed: raw, offered: names, offeredAt: performance.now() });
+  if (game.timed && !game.asked.size && game.end - Date.now() < CHOOSING * 1000) {
+    // A typo at the last second shouldn't cost the round. This happens once a clue.
+    game.end = Date.now() + CHOOSING * 1000;
+    game.hurried = false;
+  }
+  game.asked.add(raw);
+  const button = (words, name, act) => {
+    const el = make('button', name, words);
+    el.type = 'button';
+    el.addEventListener('click', act);
+    return el;
+  };
+  $('names').replaceChildren(...names.map((n, i) => button(n, i ? '' : 'main', () => choose(n))),
+    button('None of these', 'none', () => { withdraw(); $('answer-box').focus(); }));
+  $('offer').hidden = false;
+  $('hint').textContent = 'Pick a name, or change your answer and submit again.';
+}
+
+/** Take the suggestions away and let the player carry on typing. */
+function withdraw() {
+  game.offered = [];
+  $('offer').hidden = true;
+  $('hint').textContent = game.question.category === 'Clubs' ? 'Club name. One guess, so make it obscure.' : 'Full name or surname. One guess, so make it obscure.';
 }
 
 function tick() {
@@ -307,8 +354,7 @@ function listen() {
   $('pass').addEventListener('click', () => choose(''));
   $('guess').addEventListener('submit', event => {
     event.preventDefault();
-    const raw = $('answer-box').value.trim();
-    if (raw) choose(raw);
+    submit();
   });
   $('mute').addEventListener('click', () => {
     store.set('sound', game.sound = !game.sound);

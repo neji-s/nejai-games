@@ -107,6 +107,88 @@ def match(s, answers, kind='player'):
     return max(found,key=lambda n:points(n,kind),default=None)
 
 
+def letters(key):
+    """Which letters a key uses, as bits. Comparing these is a quick way to rule names out."""
+    bits=0
+    for ch in key:
+        bits|=1<<ord(ch)%32
+    return bits
+
+
+@lru_cache(maxsize=None)
+def spellings(kind):
+    """Every way to spell each known name: (key, letters, name to suggest, points).
+
+    The second list ignores differences such as Matt and Matthew. Names come from the whole game
+    rather than one question, so a suggestion never hints at whether an answer is right.
+    """
+    everyone=clubs if kind=='club' else [p['name'] for p in (managers if kind=='manager' else players)]
+    full,last={},{}
+    for n in everyone:
+        full[clean(n)]=min(n,full.get(clean(n),n))
+    for key,n in full.items():
+        words=n.split()
+        for i in range(1,len(words) if kind!='club' else 0):
+            last.setdefault(clean(''.join(words[i:])),{})[key]=' '.join(words[i:])
+    plain={key:(n,points(n,kind)) for key,n in full.items()}
+    for key,owners in last.items():
+        # A shared surname is suggested on its own, since the player didn't say which one they meant.
+        name=min(owners.values()) if len(owners)>1 else full[next(iter(owners))]
+        plain.setdefault(key,(name,min(scores[kind][o] for o in owners)))
+    for key,n in aliases.items():
+        if clean(n) in full:
+            plain.setdefault(key,(full[clean(n)],points(n,kind)))
+    return ([(key,letters(key),n,p) for key,(n,p) in plain.items()],
+            [(familiar(n),letters(familiar(n)),n,points(n,kind)) for n in full.values() if familiar(n) and kind!='club'])
+
+
+@lru_cache(maxsize=None)
+def known():
+    """Everything that is already the right spelling of someone or somewhere."""
+    # A first name alone isn't an answer, but it isn't a typo either.
+    first={clean(p['name'].split()[0]) for p in players+managers}
+    return first|{key for kind in scores for group in spellings(kind) for key,*_ in group}
+
+
+def slips(a, b, most):
+    """Count the letters added, missed, changed or swapped between two keys, giving up beyond most."""
+    older,old=[],list(range(len(b)+1))
+    for i,ch in enumerate(a,1):
+        new=[i]
+        for j,other in enumerate(b,1):
+            cost=min(old[j]+1,new[-1]+1,old[j-1]+(ch!=other))
+            if i>1 and j>1 and ch==b[j-2] and a[i-2]==other:
+                cost=min(cost,older[j-2]+1)
+            new.append(cost)
+        if min(new)>most:
+            return most+1
+        older,old=old,new
+    return old[-1]
+
+
+def suggest(s, kind='player'):
+    """Return up to three names someone may have misspelt. A name that exists has no suggestions."""
+    typed=(clean(s),familiar(s))
+    if len(typed[0])<4 or known()&set(typed):
+        return []
+    best={}
+    for key,group in zip(typed,spellings(kind)):
+        if not key:
+            continue
+        most=1 if len(key)<5 else 2 if len(key)<11 else 3
+        mine=letters(key)
+        for other,theirs,n,p in group:
+            if abs(len(other)-len(key))<=most and bin(mine&~theirs).count('1')<=most and bin(theirs&~mine).count('1')<=most:
+                gap=slips(key,other,most)
+                # Two slips in a short name are only believable if it starts the same way.
+                if gap<=most and gap<len(other)/2 and (gap<2 or len(key)>5 or key[0]==other[0]):
+                    # Closest first, then those that start the same way, then the best known.
+                    rank=(gap,key[0]!=other[0],p,n)
+                    best[n]=min(rank,best.get(n,rank))
+    order=sorted(best.values())
+    return [n for gap,_,_,n in order if gap<=order[0][0]+1][:3]
+
+
 def points(n, kind='player'):
     return scores[kind][clean(n)]
 

@@ -40,6 +40,43 @@ class EnterKey(unittest.TestCase):
         self.press('home', 0).kick_off.assert_called_once_with()
 
 
+class Typos(unittest.TestCase):
+    def game(self, typed, left=15):
+        game = mock.Mock(page='quiz', offered=[], asked=set(), timed=True, end=100 + left, typed=None,
+                         answers={'Didier Drogba': ''}, question=mock.Mock(kind='player'))
+        game.entry.get.return_value = typed
+        return game
+
+    def submit(self, game, now=100):
+        with mock.patch.object(interface, 'monotonic', return_value=now):
+            interface.Game.submit(game)
+
+    def test_a_typo_is_offered_and_anything_else_is_final(self):
+        game = self.game('Drogbaa')
+        self.submit(game)
+        game.offer.assert_called_once_with('Drogbaa', ['Didier Drogba'])
+        game.choose.assert_not_called()
+        for typed in ('drogba', 'Wright', 'zzzz'):
+            game = self.game(typed)
+            self.submit(game)
+            game.offer.assert_not_called()
+            game.choose.assert_called_once_with(typed)
+
+    def test_the_same_typo_twice_is_final(self):
+        game = self.game('Drogbaa')
+        game.asked.add('Drogbaa')
+        self.submit(game)
+        game.choose.assert_called_once_with('Drogbaa')
+
+    def test_enter_picks_the_first_suggestion_but_not_by_a_double_press(self):
+        game = self.game('Drogbaa')
+        game.offered, game.typed, game.offered_at = ['Didier Drogba'], 'Drogbaa', 100
+        self.submit(game, 100.2)
+        game.choose.assert_not_called()
+        self.submit(game, 100.6)
+        game.choose.assert_called_once_with('Didier Drogba')
+
+
 class Presentation(unittest.TestCase):
     def test_every_club_has_colours(self):
         for short in rules.names.values():

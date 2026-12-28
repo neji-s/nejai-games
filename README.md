@@ -2,7 +2,7 @@
 
 ## Away Days
 
-A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 1998/99**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, and accents are optional.
+A Premier League trivia game for the desktop. Each match has five clues, such as **Name anyone who played for Arsenal in 1998/99**. The more obscure your answer, the more points it earns and the better the goal you see. Surnames work, accents are optional, and a misspelt name gets a **Did you mean** suggestion.
 
 ### Run the game
 
@@ -36,6 +36,8 @@ After changing the questions, points, club colours or sounds, run `python3 tools
 - **Mixed** draws from more than 330 clues about players and managers: squads, seasons, countries, first names, red cards and more.
 
 Any club named in a clue is one of the Big Six: Arsenal, Chelsea, Liverpool, Man City, Man United or Spurs. Other clues cover the whole league, so any player can be an answer. Every clue has at least one answer in each tier below.
+
+Suggestions come from every player, manager or club in the game, so they never hint at whether an answer is right. If you were nearly out of time, you get five seconds to choose.
 
 You get 20 seconds a clue. Mixed can also be played untimed. Three correct answers in a row earn a 30-point bonus. Select **Copy result** at full time to paste your score into a message.
 
